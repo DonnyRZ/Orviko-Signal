@@ -1,0 +1,90 @@
+{
+  "range": {
+    "start": 30,
+    "end": 229
+  },
+  "checked_pages": 200,
+  "ok_pages": 200,
+  "non_ok_pages": 0,
+  "first_ok_page": 30,
+  "last_ok_page": 229,
+  "top_group_patterns": [
+    {
+      "pattern": "video:200",
+      "pages": 42
+    },
+    {
+      "pattern": "2024:200",
+      "pages": 39
+    },
+    {
+      "pattern": "2025:200",
+      "pages": 35
+    },
+    {
+      "pattern": "author:200",
+      "pages": 25
+    },
+    {
+      "pattern": "2026:200",
+      "pages": 14
+    },
+    {
+      "pattern": "2023:200",
+      "pages": 14
+    },
+    {
+      "pattern": "podcast:200",
+      "pages": 8
+    },
+    {
+      "pattern": "startup-battlefield:200",
+      "pages": 8
+    },
+    {
+      "pattern": "sponsor:200",
+      "pages": 5
+    },
+    {
+      "pattern": "video:181, events:19",
+      "pages": 1
+    },
+    {
+      "pattern": "events:200",
+      "pages": 1
+    },
+    {
+      "pattern": "events:159, sponsor:41",
+      "pages": 1
+    },
+    {
+      "pattern": "sponsor:114, podcast:86",
+      "pages": 1
+    },
+    {
+      "pattern": "podcast:150, startup-battlefield:50",
+      "pages": 1
+    },
+    {
+      "pattern": "author:148, startup-battlefield:52",
+      "pages": 1
+    },
+    {
+      "pattern": "author:130, 2026:70",
+      "pages": 1
+    },
+    {
+      "pattern": "2026:170, 2025:30",
+      "pages": 1
+    },
+    {
+      "pattern": "2024:125, 2025:75",
+      "pages": 1
+    },
+    {
+      "pattern": "2024:190, 2023:10",
+      "pages": 1
+    }
+  ],
+  "sample_non_ok_pages": []
+}

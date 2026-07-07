@@ -1,0 +1,835 @@
+{
+  "url": "http://www.bleepingcomputer.com/sitemap_index.xml.gz",
+  "root_status": 200,
+  "root_final_url": "https://www.bleepingcomputer.com/sitemap_index.xml.gz",
+  "root_content_type": "application/x-gzip",
+  "root_server": "cloudflare",
+  "root_body_length": 309,
+  "root_body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n   <sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n    <sitemap>\n      <loc>https://www.bleepingcomputer.com/sitemaps/static.txt.gz</loc>\n    </sitemap>\n       <sitemap>\n       <loc>https://www.bleepingcomputer.com/sitemaps/forums.txt.gz</loc",
+  "root_error": "",
+  "root_tag": "{http://www.sitemaps.org/schemas/sitemap/0.9}sitemapindex",
+  "child_sitemaps": [
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/static.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/static.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 356,
+      "body_preview": "https://www.bleepingcomputer.com/\nhttps://www.bleepingcomputer.com/changelog/\nhttps://www.bleepingcomputer.com/write-for-bleepingcomputer/\nhttps://www.bleepingcomputer.com/rss-feeds/\nhttps://www.bleep",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 29,
+      "top_path_groups": {
+        "www.bleepingcomputer.com": 15,
+        "feed": 2,
+        "how-to-use-combofix": 1,
+        "cz": 1,
+        "nl": 1,
+        "fi": 1,
+        "fr": 1,
+        "de": 1,
+        "it": 1,
+        "pl": 1
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/",
+        "https://www.bleepingcomputer.com/changelog/",
+        "https://www.bleepingcomputer.com/write-for-bleepingcomputer/",
+        "https://www.bleepingcomputer.com/rss-feeds/",
+        "https://www.bleepingcomputer.com/sitemap/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/combofix/sp/como-utilizar-combofix",
+        "https://www.bleepingcomputer.com/combofix/se/hur-combofix-ska-anvandas",
+        "https://www.bleepingcomputer.com/combofix/tr/combofix-nasil-kullanilir",
+        "https://www.bleepingcomputer.com/topics.xml",
+        "https://www.bleepingcomputer.com/posts.xml"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/forums.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/forums.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 1095,
+      "body_preview": "https://www.bleepingcomputer.com/forums/f/2/archived-news/\nhttps://www.bleepingcomputer.com/forums/f/3/bleepingcomputer-announcements-comments-suggestions/\nhttps://www.bleepingcomputer.com/forums/f/5/",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 72,
+      "top_path_groups": {
+        "f": 72
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/f/2/archived-news/",
+        "https://www.bleepingcomputer.com/forums/f/3/bleepingcomputer-announcements-comments-suggestions/",
+        "https://www.bleepingcomputer.com/forums/f/5/general-chat/",
+        "https://www.bleepingcomputer.com/forums/f/6/tutorials/",
+        "https://www.bleepingcomputer.com/forums/f/7/internal-hardware/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/f/238/backup-imaging-and-disk-management-software/",
+        "https://www.bleepingcomputer.com/forums/f/239/ransomware-help-tech-support/",
+        "https://www.bleepingcomputer.com/forums/f/243/virtual-machines-and-vm-programs/",
+        "https://www.bleepingcomputer.com/forums/f/246/windows-10-insider-preview-builds/",
+        "https://www.bleepingcomputer.com/forums/f/249/chrome-os/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/topics1.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/topics1.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 972639,
+      "body_preview": "https://www.bleepingcomputer.com/forums/t/817128/central-bank-digital-currency/\nhttps://www.bleepingcomputer.com/forums/t/817125/cant-re-enable-the-5g-band-on-cox-fiber-router/\nhttps://www.bleepingcom",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 49000,
+      "top_path_groups": {
+        "t": 49000
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/t/817128/central-bank-digital-currency/",
+        "https://www.bleepingcomputer.com/forums/t/817125/cant-re-enable-the-5g-band-on-cox-fiber-router/",
+        "https://www.bleepingcomputer.com/forums/t/817123/how-do-i-get-windows-back/",
+        "https://www.bleepingcomputer.com/forums/t/817122/laptop-recommendations/",
+        "https://www.bleepingcomputer.com/forums/t/817121/rdp-vector-ransomware-id-nvypiqdzl-nvypiqdzl-extension-need-help-identifyin/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/t/696752/my-pc-is-crashing/",
+        "https://www.bleepingcomputer.com/forums/t/696748/news-article-may-update-wont-work-pcs-with-usb-storages/",
+        "https://www.bleepingcomputer.com/forums/t/696747/need-help-with-question-about-reinstall-and-hdd-clone-w7/",
+        "https://www.bleepingcomputer.com/forums/t/696746/help-to-decryt/",
+        "https://www.bleepingcomputer.com/forums/t/696745/preventative-measures/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/topics2.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/topics2.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 940414,
+      "body_preview": "https://www.bleepingcomputer.com/forums/t/696744/samsung-j7-nxt-stuck-at-registering-device-at-software-update/\nhttps://www.bleepingcomputer.com/forums/t/696742/cpu-upgrade/\nhttps://www.bleepingcomput",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 49000,
+      "top_path_groups": {
+        "t": 49000
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/t/696744/samsung-j7-nxt-stuck-at-registering-device-at-software-update/",
+        "https://www.bleepingcomputer.com/forums/t/696742/cpu-upgrade/",
+        "https://www.bleepingcomputer.com/forums/t/696741/your-computer-has-a-memory-problem/",
+        "https://www.bleepingcomputer.com/forums/t/696740/mass-confusion-looking-for-help/",
+        "https://www.bleepingcomputer.com/forums/t/696739/how-to-create-deb-packages-for-debian-ubuntu-and-linux-mint/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/t/611135/code-18-reinstall-driver/",
+        "https://www.bleepingcomputer.com/forums/t/611134/program-stay-always-back/",
+        "https://www.bleepingcomputer.com/forums/t/611133/hi-everybody/",
+        "https://www.bleepingcomputer.com/forums/t/611132/remote-desktop-not-working-only-for-some-computers/",
+        "https://www.bleepingcomputer.com/forums/t/611131/is-my-ssd-samsung-evo-850-failing/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/topics3.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/topics3.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 895350,
+      "body_preview": "https://www.bleepingcomputer.com/forums/t/611130/toshiba-satellite-a300-not-starting-up-anymore/\nhttps://www.bleepingcomputer.com/forums/t/611129/u-torrent/\nhttps://www.bleepingcomputer.com/forums/t/6",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 49000,
+      "top_path_groups": {
+        "t": 49000
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/t/611130/toshiba-satellite-a300-not-starting-up-anymore/",
+        "https://www.bleepingcomputer.com/forums/t/611129/u-torrent/",
+        "https://www.bleepingcomputer.com/forums/t/611128/unidentified-network-no-internet-access/",
+        "https://www.bleepingcomputer.com/forums/t/611127/hi-everyone/",
+        "https://www.bleepingcomputer.com/forums/t/611125/peer-to-peer/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/t/540950/high-voltage/",
+        "https://www.bleepingcomputer.com/forums/t/540948/likely-have-malware-or-a-virus-affecting-my-computer/",
+        "https://www.bleepingcomputer.com/forums/t/540947/first-internet-opened-randomly-and-then-windows-would-freeze-up/",
+        "https://www.bleepingcomputer.com/forums/t/540946/windows-7-random-freezes/",
+        "https://www.bleepingcomputer.com/forums/t/540944/significant-virtual-memory-leak-having-issues-determining-where/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/topics4.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/topics4.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 859255,
+      "body_preview": "https://www.bleepingcomputer.com/forums/t/540943/cannot-remove-safesearch/\nhttps://www.bleepingcomputer.com/forums/t/540942/hard-drive-that-wont-allow-access-to-files/\nhttps://www.bleepingcomputer.com",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 49000,
+      "top_path_groups": {
+        "t": 49000
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/t/540943/cannot-remove-safesearch/",
+        "https://www.bleepingcomputer.com/forums/t/540942/hard-drive-that-wont-allow-access-to-files/",
+        "https://www.bleepingcomputer.com/forums/t/540941/i-want-to-clean-it/",
+        "https://www.bleepingcomputer.com/forums/t/540939/would-like-to-replace-my-gx620-with-better/",
+        "https://www.bleepingcomputer.com/forums/t/540938/cant-boot-problem-signature-1-61760016385/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/t/472121/windows-7-hard-drive-format-problems-need-help/",
+        "https://www.bleepingcomputer.com/forums/t/472120/windows-update-oct-2012-problem/",
+        "https://www.bleepingcomputer.com/forums/t/472119/problem-highlighting-text-for-copy-paste/",
+        "https://www.bleepingcomputer.com/forums/t/472117/appear-to-have-a-virus/",
+        "https://www.bleepingcomputer.com/forums/t/472115/hi-from-chennai/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/topics5.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/topics5.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 758154,
+      "body_preview": "https://www.bleepingcomputer.com/forums/t/472114/unable-to-run-windows-update-believe-i-am-infected/\nhttps://www.bleepingcomputer.com/forums/t/472113/disable-the-windows-live-messenger-2009-upgrade/\nh",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 49000,
+      "top_path_groups": {
+        "t": 49000
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/t/472114/unable-to-run-windows-update-believe-i-am-infected/",
+        "https://www.bleepingcomputer.com/forums/t/472113/disable-the-windows-live-messenger-2009-upgrade/",
+        "https://www.bleepingcomputer.com/forums/t/472112/hello-everyone/",
+        "https://www.bleepingcomputer.com/forums/t/472110/ie-8/",
+        "https://www.bleepingcomputer.com/forums/t/472108/hp-for-heat-problems/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/t/404646/computer-issues/",
+        "https://www.bleepingcomputer.com/forums/t/404644/print-spooler-service-is-not-running/",
+        "https://www.bleepingcomputer.com/forums/t/404643/hotmail-unable-to-read-or-delete-messages/",
+        "https://www.bleepingcomputer.com/forums/t/404642/infected-with-a-tdss-google-redirects-hadhave-fake-windows-7-repair/",
+        "https://www.bleepingcomputer.com/forums/t/404641/trojan-horse-win32-newdotnet-b/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/topics6.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/topics6.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 733308,
+      "body_preview": "https://www.bleepingcomputer.com/forums/t/404640/advanced-boot-option-menu-missing-option/\nhttps://www.bleepingcomputer.com/forums/t/404639/has-encounter-a-problem-message/\nhttps://www.bleepingcompute",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 49000,
+      "top_path_groups": {
+        "t": 49000
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/t/404640/advanced-boot-option-menu-missing-option/",
+        "https://www.bleepingcomputer.com/forums/t/404639/has-encounter-a-problem-message/",
+        "https://www.bleepingcomputer.com/forums/t/404638/google-yahoo-redirect-impossible-to-remove/",
+        "https://www.bleepingcomputer.com/forums/t/404637/faulty-mouse-connections/",
+        "https://www.bleepingcomputer.com/forums/t/404636/google-redirect-help/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/t/335928/xp-random-bsods/",
+        "https://www.bleepingcomputer.com/forums/t/335927/is-my-hdd-healthy/",
+        "https://www.bleepingcomputer.com/forums/t/335926/google-redirect-and-other-issues-on-multiple-computers/",
+        "https://www.bleepingcomputer.com/forums/t/335924/unable-to-contact-your-dhcp-server/",
+        "https://www.bleepingcomputer.com/forums/t/335923/firefox-problem-on-vista/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/topics7.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/topics7.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 740786,
+      "body_preview": "https://www.bleepingcomputer.com/forums/t/335922/want-to-add-directv-receiver-to-home-network/\nhttps://www.bleepingcomputer.com/forums/t/335921/email-printing-problem/\nhttps://www.bleepingcomputer.com",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 49000,
+      "top_path_groups": {
+        "t": 49000
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/t/335922/want-to-add-directv-receiver-to-home-network/",
+        "https://www.bleepingcomputer.com/forums/t/335921/email-printing-problem/",
+        "https://www.bleepingcomputer.com/forums/t/335920/account-types-on-vistahelp/",
+        "https://www.bleepingcomputer.com/forums/t/335919/google-redirect-is-killing-me/",
+        "https://www.bleepingcomputer.com/forums/t/335915/slowed-pc-doesnt-answer-to/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/t/266407/infected-computer-and-cannot-run-tools/",
+        "https://www.bleepingcomputer.com/forums/t/266406/when-i-type-theres-an-extreme-delay/",
+        "https://www.bleepingcomputer.com/forums/t/266404/how-to-enable-or-disable-the-quick-launch-toolbar-in-windows-7/",
+        "https://www.bleepingcomputer.com/forums/t/266402/windows-32-agent-fraud-tool-infected/",
+        "https://www.bleepingcomputer.com/forums/t/266401/hello/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/topics8.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/topics8.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 746010,
+      "body_preview": "https://www.bleepingcomputer.com/forums/t/266399/help-i-cant-get-to-certain-sites/\nhttps://www.bleepingcomputer.com/forums/t/266397/itunes-and-windows-7/\nhttps://www.bleepingcomputer.com/forums/t/2663",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 49000,
+      "top_path_groups": {
+        "t": 49000
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/t/266399/help-i-cant-get-to-certain-sites/",
+        "https://www.bleepingcomputer.com/forums/t/266397/itunes-and-windows-7/",
+        "https://www.bleepingcomputer.com/forums/t/266394/google-redirection-when-using-firefoz/",
+        "https://www.bleepingcomputer.com/forums/t/266393/pc-will-not-boot-due-to-ram-problem/",
+        "https://www.bleepingcomputer.com/forums/t/266392/securitycenter-2009-infectionregistry-hijacked/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/t/196333/box-2-trojan-infection/",
+        "https://www.bleepingcomputer.com/forums/t/196332/slow-computer-probable-infection/",
+        "https://www.bleepingcomputer.com/forums/t/196327/virtumonde-infection-today-on-my-computer/",
+        "https://www.bleepingcomputer.com/forums/t/196323/combofix-log-am-i-still-infected/",
+        "https://www.bleepingcomputer.com/forums/t/196322/i-have-a-trojandns-redirector/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/topics9.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/topics9.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 723237,
+      "body_preview": "https://www.bleepingcomputer.com/forums/t/196319/ie7-keeps-redirecting/\nhttps://www.bleepingcomputer.com/forums/t/196318/various-infections/\nhttps://www.bleepingcomputer.com/forums/t/196315/bogus-sear",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 49000,
+      "top_path_groups": {
+        "t": 49000
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/t/196319/ie7-keeps-redirecting/",
+        "https://www.bleepingcomputer.com/forums/t/196318/various-infections/",
+        "https://www.bleepingcomputer.com/forums/t/196315/bogus-search-results/",
+        "https://www.bleepingcomputer.com/forums/t/196314/what-is-the-best-way-to-merge-your-computer-and-television/",
+        "https://www.bleepingcomputer.com/forums/t/196313/hijackthis-log-help/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/t/127127/hello/",
+        "https://www.bleepingcomputer.com/forums/t/127126/hi-to-everyone/",
+        "https://www.bleepingcomputer.com/forums/t/127125/avg-free-edition-anti-virus-scan/",
+        "https://www.bleepingcomputer.com/forums/t/127124/video-card-me-want/",
+        "https://www.bleepingcomputer.com/forums/t/127123/more-info-on-bolenjx-fixed/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/topics10.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/topics10.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 707328,
+      "body_preview": "https://www.bleepingcomputer.com/forums/t/127122/hi-and-thanks/\nhttps://www.bleepingcomputer.com/forums/t/127120/hello-to-all/\nhttps://www.bleepingcomputer.com/forums/t/127119/smitfraud-ccore-service/",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 49000,
+      "top_path_groups": {
+        "t": 49000
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/t/127122/hi-and-thanks/",
+        "https://www.bleepingcomputer.com/forums/t/127120/hello-to-all/",
+        "https://www.bleepingcomputer.com/forums/t/127119/smitfraud-ccore-service/",
+        "https://www.bleepingcomputer.com/forums/t/127118/rootkit-pop-ups-trojans-slow-computer-please-help/",
+        "https://www.bleepingcomputer.com/forums/t/127117/use-webcam-to-monitor-room/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/t/62556/pop-ups/",
+        "https://www.bleepingcomputer.com/forums/t/62552/going-round-a-firewall/",
+        "https://www.bleepingcomputer.com/forums/t/62551/hi-everyone/",
+        "https://www.bleepingcomputer.com/forums/t/62550/cant-change-homepage/",
+        "https://www.bleepingcomputer.com/forums/t/62549/just-a-little-problem/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/topics11.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/topics11.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 630764,
+      "body_preview": "https://www.bleepingcomputer.com/forums/t/62548/spyware-and-popups/\nhttps://www.bleepingcomputer.com/forums/t/62546/bonjour-hello/\nhttps://www.bleepingcomputer.com/forums/t/62545/my-computer-seems-to-",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 49000,
+      "top_path_groups": {
+        "t": 49000
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/t/62548/spyware-and-popups/",
+        "https://www.bleepingcomputer.com/forums/t/62546/bonjour-hello/",
+        "https://www.bleepingcomputer.com/forums/t/62545/my-computer-seems-to-have-locked/",
+        "https://www.bleepingcomputer.com/forums/t/62544/avast4home-free-n-zone-alarm-problems/",
+        "https://www.bleepingcomputer.com/forums/t/62542/hi-im-new/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/t/1498/jokes-forum-post-your-jokes-or-funny-website/",
+        "https://www.bleepingcomputer.com/forums/t/1496/hijackthis-log-please-help-diagnose/",
+        "https://www.bleepingcomputer.com/forums/t/1495/wtf/",
+        "https://www.bleepingcomputer.com/forums/t/1494/more-hackers-are-arrested/",
+        "https://www.bleepingcomputer.com/forums/t/1493/backweb/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/topics12.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/topics12.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 16332,
+      "body_preview": "https://www.bleepingcomputer.com/forums/t/1492/opera-753-security-update-prevents-url-spoofing/\nhttps://www.bleepingcomputer.com/forums/t/1491/someone-plz-help/\nhttps://www.bleepingcomputer.com/forums",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 1239,
+      "top_path_groups": {
+        "t": 1239
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/forums/t/1492/opera-753-security-update-prevents-url-spoofing/",
+        "https://www.bleepingcomputer.com/forums/t/1491/someone-plz-help/",
+        "https://www.bleepingcomputer.com/forums/t/1490/hijack-this-log-shelly/",
+        "https://www.bleepingcomputer.com/forums/t/1489/active-desktop/",
+        "https://www.bleepingcomputer.com/forums/t/1488/hjt-log-beachguy/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/forums/t/21/new-tutorial-domain-names-and-hostnames/",
+        "https://www.bleepingcomputer.com/forums/t/20/the-domain-name-system/",
+        "https://www.bleepingcomputer.com/forums/t/19/all-about-networks/",
+        "https://www.bleepingcomputer.com/forums/t/18/new-tutorial-the-domain-name-system/",
+        "https://www.bleepingcomputer.com/forums/t/17/new-tutorial-all-about-networks/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/tutorials1.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/tutorials1.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 4149,
+      "body_preview": "https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/\nhttps://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 306,
+      "top_path_groups": {
+        "how-to-access-the-dark-web-using-the-tor-browser": 1,
+        "how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11": 1,
+        "how-to-backup-and-restore-the-windows-registry": 1,
+        "how-to-use-the-windows-registry-editor": 1,
+        "how-to-open-a-windows-11-command-prompt-as-administrator": 1,
+        "how-to-make-the-start-menu-full-screen-in-windows-10": 1,
+        "how-to-install-the-microsoft-visual-c-2015-runtime": 1,
+        "how-to-open-an-elevated-powershell-admin-prompt-in-windows-10": 1,
+        "how-to-translate-a-web-page-in-google-chrome": 1,
+        "how-to-install-and-uninstall-google-chrome-in-windows": 1
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/",
+        "https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/",
+        "https://www.bleepingcomputer.com/tutorials/how-to-backup-and-restore-the-windows-registry/",
+        "https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/",
+        "https://www.bleepingcomputer.com/tutorials/how-to-open-a-windows-11-command-prompt-as-administrator/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/tutorials/domain-names-and-hostnames/",
+        "https://www.bleepingcomputer.com/tutorials/the-domain-name-system/",
+        "https://www.bleepingcomputer.com/tutorials/all-about-networks/",
+        "https://www.bleepingcomputer.com/tutorials/windows-alternate-data-streams/",
+        "https://www.bleepingcomputer.com/tutorials/have-i-been-hacked/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/glossary1.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/glossary1.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 2189,
+      "body_preview": "https://www.bleepingcomputer.com/glossary/flash-memory/\nhttps://www.bleepingcomputer.com/glossary/solid-state-drive/\nhttps://www.bleepingcomputer.com/glossary/url/\nhttps://www.bleepingcomputer.com/glo",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 314,
+      "top_path_groups": {
+        "flash-memory": 1,
+        "solid-state-drive": 1,
+        "url": 1,
+        "cable-modem": 1,
+        "modem": 1,
+        "mui": 1,
+        "api": 1,
+        "windows-clipboard": 1,
+        "denial-of-service-attack": 1,
+        "cli": 1
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/glossary/flash-memory/",
+        "https://www.bleepingcomputer.com/glossary/solid-state-drive/",
+        "https://www.bleepingcomputer.com/glossary/url/",
+        "https://www.bleepingcomputer.com/glossary/cable-modem/",
+        "https://www.bleepingcomputer.com/glossary/modem/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/glossary/internet-relay-chat/",
+        "https://www.bleepingcomputer.com/glossary/world-wide-web/",
+        "https://www.bleepingcomputer.com/glossary/hostname/",
+        "https://www.bleepingcomputer.com/glossary/domain-name-system/",
+        "https://www.bleepingcomputer.com/glossary/warez/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/startups1.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/startups1.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 214318,
+      "body_preview": "https://www.bleepingcomputer.com/startups/40061/parsecd.exe/\nhttps://www.bleepingcomputer.com/startups/40060/KeePassXC.exe/\nhttps://www.bleepingcomputer.com/startups/40059/PlanetVPN.exe/\nhttps://www.b",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 26925,
+      "top_path_groups": {
+        "40061": 1,
+        "40060": 1,
+        "40059": 1,
+        "40058": 1,
+        "40057": 1,
+        "40056": 1,
+        "40055": 1,
+        "40054": 1,
+        "40053": 1,
+        "40052": 1
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/startups/40061/parsecd.exe/",
+        "https://www.bleepingcomputer.com/startups/40060/KeePassXC.exe/",
+        "https://www.bleepingcomputer.com/startups/40059/PlanetVPN.exe/",
+        "https://www.bleepingcomputer.com/startups/40058/XMouseButtonControl.exe/",
+        "https://www.bleepingcomputer.com/startups/40057/executable.exe/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/startups/5/Enternet.exe/",
+        "https://www.bleepingcomputer.com/startups/4/winrecon.exe/",
+        "https://www.bleepingcomputer.com/startups/3/procguard.exe/",
+        "https://www.bleepingcomputer.com/startups/2/pgaccount.exe/",
+        "https://www.bleepingcomputer.com/startups/1/system32.exe/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/uninstall1.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/uninstall1.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 49848,
+      "body_preview": "https://www.bleepingcomputer.com/uninstall/29490/searchmyfile/\nhttps://www.bleepingcomputer.com/uninstall/29489/okagncigkfokplmopeninonbibkmpogi/\nhttps://www.bleepingcomputer.com/uninstall/29488/gppag",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 4506,
+      "top_path_groups": {
+        "29490": 1,
+        "29489": 1,
+        "29488": 1,
+        "29487": 1,
+        "29486": 1,
+        "29485": 1,
+        "29484": 1,
+        "29483": 1,
+        "29482": 1,
+        "29481": 1
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/uninstall/29490/searchmyfile/",
+        "https://www.bleepingcomputer.com/uninstall/29489/okagncigkfokplmopeninonbibkmpogi/",
+        "https://www.bleepingcomputer.com/uninstall/29488/gppagmpihgceldjoobjbjkcafgacljbd/",
+        "https://www.bleepingcomputer.com/uninstall/29487/The-Desktop-Weather-2.0.1.5000008/",
+        "https://www.bleepingcomputer.com/uninstall/29486/Cloud-Packager-1.13.0.59/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/uninstall/5/180search-Toolbar/",
+        "https://www.bleepingcomputer.com/uninstall/4/123-ZIP/",
+        "https://www.bleepingcomputer.com/uninstall/3/1-Nutty-Santa-Screen-Saver/",
+        "https://www.bleepingcomputer.com/uninstall/2/0Cat-Yellow-Pages-1.0/",
+        "https://www.bleepingcomputer.com/uninstall/1/@Home-Assistant/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/virus-removal1.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/virus-removal1.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 20416,
+      "body_preview": "https://www.bleepingcomputer.com/virus-removal/remove-theonlinesearch.com-search-redirect\nhttps://www.bleepingcomputer.com/virus-removal/remove-smartwebfinder.com-search-redirect\nhttps://www.bleepingc",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 2299,
+      "top_path_groups": {
+        "remove-theonlinesearch.com-search-redirect": 1,
+        "remove-smartwebfinder.com-search-redirect": 1,
+        "how-to-remove-the-pblock-adware-extension": 1,
+        "remove-toksearches.xyz-search-redirect": 1,
+        "remove-smashapps.net-search-redirect": 1,
+        "remove-smashappsearch.com-search-redirect": 1,
+        "remove-bipapp-chrome-extension": 1,
+        "remove-please-allow-to-watch-the-video": 1,
+        "remove-annual-visitor-survey": 1,
+        "remove-chrome-search-contest-2020-scam": 1
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/virus-removal/remove-theonlinesearch.com-search-redirect",
+        "https://www.bleepingcomputer.com/virus-removal/remove-smartwebfinder.com-search-redirect",
+        "https://www.bleepingcomputer.com/virus-removal/how-to-remove-the-pblock-adware-extension",
+        "https://www.bleepingcomputer.com/virus-removal/remove-toksearches.xyz-search-redirect",
+        "https://www.bleepingcomputer.com/virus-removal/remove-smashapps.net-search-redirect"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/virus-removal/privacyconductor",
+        "https://www.bleepingcomputer.com/virus-removal/raptordefence",
+        "https://www.bleepingcomputer.com/virus-removal/onlineguard",
+        "https://www.bleepingcomputer.com/virus-removal/xpdefender",
+        "https://www.bleepingcomputer.com/virus-removal/swiftcleaner"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/downloads1.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/downloads1.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 1910,
+      "body_preview": "https://www.bleepingcomputer.com/download/windows/library-management/\nhttps://www.bleepingcomputer.com/download/windows/desktop-customization/\nhttps://www.bleepingcomputer.com/download/windows/code-ed",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 225,
+      "top_path_groups": {
+        "windows": 37,
+        "mac": 7,
+        "linux": 5,
+        "aswmbr": 1,
+        "gmer": 1,
+        "tdsskiller": 1,
+        "unhide": 1,
+        "malwarebytes-anti-malware": 1,
+        "defogger": 1,
+        "dds": 1
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/download/windows/library-management/",
+        "https://www.bleepingcomputer.com/download/windows/desktop-customization/",
+        "https://www.bleepingcomputer.com/download/windows/code-editors/",
+        "https://www.bleepingcomputer.com/download/windows/development-utilities/",
+        "https://www.bleepingcomputer.com/download/windows/ebooks/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/download/360-total-security/",
+        "https://www.bleepingcomputer.com/download/fileslockerdecrypter/",
+        "https://www.bleepingcomputer.com/download/auroradecrypter/",
+        "https://www.bleepingcomputer.com/download/stopdecrypter/",
+        "https://www.bleepingcomputer.com/download/qualys-browsercheck/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/news1.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/news1.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 532329,
+      "body_preview": "https://www.bleepingcomputer.com/news/security/jadepuffer-ransomware-used-ai-agent-to-automate-entire-attack/\nhttps://www.bleepingcomputer.com/news/security/netnut-proxy-network-disrupted-2-million-in",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 22076,
+      "top_path_groups": {
+        "security": 16182,
+        "microsoft": 3496,
+        "technology": 491,
+        "google": 457,
+        "software": 436,
+        "apple": 191,
+        "artificial-intelligence": 178,
+        "government": 160,
+        "legal": 146,
+        "hardware": 92
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/news/security/jadepuffer-ransomware-used-ai-agent-to-automate-entire-attack/",
+        "https://www.bleepingcomputer.com/news/security/netnut-proxy-network-disrupted-2-million-infected-devices-cut-off/",
+        "https://www.bleepingcomputer.com/news/security/artoken-phaas-exposes-eviltokens-microsoft-365-phishing-toolkit/",
+        "https://www.bleepingcomputer.com/news/artificial-intelligence/claude-fable-5-isnt-permanently-leaving-subscriptions-anthropic-says/",
+        "https://www.bleepingcomputer.com/news/artificial-intelligence/claude-fable-relaunch-disappoints-users-with-nerfed-performance/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/news/security/adobe-releases-security-updates-that-fix-69-vulnerabilities/",
+        "https://www.bleepingcomputer.com/news/security/vulnerability-discovered-in-qnap-qts-operating-system/",
+        "https://www.bleepingcomputer.com/news/gaming/star-wars-battlefront-now-available-in-open-beta/",
+        "https://www.bleepingcomputer.com/news/security/netgear-routers-under-attack-learn-how-to-protect-yourself/",
+        "https://www.bleepingcomputer.com/news/microsoft/microsoft-unveils-the-surface-book-laptop/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/deals1.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/deals1.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 54511,
+      "body_preview": "https://www.bleepingcomputer.com/offer/deals/get-a-year-of-surfshark-one-plus-vpn-data-removal-and-more-for-only-95/\nhttps://www.bleepingcomputer.com/offer/deals/why-pay-monthly-get-access-to-chatgpt-",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 3062,
+      "top_path_groups": {
+        "deals": 3034,
+        "ebooks": 21,
+        "white-papers": 3,
+        "giveaways": 3,
+        "free-courses": 1
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/offer/deals/get-a-year-of-surfshark-one-plus-vpn-data-removal-and-more-for-only-95/",
+        "https://www.bleepingcomputer.com/offer/deals/why-pay-monthly-get-access-to-chatgpt-claude-and-more-for-a-one-time-70/",
+        "https://www.bleepingcomputer.com/offer/deals/a-one-time-20-gets-you-lifetime-access-to-1-000-plus-stackskills-courses/",
+        "https://www.bleepingcomputer.com/offer/deals/just-3-more-days-to-kick-off-summer-with-a-15-sams-club-membership/",
+        "https://www.bleepingcomputer.com/offer/deals/need-more-storage-get-2tb-of-filejump-for-life-for-a-one-time-59/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/offer/deals/new-deal-98-off-a-comptia-it-certification-career-advancement-course-bundle/",
+        "https://www.bleepingcomputer.com/offer/deals/new-deal-93-off-a-cisco-certified-network-associate-ccna-and-professional-ccnp-certification-bundle/",
+        "https://www.bleepingcomputer.com/offer/deals/new-deal-98-off-of-a-cyber-security-professional-training-certification-bundle/",
+        "https://www.bleepingcomputer.com/offer/deals/new-deal-python-programming-pro-elearning-bundle-discounted-84-to-29/",
+        "https://www.bleepingcomputer.com/offer/deals/new-deal-complete-raspberry-pi-2-starter-kit/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/vpn1.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/vpn1.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 2561,
+      "body_preview": "https://www.bleepingcomputer.com/vpn/guides/best-vpns-with-antivirus-included/\nhttps://www.bleepingcomputer.com/vpn/guides/how-to-set-up-a-vpn/\nhttps://www.bleepingcomputer.com/vpn/guides/remove-yours",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 278,
+      "top_path_groups": {
+        "guides": 262,
+        "reviews": 15,
+        "deals": 1
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/vpn/guides/best-vpns-with-antivirus-included/",
+        "https://www.bleepingcomputer.com/vpn/guides/how-to-set-up-a-vpn/",
+        "https://www.bleepingcomputer.com/vpn/guides/remove-yourself-from-internet/",
+        "https://www.bleepingcomputer.com/vpn/reviews/purevpn-review/",
+        "https://www.bleepingcomputer.com/vpn/guides/best-free-mac-vpns/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/vpn/reviews/cyberghost-review/",
+        "https://www.bleepingcomputer.com/vpn/reviews/surfshark-review/",
+        "https://www.bleepingcomputer.com/vpn/guides/vpn-testing-methodology/",
+        "https://www.bleepingcomputer.com/vpn/reviews/expressvpn-review/",
+        "https://www.bleepingcomputer.com/vpn/reviews/nordvpn-review/"
+      ],
+      "lastmod": ""
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/sitemaps/sysadmin1.txt.gz",
+      "kind": "other",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/sitemaps/sysadmin1.txt.gz",
+      "content_type": "application/x-gzip",
+      "server": "cloudflare",
+      "body_length": 342,
+      "body_preview": "https://www.bleepingcomputer.com/sysadmin/guides/best-vulnerability-management-tools/\nhttps://www.bleepingcomputer.com/sysadmin/guides/best-desktop-management-software/\nhttps://www.bleepingcomputer.co",
+      "error": "",
+      "format": "txt-url-list",
+      "entry_count": 25,
+      "top_path_groups": {
+        "guides": 25
+      },
+      "first_samples": [
+        "https://www.bleepingcomputer.com/sysadmin/guides/best-vulnerability-management-tools/",
+        "https://www.bleepingcomputer.com/sysadmin/guides/best-desktop-management-software/",
+        "https://www.bleepingcomputer.com/sysadmin/guides/best-systems-management-tools/",
+        "https://www.bleepingcomputer.com/sysadmin/guides/best-endpoint-protection-solutions/",
+        "https://www.bleepingcomputer.com/sysadmin/guides/best-sccm-alternatives/"
+      ],
+      "last_samples": [
+        "https://www.bleepingcomputer.com/sysadmin/guides/best-network-config-tools/",
+        "https://www.bleepingcomputer.com/sysadmin/guides/best-web-application-firewalls/",
+        "https://www.bleepingcomputer.com/sysadmin/guides/best-free-syslog-servers/",
+        "https://www.bleepingcomputer.com/sysadmin/guides/best-network-monitoring-tools/",
+        "https://www.bleepingcomputer.com/sysadmin/guides/best-rmm-software/"
+      ],
+      "lastmod": ""
+    }
+  ]
+}

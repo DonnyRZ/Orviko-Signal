@@ -1,0 +1,50 @@
+{
+  "range": {
+    "start": 430,
+    "end": 629
+  },
+  "checked_pages": 200,
+  "ok_pages": 200,
+  "non_ok_pages": 0,
+  "first_ok_page": 430,
+  "last_ok_page": 629,
+  "top_group_patterns": [
+    {
+      "pattern": "2017:200",
+      "pages": 64
+    },
+    {
+      "pattern": "2018:200",
+      "pages": 58
+    },
+    {
+      "pattern": "2019:200",
+      "pages": 56
+    },
+    {
+      "pattern": "2020:200",
+      "pages": 13
+    },
+    {
+      "pattern": "2016:200",
+      "pages": 5
+    },
+    {
+      "pattern": "2019:107, 2020:93",
+      "pages": 1
+    },
+    {
+      "pattern": "2018:141, 2019:59",
+      "pages": 1
+    },
+    {
+      "pattern": "2018:124, 2017:76",
+      "pages": 1
+    },
+    {
+      "pattern": "2016:158, 2017:42",
+      "pages": 1
+    }
+  ],
+  "sample_non_ok_pages": []
+}

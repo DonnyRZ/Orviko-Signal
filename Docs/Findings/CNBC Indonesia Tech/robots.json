@@ -1,0 +1,56 @@
+{
+  "url": "https://www.cnbcindonesia.com/robots.txt",
+  "sitemaps": [
+    "https://www.cnbcindonesia.com/sitemap.xml"
+  ],
+  "groups": [
+    {
+      "user_agents": [
+        "Googlebot"
+      ],
+      "allow": [],
+      "disallow": [
+        "*/embed",
+        "*/logout",
+        "*/search",
+        "*/?",
+        "/*?",
+        "*/4905536",
+        "*/api$",
+        "*/api/",
+        "*/partner",
+        "/*/indeks/*/",
+        "/indeks/*"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [],
+      "other": []
+    }
+  ],
+  "wildcard_groups": [
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [],
+      "other": []
+    }
+  ],
+  "line_count": 17,
+  "status": 200,
+  "final_url": "https://www.cnbcindonesia.com/robots.txt",
+  "content_type": "text/plain",
+  "body_preview": "User-agent: Googlebot\nDisallow: */embed\nDisallow: */logout\nDisallow: */search\nDisallow: */?\nDisallow: /*?\nDisallow: */4905536\nDisallow: */api$\nDisallow: */api/\nDisallow: */partner\nDisallow: /*/indeks/*/\nDisallow: /indeks/* \n\nUser-agent: *\nAllow: /\n\nSitemap: https://www.cnbcindonesia.com/sitemap.xml",
+  "error": ""
+}

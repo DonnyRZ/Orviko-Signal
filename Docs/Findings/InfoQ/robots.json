@@ -1,0 +1,262 @@
+{
+  "url": "https://www.infoq.com/robots.txt",
+  "sitemaps": [
+    "https://www.infoq.com/sitemap.xml"
+  ],
+  "groups": [
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [],
+      "disallow": [
+        "/metrics/ajaxMetricsLogAction.action",
+        "/fr/Flash",
+        "/br/Decorators",
+        "/jp/Flash",
+        "/social/",
+        "/fr/social/",
+        "/br/social/",
+        "/cn/social/",
+        "/jp/social/",
+        "/cn/",
+        "/url/",
+        "/vendorcontent/",
+        "/scripts/"
+      ],
+      "other": [
+        {
+          "key": "crawl-delay",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "user_agents": [
+        "rogerbot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/metrics/ajaxMetricsLogAction.action",
+        "/CN1",
+        "/fr/Flash",
+        "/br/Decorators",
+        "/jp/Flash",
+        "/social/",
+        "/fr/social/",
+        "/br/social/",
+        "/cn/social/",
+        "/jp/social/",
+        "/cn/",
+        "/url/",
+        "/vendorcontent/",
+        "/scripts/"
+      ],
+      "other": [
+        {
+          "key": "crawl-delay",
+          "value": "10"
+        }
+      ]
+    },
+    {
+      "user_agents": [
+        "Baiduspider"
+      ],
+      "allow": [],
+      "disallow": [
+        "/metrics/ajaxMetricsLogAction.action",
+        "/CN1",
+        "/fr/Flash",
+        "/br/Decorators",
+        "/jp/Flash",
+        "/social/",
+        "/fr/social/",
+        "/br/social/",
+        "/cn/social/",
+        "/jp/social/",
+        "/cn/",
+        "/url/",
+        "/vendorcontent/",
+        "/scripts/"
+      ],
+      "other": [
+        {
+          "key": "crawl-delay",
+          "value": "10"
+        }
+      ]
+    },
+    {
+      "user_agents": [
+        "Sogou Spider"
+      ],
+      "allow": [],
+      "disallow": [
+        "/metrics/ajaxMetricsLogAction.action",
+        "/CN1",
+        "/fr/Flash",
+        "/br/Decorators",
+        "/jp/Flash",
+        "/social/",
+        "/fr/social/",
+        "/br/social/",
+        "/cn/social/",
+        "/jp/social/",
+        "/cn/",
+        "/url/",
+        "/vendorcontent/",
+        "/scripts/"
+      ],
+      "other": [
+        {
+          "key": "crawl-delay",
+          "value": "10"
+        }
+      ]
+    },
+    {
+      "user_agents": [
+        "Sogou*"
+      ],
+      "allow": [],
+      "disallow": [
+        "/metrics/ajaxMetricsLogAction.action",
+        "/CN1",
+        "/fr/Flash",
+        "/br/Decorators",
+        "/jp/Flash",
+        "/social/",
+        "/fr/social/",
+        "/br/social/",
+        "/cn/social/",
+        "/jp/social/",
+        "/cn/",
+        "/url/",
+        "/vendorcontent/",
+        "/scripts/"
+      ],
+      "other": [
+        {
+          "key": "crawl-delay",
+          "value": "10"
+        }
+      ]
+    },
+    {
+      "user_agents": [
+        "ScoutJet"
+      ],
+      "allow": [],
+      "disallow": [
+        "/metrics/ajaxMetricsLogAction.action",
+        "/CN1",
+        "/fr/Flash",
+        "/br/Decorators",
+        "/jp/Flash",
+        "/social/",
+        "/fr/social/",
+        "/br/social/",
+        "/cn/social/",
+        "/jp/social/",
+        "/cn/",
+        "/url/",
+        "/vendorcontent/",
+        "/scripts/"
+      ],
+      "other": [
+        {
+          "key": "crawl-delay",
+          "value": "20"
+        }
+      ]
+    },
+    {
+      "user_agents": [
+        "dotbot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/metrics/ajaxMetricsLogAction.action",
+        "/CN1",
+        "/fr/Flash",
+        "/br/Decorators",
+        "/jp/Flash",
+        "/social/",
+        "/fr/social/",
+        "/br/social/",
+        "/cn/social/",
+        "/jp/social/",
+        "/cn/",
+        "/url/",
+        "/vendorcontent/",
+        "/scripts/"
+      ],
+      "other": [
+        {
+          "key": "crawl-delay",
+          "value": "20"
+        }
+      ]
+    },
+    {
+      "user_agents": [
+        "dotbot"
+      ],
+      "allow": [],
+      "disallow": [],
+      "other": [
+        {
+          "key": "crawl-delay",
+          "value": "20"
+        }
+      ]
+    },
+    {
+      "user_agents": [
+        "trendkite-akashic-crawler"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    }
+  ],
+  "wildcard_groups": [
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [],
+      "disallow": [
+        "/metrics/ajaxMetricsLogAction.action",
+        "/fr/Flash",
+        "/br/Decorators",
+        "/jp/Flash",
+        "/social/",
+        "/fr/social/",
+        "/br/social/",
+        "/cn/social/",
+        "/jp/social/",
+        "/cn/",
+        "/url/",
+        "/vendorcontent/",
+        "/scripts/"
+      ],
+      "other": [
+        {
+          "key": "crawl-delay",
+          "value": "3"
+        }
+      ]
+    }
+  ],
+  "line_count": 125,
+  "status": "manual",
+  "final_url": "https://www.infoq.com/robots.txt",
+  "content_type": "text/plain; charset=UTF-8",
+  "body_preview": "Sitemap: https://www.infoq.com/sitemap.xml\n\nUser-agent: *\nDisallow: /metrics/ajaxMetricsLogAction.action\nDisallow: /fr/Flash\nDisallow: /br/Decorators\nDisallow: /jp/Flash\nDisallow: /social/\nDisallow: /fr/social/\nDisallow: /br/social/\nDisallow: /cn/social/\nDisallow: /jp/social/\nDisallow: /cn/\nDisallow: /url/\nDisallow: /vendorcontent/\nDisallow: /scripts/\nCrawl-delay: 3\n\nUser-agent: rogerbot\nDisallow: /metrics/ajaxMetricsLogAction.action\nDisallow: /CN1\nDisallow: /fr/Flash\nDisallow: /br/Decorators\nDi",
+  "error": "",
+  "source_mode": "manual"
+}

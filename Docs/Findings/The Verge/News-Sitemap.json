@@ -1,0 +1,133 @@
+{
+  "url": "https://www.theverge.com/sitemaps/google_news",
+  "root_tag": "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset",
+  "entry_count": 18,
+  "items": [
+    {
+      "loc": "https://www.theverge.com/science/961459/nasa-emergency-save-swift-observatory-katalyst-space-technologies",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-04T19:06:27+00:00",
+      "title": "NASA launched an emergency mission to stop the Swift Observatory from crashing to Earth"
+    },
+    {
+      "loc": "https://www.theverge.com/policy/961449/white-house-mamdani-heatwave-deletion",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-04T16:19:06+00:00",
+      "title": "White House deletes thousands of web pages about energy conservation as heatwave slams US"
+    },
+    {
+      "loc": "https://www.theverge.com/gadgets/960753/matic-robot-vacuum-mop-price-increase-cost-buy",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-04T16:00:00+00:00",
+      "title": "Matic’s robot vacuum is getting a $250 price hike in September"
+    },
+    {
+      "loc": "https://www.theverge.com/entertainment/960958/flatbush-zombies-erick-the-architect-interview",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-04T15:00:00+00:00",
+      "title": "Flatbush Zombies’ Erick the Architect misses his BlackBerry keyboard"
+    },
+    {
+      "loc": "https://www.theverge.com/tech/960837/epomaker-rt98-mechanical-keyboard-modular-numpad-review",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-04T14:00:00+00:00",
+      "title": "Hey number pad lovers, this is a keyboard we can finally agree on"
+    },
+    {
+      "loc": "https://www.theverge.com/tech/960509/ikko-mindone-pro-hands-on",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-04T13:00:00+00:00",
+      "title": "The square-ish phone that I wanted to love"
+    },
+    {
+      "loc": "https://www.theverge.com/tech/960854/ai-fanfiction-ao3-claude-detector",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-04T12:00:00+00:00",
+      "title": "The fanfiction community is at war with AI — and itself"
+    },
+    {
+      "loc": "https://www.theverge.com/tech/961332/qi-active-cooling-really-works",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-04T07:00:00+00:00",
+      "title": "Qi fan fan"
+    },
+    {
+      "loc": "https://www.theverge.com/tech/961387/amazon-2023-fire-hd-10-tablet-4gb-update",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-03T17:33:55+00:00",
+      "title": "Amazon updated 2023’s Fire HD 10 tablet with 4GB of RAM"
+    },
+    {
+      "loc": "https://www.theverge.com/policy/961004/world-cup-america-250-surveillance-drones-cameras",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-03T15:00:00+00:00",
+      "title": "While you’re watching the World Cup, the feds may be watching you"
+    },
+    {
+      "loc": "https://www.theverge.com/tech/961362/godox-c100-digital-camera-transparent-lcd-screen",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-03T14:51:38+00:00",
+      "title": "This slim camera has a transparent LCD screen for a viewfinder"
+    },
+    {
+      "loc": "https://www.theverge.com/tech/961297/trump-mobile-t1-phone-first-impressions",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-03T14:41:11+00:00",
+      "title": "I finally got my Trump phone"
+    },
+    {
+      "loc": "https://www.theverge.com/column/960832/optimizer-hydration-electrolytes-health-heat-wave",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-03T14:00:00+00:00",
+      "title": "Hydration isn’t complicated: Just drink water"
+    },
+    {
+      "loc": "https://www.theverge.com/ai-artificial-intelligence/961311/anthropic-claude-science-ai-drug-development",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-03T13:56:52+00:00",
+      "title": "Anthropic wants to develop its own drugs"
+    },
+    {
+      "loc": "https://www.theverge.com/tech/961285/jon-prosser-apple-lawsuit-response-ios-leak",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-03T13:12:35+00:00",
+      "title": "Jon Prosser responds to Apple lawsuit by blaming the other guy"
+    },
+    {
+      "loc": "https://www.theverge.com/entertainment/960665/the-verge-2026-summer-in-out-list",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-03T13:00:00+00:00",
+      "title": "The Verge’s annual summer ‘in’ and ‘out’ list"
+    },
+    {
+      "loc": "https://www.theverge.com/entertainment/960985/apple-tv-hits-2026",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-03T12:00:00+00:00",
+      "title": "Apple TV is hitting its stride"
+    },
+    {
+      "loc": "https://www.theverge.com/ai-artificial-intelligence/961265/midjourney-medical-ultrasound-scanner-behind-the-scenes-video",
+      "publication_name": "The Verge",
+      "language": "en",
+      "publication_date": "2026-07-03T11:49:10+00:00",
+      "title": "A behind-the-scenes look at Midjourney’s medical scanner leaves many questions unanswered"
+    }
+  ]
+}

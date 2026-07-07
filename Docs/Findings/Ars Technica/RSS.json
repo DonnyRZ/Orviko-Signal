@@ -1,0 +1,63 @@
+{
+  "homepage": {
+    "url": "https://arstechnica.com/",
+    "status": 202,
+    "final_url": "https://arstechnica.com/",
+    "content_type": "text/html; charset=UTF-8",
+    "body_length": 0,
+    "alternate_links": [],
+    "canonical": ""
+  },
+  "feeds": [
+    {
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "status": 200,
+      "final_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "content_type": "text/xml; charset=utf-8",
+      "root_tag": "rss",
+      "item_count_visible": 20,
+      "sample_titles": [
+        "Chemical accidents rise as Trump administration proposes weakening safety rules",
+        "The missing 500 million: Cosmic bombardment melted Earth's first crust",
+        "Review: Supergirl is not the disaster its low box office suggests",
+        "When the ability to smell goes away",
+        "A martian rock has lots of carbon on it, and it's not clear why"
+      ]
+    },
+    {
+      "url": "https://arstechnica.com/feed/",
+      "status": 200,
+      "final_url": "https://arstechnica.com/feed/",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "root_tag": "rss",
+      "item_count_visible": 20,
+      "sample_titles": [
+        "Chemical accidents rise as Trump administration proposes weakening safety rules",
+        "The missing 500 million: Cosmic bombardment melted Earth's first crust",
+        "Review: Supergirl is not the disaster its low box office suggests",
+        "When the ability to smell goes away",
+        "A martian rock has lots of carbon on it, and it's not clear why"
+      ]
+    },
+    {
+      "url": "https://arstechnica.com/rss/",
+      "status": "error",
+      "error": "no element found: line 1, column 0"
+    },
+    {
+      "url": "https://arstechnica.com/feed",
+      "status": 200,
+      "final_url": "https://arstechnica.com/feed/",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "root_tag": "rss",
+      "item_count_visible": 20,
+      "sample_titles": [
+        "Chemical accidents rise as Trump administration proposes weakening safety rules",
+        "The missing 500 million: Cosmic bombardment melted Earth's first crust",
+        "Review: Supergirl is not the disaster its low box office suggests",
+        "When the ability to smell goes away",
+        "A martian rock has lots of carbon on it, and it's not clear why"
+      ]
+    }
+  ]
+}

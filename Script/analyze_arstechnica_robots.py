@@ -1,0 +1,169 @@
+import json
+import ssl
+import urllib.request
+from pathlib import Path
+
+
+ROBOTS_URL = "https://arstechnica.com/robots.txt"
+OUTPUT_DIR = Path(r"C:\Project\ORVIKO Signal\Docs\Findings\Ars Technica")
+
+
+def fetch_text(url: str) -> str:
+    request = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/138.0 Safari/537.36"
+            )
+        },
+    )
+    context = ssl.create_default_context()
+    with urllib.request.urlopen(request, timeout=30, context=context) as response:
+        return response.read().decode("utf-8", errors="replace")
+
+
+def parse_robots(text: str) -> dict:
+    lines = [line.strip() for line in text.splitlines()]
+    sitemaps = []
+    groups = []
+    current_group = None
+    last_directive_was_user_agent = False
+
+    for line in lines:
+        if not line or line.startswith("#"):
+            continue
+        if ":" not in line:
+            continue
+
+        key, value = line.split(":", 1)
+        key = key.strip().lower()
+        value = value.strip()
+
+        if key == "sitemap":
+            sitemaps.append(value)
+            continue
+
+        if key == "user-agent":
+            if current_group is not None and last_directive_was_user_agent:
+                current_group["user_agents"].append(value)
+            else:
+                current_group = {
+                    "user_agents": [value],
+                    "allow": [],
+                    "disallow": [],
+                    "other": [],
+                }
+                groups.append(current_group)
+            last_directive_was_user_agent = True
+            continue
+
+        if current_group is None:
+            continue
+
+        last_directive_was_user_agent = False
+        if key == "allow":
+            current_group["allow"].append(value)
+        elif key == "disallow":
+            current_group["disallow"].append(value)
+        else:
+            current_group["other"].append({"key": key, "value": value})
+
+    wildcard_groups = [group for group in groups if "*" in group["user_agents"]]
+
+    return {
+        "url": ROBOTS_URL,
+        "sitemaps": sitemaps,
+        "groups": groups,
+        "wildcard_groups": wildcard_groups,
+        "line_count": len(lines),
+    }
+
+
+def build_markdown(data: dict) -> str:
+    lines = [
+        "# Ars Technica - Robots",
+        "",
+        "## Sumber",
+        "",
+        f"- `{data['url']}`",
+        "",
+        "## Hasil Pemeriksaan",
+        "",
+        "- `robots.txt` tersedia dan dapat diakses.",
+        f"- Jumlah grup user-agent yang terlihat: `{len(data['groups'])}`",
+        f"- Jumlah sitemap yang diumumkan: `{len(data['sitemaps'])}`",
+        "",
+        "## Aturan untuk `User-agent: *`",
+        "",
+        f"- Jumlah blok wildcard yang terlihat: `{len(data['wildcard_groups'])}`",
+        "",
+    ]
+
+    if data["wildcard_groups"]:
+        for idx, wildcard in enumerate(data["wildcard_groups"], start=1):
+            lines.append(f"### Blok Wildcard {idx}")
+            lines.append("")
+            if wildcard["allow"]:
+                lines.append("Allow:")
+                for item in wildcard["allow"]:
+                    lines.append(f"- `{item}`")
+            if wildcard["disallow"]:
+                lines.append("Disallow:")
+                for item in wildcard["disallow"]:
+                    lines.append(f"- `{item}`")
+            if wildcard["other"]:
+                lines.append("Aturan lain:")
+                for item in wildcard["other"]:
+                    lines.append(f"- `{item['key']}: {item['value']}`")
+            lines.append("")
+    else:
+        lines.append("- Tidak ditemukan blok wildcard.")
+        lines.append("")
+
+    lines.extend(["## Sitemap yang Diumumkan", ""])
+    if data["sitemaps"]:
+        for sitemap in data["sitemaps"]:
+            lines.append(f"- `{sitemap}`")
+    else:
+        lines.append("- Tidak ditemukan deklarasi sitemap di `robots.txt`.")
+
+    lines.extend(
+        [
+            "",
+            "## Kesimpulan Awal",
+            "",
+            "- Dokumen ini baru mencatat aturan `robots.txt` sebagai dasar discovery.",
+            "- Keputusan final tentang jalur discovery Ars Technica akan ditentukan setelah feed dan sitemap selesai diperiksa.",
+            "",
+            "## Catatan Raw",
+            "",
+            "- Raw `robots.txt` disimpan terpisah untuk referensi audit.",
+        ]
+    )
+
+    return "\n".join(lines) + "\n"
+
+
+def main() -> int:
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    raw_text = fetch_text(ROBOTS_URL)
+    data = parse_robots(raw_text)
+
+    (OUTPUT_DIR / "robots.raw.txt").write_text(raw_text, encoding="utf-8")
+    (OUTPUT_DIR / "robots.json").write_text(
+        json.dumps(data, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+    (OUTPUT_DIR / "robots.md").write_text(
+        build_markdown(data),
+        encoding="utf-8",
+    )
+
+    print(f"Saved results to: {OUTPUT_DIR}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

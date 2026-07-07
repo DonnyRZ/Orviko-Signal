@@ -1,0 +1,959 @@
+{
+  "summary": {
+    "audited_articles": 20,
+    "field_consistency": {
+      "canonical_url": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "title_tag": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "og_title": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "twitter_title": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "meta_description": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "published_at_meta": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "json_ld_present": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "news_article_json_ld": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "og_image": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "article_paragraphs_in_initial_html": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      }
+    }
+  },
+  "details": [
+    {
+      "index": 1,
+      "feed_title": "Mau beli PS4 di 2026? Ini bedanya PS4 HEN dan Original dari Sony",
+      "feed_pub_date": "Fri, 02 Jan 2026 09:23:34 +0700",
+      "url": "https://www.antaranews.com/berita/5330305/mau-beli-ps4-di-2026-ini-bedanya-ps4-hen-dan-original-dari-sony",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5330305/mau-beli-ps4-di-2026-ini-bedanya-ps4-hen-dan-original-dari-sony",
+        "title_tag": "Mau beli PS4 di 2026? Ini bedanya PS4 HEN dan Original dari Sony - ANTARA News",
+        "og_title": "Mau beli PS4 di 2026? Ini bedanya PS4 HEN dan Original dari Sony",
+        "twitter_title": "Mau beli PS4 di 2026? Ini bedanya PS4 HEN dan Original dari Sony",
+        "meta_description": "Memasuki awal tahun 2026, keinginan untuk memiliki konsol game seperti PlayStation 4 masih cukup tinggi, terutama bagi pencinta game yang ingin menikmati ...",
+        "published_at_meta": "2026-01-02T09:23:34+07:00",
+        "published_at_json_ld": "2026-01-02T09:23:34+07:00",
+        "headline_json_ld": "Mau beli PS4 di 2026? Ini bedanya PS4 HEN dan Original dari Sony",
+        "image_og": "https://cdn.antaranews.com/cache/1200x800/2022/02/10/pexels-jaroslav-nymbursky-687811.jpg",
+        "image_json_ld": "https://cdn.antaranews.com/cache/1200x800/2022/02/10/pexels-jaroslav-nymbursky-687811.jpg",
+        "article_paragraph_count_raw": 40,
+        "article_paragraph_count_meaningful": 27,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Memasuki awal tahun 2026, keinginan untuk memiliki konsol game seperti PlayStation 4 masih cukup tinggi, terutama bagi pencinta game yang ingin menikmati berbagai judul populer dengan harga yang kini semakin terjangkau.",
+          "Namun, sebelum memutuskan membeli PS4, ada satu hal penting yang perlu dipahami, yakni perbedaan antara PS4 HEN dan PS4 Original. Tanpa pemahaman yang tepat, calon pembeli bisa keliru memilih sesuai kebutuhan dan berujung penyesalan di kemudian hari.",
+          "Oleh karena itu, penting untuk mengetahui apa saja perbedaan di antara keduanya. Berikut ini ulasan lengkap yang dirangkum dari berbagai sumber."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 2,
+      "feed_title": "Cara cek update HyperOS 3 dan daftar HP Xiaomi yang kebagian di China",
+      "feed_pub_date": "Wed, 24 Dec 2025 08:43:47 +0700",
+      "url": "https://www.antaranews.com/berita/5319967/cara-cek-update-hyperos-3-dan-daftar-hp-xiaomi-yang-kebagian-di-china",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5319967/cara-cek-update-hyperos-3-dan-daftar-hp-xiaomi-yang-kebagian-di-china",
+        "title_tag": "Cara cek update HyperOS 3 dan daftar HP Xiaomi yang kebagian di China - ANTARA News",
+        "og_title": "Cara cek update HyperOS 3 dan daftar HP Xiaomi yang kebagian di China",
+        "twitter_title": "Cara cek update HyperOS 3 dan daftar HP Xiaomi yang kebagian di China",
+        "meta_description": "Xiaomi resmi melanjutkan pengembangan sistem operasinya dengan menghadirkan HyperOS 3 yang berbasis Android 16. Pembaruan ini membawa sejumlah peningkatan ...",
+        "published_at_meta": "2025-12-24T08:43:47+07:00",
+        "published_at_json_ld": "2025-12-24T08:43:47+07:00",
+        "headline_json_ld": "Cara cek update HyperOS 3 dan daftar HP Xiaomi yang kebagian di China",
+        "image_og": "https://cdn.antaranews.com/cache/1200x800/2025/09/09/InShot_20250909_181534706.jpg",
+        "image_json_ld": "https://cdn.antaranews.com/cache/1200x800/2025/09/09/InShot_20250909_181534706.jpg",
+        "article_paragraph_count_raw": 40,
+        "article_paragraph_count_meaningful": 26,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Xiaomi resmi melanjutkan pengembangan sistem operasinya dengan menghadirkan HyperOS 3 yang berbasis Android 16. Pembaruan ini membawa sejumlah peningkatan dari sisi performa, keamanan, hingga pengalaman antarmuka bagi pengguna perangkat Xiaomi dan Redmi.",
+          "Seiring mulai digulirkan-nya update di China, banyak pengguna yang ingin mengetahui daftar lengkap ponsel Xiaomi dan Redmi yang kebagian HyperOS 3, sekaligus cara mengecek apakah perangkat mereka sudah mendapatkan pembaruan tersebut.",
+          "Berikut penjelasan lebih lanjut mengenai cara untuk mengecek pembaruan-nya dan daftar HP yang mendapatkan HyperOS 3 di China dan berdasarkan informasi yang telah dihimpun dari berbagai sumber."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 3,
+      "feed_title": "Perbandingan PS4 dan PS5, masih layakkah PS4 di akhir tahun 2025?",
+      "feed_pub_date": "Tue, 23 Dec 2025 20:16:37 +0700",
+      "url": "https://www.antaranews.com/berita/5319412/perbandingan-ps4-dan-ps5-masih-layakkah-ps4-di-akhir-tahun-2025",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5319412/perbandingan-ps4-dan-ps5-masih-layakkah-ps4-di-akhir-tahun-2025",
+        "title_tag": "Perbandingan PS4 dan PS5, masih layakkah PS4 di akhir tahun 2025? - ANTARA News",
+        "og_title": "Perbandingan PS4 dan PS5, masih layakkah PS4 di akhir tahun 2025?",
+        "twitter_title": "Perbandingan PS4 dan PS5, masih layakkah PS4 di akhir tahun 2025?",
+        "meta_description": "Perkembangan konsol game terus mengalami kemajuan pesat, terutama sejak kehadiran PlayStation 5 yang membawa berbagai peningkatan signifikan dibandingkan ...",
+        "published_at_meta": "2025-12-23T20:16:37+07:00",
+        "published_at_json_ld": "2025-12-23T20:16:37+07:00",
+        "headline_json_ld": "Perbandingan PS4 dan PS5, masih layakkah PS4 di akhir tahun 2025?",
+        "image_og": "https://cdn.antaranews.com/cache/1200x800/2022/02/10/pexels-jaroslav-nymbursky-687811.jpg",
+        "image_json_ld": "https://cdn.antaranews.com/cache/1200x800/2022/02/10/pexels-jaroslav-nymbursky-687811.jpg",
+        "article_paragraph_count_raw": 33,
+        "article_paragraph_count_meaningful": 24,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Perkembangan konsol game terus mengalami kemajuan pesat, terutama sejak kehadiran PlayStation 5 yang membawa berbagai peningkatan signifikan dibandingkan pendahulunya, PlayStation 4.",
+          "Meski demikian, PS4 masih menjadi pilihan banyak gamer hingga kini, terutama karena koleksi gamenya yang melimpah dan harga yang semakin terjangkau. Memasuki jelang pergantian tahun ke 2026, perbandingan antara PS5 dan PS4 menjadi topik menarik untuk dibahas, termasuk menilai apakah PS4 masih layak dibeli di tengah dominasi konsol generasi terbaru.",
+          "Untuk mengetahuinya, berikut ulasan perbandingan antara PS4 dan PS5 yang dapat menjadi bahan pertimbangan dalam menentukan apakah PS4 masih layak dibeli, berdasarkan informasi yang dihimpun dari berbagai sumber."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 4,
+      "feed_title": "Cara update iOS 26.2 dan daftar perangkat yang tersedia update",
+      "feed_pub_date": "Fri, 19 Dec 2025 06:27:47 +0700",
+      "url": "https://www.antaranews.com/berita/5312440/cara-update-ios-262-dan-daftar-perangkat-yang-tersedia-update",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5312440/cara-update-ios-262-dan-daftar-perangkat-yang-tersedia-update",
+        "title_tag": "Cara update iOS 26.2 dan daftar perangkat yang tersedia update - ANTARA News",
+        "og_title": "Cara update iOS 26.2 dan daftar perangkat yang tersedia update",
+        "twitter_title": "Cara update iOS 26.2 dan daftar perangkat yang tersedia update",
+        "meta_description": "Apple resmi merilis pembaruan sistem operasi terbaru untuk iPhone, yaitu iOS 26.2. Pembaruan ini memiliki beberapa fitur baru, perbaikan bug, serta ...",
+        "published_at_meta": "2025-12-19T06:27:47+07:00",
+        "published_at_json_ld": "2025-12-19T06:27:47+07:00",
+        "headline_json_ld": "Cara update iOS 26.2 dan daftar perangkat yang tersedia update",
+        "image_og": "https://cdn.antaranews.com/cache/1200x800/2025/08/13/InShot_20250725_114353577.jpg",
+        "image_json_ld": "https://cdn.antaranews.com/cache/1200x800/2025/08/13/InShot_20250725_114353577.jpg",
+        "article_paragraph_count_raw": 25,
+        "article_paragraph_count_meaningful": 19,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Apple resmi merilis pembaruan sistem operasi terbaru untuk iPhone, yaitu iOS 26.2. Pembaruan ini memiliki beberapa fitur baru, perbaikan bug, serta peningkatan sistem keamanan untuk memberikan perlindungan yang lebih optimal bagi pengguna.",
+          "Lalu, bagaimana cara pengguna iPhone mendapatkan dan menginstal pembaruan iOS 26.2 ini?",
+          "Baca juga: WhatsApp hadirkan fitur terjemahan pesan di Android dan iOS"
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 5,
+      "feed_title": "Rekomendasi aplikasi game matematika yang seru untuk dimainkan anak",
+      "feed_pub_date": "Wed, 17 Dec 2025 08:39:35 +0700",
+      "url": "https://www.antaranews.com/berita/5308708/rekomendasi-aplikasi-game-matematika-yang-seru-untuk-dimainkan-anak",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5308708/rekomendasi-aplikasi-game-matematika-yang-seru-untuk-dimainkan-anak",
+        "title_tag": "Rekomendasi aplikasi game matematika yang seru untuk dimainkan anak - ANTARA News",
+        "og_title": "Rekomendasi aplikasi game matematika yang seru untuk dimainkan anak",
+        "twitter_title": "Rekomendasi aplikasi game matematika yang seru untuk dimainkan anak",
+        "meta_description": "Bagi sebagian anak, matematika sering dianggap sebagai pelajaran yang sulit dan membosankan. Angka, rumus, dan soal hitungan suka membuat anak cepat ...",
+        "published_at_meta": "2025-12-17T08:39:35+07:00",
+        "published_at_json_ld": "2025-12-17T08:39:35+07:00",
+        "headline_json_ld": "Rekomendasi aplikasi game matematika yang seru untuk dimainkan anak",
+        "image_og": "https://cdn.antaranews.com/cache/1200x800/2024/03/07/WhatsApp-Image-2024-03-04-at-18.27.58.jpeg",
+        "image_json_ld": "https://cdn.antaranews.com/cache/1200x800/2024/03/07/WhatsApp-Image-2024-03-04-at-18.27.58.jpeg",
+        "article_paragraph_count_raw": 41,
+        "article_paragraph_count_meaningful": 30,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Bagi sebagian anak, matematika sering dianggap sebagai pelajaran yang sulit dan membosankan. Angka, rumus, dan soal hitungan suka membuat anak cepat kehilangan minat belajar.",
+          "Padahal, kemampuan numerik merupakan pelajaran penting yang dibutuhkan sejak dini. Namun tak perlu khawatir, perkembangan teknologi kini menghadirkan cara belajar matematika yang lebih menyenangkan melalui berbagai aplikasi game di smartphone.",
+          "Sehingga, belajar tidak lagi harus berhadapan dengan buku latihan. Dengan visual yang menarik serta konsep alur permainan yang interaktif, game ini mengubah suasana belajar matematika menjadi lebih santai dan seru."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 6,
+      "feed_title": "Cara menghapus akun user di PlayStation 4 tanpa mengganggu akun lain",
+      "feed_pub_date": "Wed, 17 Dec 2025 08:25:47 +0700",
+      "url": "https://www.antaranews.com/berita/5308687/cara-menghapus-akun-user-di-playstation-4-tanpa-mengganggu-akun-lain",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5308687/cara-menghapus-akun-user-di-playstation-4-tanpa-mengganggu-akun-lain",
+        "title_tag": "Cara menghapus akun user di PlayStation 4 tanpa mengganggu akun lain - ANTARA News",
+        "og_title": "Cara menghapus akun user di PlayStation 4 tanpa mengganggu akun lain",
+        "twitter_title": "Cara menghapus akun user di PlayStation 4 tanpa mengganggu akun lain",
+        "meta_description": "PlayStation 4 memungkinkan penggunanya memiliki lebih dari satu user atau profil pengguna dalam satu konsol. Fitur ini memudahkan setiap pengguna menyimpan ...",
+        "published_at_meta": "2025-12-17T08:25:47+07:00",
+        "published_at_json_ld": "2025-12-17T08:25:47+07:00",
+        "headline_json_ld": "Cara menghapus akun user di PlayStation 4 tanpa mengganggu akun lain",
+        "image_og": "https://cdn.antaranews.com/cache/1200x800/2025/02/11/PS-copy.jpg",
+        "image_json_ld": "https://cdn.antaranews.com/cache/1200x800/2025/02/11/PS-copy.jpg",
+        "article_paragraph_count_raw": 24,
+        "article_paragraph_count_meaningful": 21,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - PlayStation 4 memungkinkan penggunanya memiliki lebih dari satu user atau profil pengguna dalam satu konsol. Fitur ini memudahkan setiap pengguna menyimpan data permainan, pencapaian, serta pengaturan pribadi secara terpisah.",
+          "Namun, ada kalanya sebuah profil akun perlu dihapus, baik karena sudah tidak digunakan, ingin mengganti akun, atau sekadar merapikan pengaturan konsol. Karena jumlah profil akun yang dapat terhubung dalam satu konsol PS4 dibatasi maksimal 16 akun, pengguna perlu mengelola daftar akun tersebut dengan bijak.",
+          "Oleh sebab itu, menghapus profil yang sudah tidak digunakan menjadi salah satu cara untuk mengosongkan ruang akun sekaligus menjaga konsol tetap tertata dan optimal."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 7,
+      "feed_title": "Cara keluar grup WhatsApp diam-diam, notifikasi hanya muncul ke admin",
+      "feed_pub_date": "Fri, 12 Dec 2025 17:33:31 +0700",
+      "url": "https://www.antaranews.com/berita/5301658/cara-keluar-grup-whatsapp-diam-diam-notifikasi-hanya-muncul-ke-admin",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5301658/cara-keluar-grup-whatsapp-diam-diam-notifikasi-hanya-muncul-ke-admin",
+        "title_tag": "Cara keluar grup WhatsApp diam-diam, notifikasi hanya muncul ke admin - ANTARA News",
+        "og_title": "Cara keluar grup WhatsApp diam-diam, notifikasi hanya muncul ke admin",
+        "twitter_title": "Cara keluar grup WhatsApp diam-diam, notifikasi hanya muncul ke admin",
+        "meta_description": "Keluar dari sebuah grup WhatsApp kerap menimbulkan rasa sungkan, terutama jika anggotanya terdiri dari rekan kerja, keluarga, atau komunitas tertentu. Kini, ...",
+        "published_at_meta": "2025-12-12T17:33:31+07:00",
+        "published_at_json_ld": "2025-12-12T17:33:31+07:00",
+        "headline_json_ld": "Cara keluar grup WhatsApp diam-diam, notifikasi hanya muncul ke admin",
+        "image_og": "https://cdn.antaranews.com/cache/1200x800/2025/04/11/aplikasiWA.jpg",
+        "image_json_ld": "https://cdn.antaranews.com/cache/1200x800/2025/04/11/aplikasiWA.jpg",
+        "article_paragraph_count_raw": 23,
+        "article_paragraph_count_meaningful": 20,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Keluar dari sebuah grup WhatsApp kerap menimbulkan rasa sungkan, terutama jika anggotanya terdiri dari rekan kerja, keluarga, atau komunitas tertentu. Kini, WhatsApp menyediakan fitur yang memungkinkan pengguna meninggalkan grup tanpa memunculkan notifikasi kepada seluruh anggota.",
+          "Hanya admin yang akan mengetahui perubahan tersebut. Lantas, bagaimana cara melakukannya dengan tepat dan tetap menjaga hubungan berkomunikasi? Simak penjelasan lengkapnya berikut ini.",
+          "Cara keluar grup WhatsApp diam-diam tanpa ketahuan anggota lain"
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 8,
+      "feed_title": "Jenis baterai litium: Mengenal karakter, kelebihan, dan kekurangannya",
+      "feed_pub_date": "Fri, 12 Dec 2025 07:26:04 +0700",
+      "url": "https://www.antaranews.com/berita/5300704/jenis-baterai-litium-mengenal-karakter-kelebihan-dan-kekurangannya",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5300704/jenis-baterai-litium-mengenal-karakter-kelebihan-dan-kekurangannya",
+        "title_tag": "Jenis baterai litium: Mengenal karakter, kelebihan, dan kekurangannya - ANTARA News",
+        "og_title": "Jenis baterai litium: Mengenal karakter, kelebihan, dan kekurangannya",
+        "twitter_title": "Jenis baterai litium: Mengenal karakter, kelebihan, dan kekurangannya",
+        "meta_description": "Baterai litium kerap digunakan dalam kehidupan sehari-hari. Mulai untuk handphone, kamera digital, hingga kendaraan listrik, semua perangkat portabel ...",
+        "published_at_meta": "2025-12-12T07:26:04+07:00",
+        "published_at_json_ld": "2025-12-12T07:26:04+07:00",
+        "headline_json_ld": "Jenis baterai litium: Mengenal karakter, kelebihan, dan kekurangannya",
+        "image_og": "https://cdn.antaranews.com/cache/1200x800/2021/03/12/51.jpg",
+        "image_json_ld": "https://cdn.antaranews.com/cache/1200x800/2021/03/12/51.jpg",
+        "article_paragraph_count_raw": 53,
+        "article_paragraph_count_meaningful": 39,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Baterai litium kerap digunakan dalam kehidupan sehari-hari. Mulai untuk handphone, kamera digital, hingga kendaraan listrik, semua perangkat portabel mengandalkan teknologi baterai ini.",
+          "Kepadatan energi yang tinggi, bobot yang ringan, serta efisiensi pengisian membuat baterai litium diandalkan masyarakat.",
+          "Sebenarnya baterai litium memiliki berbagai jenis, masing-masing dengan karakteristik, kelebihan, kekurangan dan fungsi berbeda."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 9,
+      "feed_title": "Ini faktor penyebab dan mencegah baterai lithium bisa meledak",
+      "feed_pub_date": "Fri, 12 Dec 2025 07:22:32 +0700",
+      "url": "https://www.antaranews.com/berita/5300695/ini-faktor-penyebab-dan-mencegah-baterai-lithium-bisa-meledak",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5300695/ini-faktor-penyebab-dan-mencegah-baterai-lithium-bisa-meledak",
+        "title_tag": "Ini faktor penyebab dan mencegah baterai lithium bisa meledak  - ANTARA News",
+        "og_title": "Ini faktor penyebab dan mencegah baterai lithium bisa meledak",
+        "twitter_title": "Ini faktor penyebab dan mencegah baterai lithium bisa meledak",
+        "meta_description": "Sebuah insiden kebakaran terjadi di gedung milik PT Terra Drone Indonesia yang berlokasi di kawasan Kemayoran, Jakarta Pusat, pada Selasa (9/12).Kepolisian ...",
+        "published_at_meta": "2025-12-12T07:22:32+07:00",
+        "published_at_json_ld": "2025-12-12T07:22:32+07:00",
+        "headline_json_ld": "Ini faktor penyebab dan mencegah baterai lithium bisa meledak&nbsp;",
+        "image_og": "https://cdn.antaranews.com/cache/1200x800/2023/12/01/68.jpg",
+        "image_json_ld": "https://cdn.antaranews.com/cache/1200x800/2023/12/01/68.jpg",
+        "article_paragraph_count_raw": 32,
+        "article_paragraph_count_meaningful": 24,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Sebuah insiden kebakaran terjadi di gedung milik PT Terra Drone Indonesia yang berlokasi di kawasan Kemayoran, Jakarta Pusat, pada Selasa (9/12).",
+          "Kepolisian Resor Jakarta Pusat (Polres Jakpus) menduga bahwa penyebab kebakaran tersebut ialah karena baterai drone yang terbakar di lantai satu. Baterai tersebut diduga berjenis lithium.",
+          "“Pada sekitar pukul 12.30 WIB memang ada baterai di lantai satu yang terbakar,” ujar Kombes Pol Susatyo Purnomo Condro selaku Kepala Polres (Kapolres) Metro Jakarta Pusat pada Selasa di Jakarta."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 10,
+      "feed_title": "Tips pilih smartphone baru di akhir tahun 2025 untuk jangka panjang",
+      "feed_pub_date": "Thu, 11 Dec 2025 14:40:35 +0700",
+      "url": "https://www.antaranews.com/berita/5299288/tips-pilih-smartphone-baru-di-akhir-tahun-2025-untuk-jangka-panjang",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5299288/tips-pilih-smartphone-baru-di-akhir-tahun-2025-untuk-jangka-panjang",
+        "title_tag": "Tips pilih smartphone baru di akhir tahun 2025 untuk jangka panjang - ANTARA News",
+        "og_title": "Tips pilih smartphone baru di akhir tahun 2025 untuk jangka panjang",
+        "twitter_title": "Tips pilih smartphone baru di akhir tahun 2025 untuk jangka panjang",
+        "meta_description": "Menjelang akhir tahun 2025, pasar smartphone kembali dipenuhi berbagai pilihan baru dengan teknologi yang semakin maju. Banyak orang memanfaatkan momen ini ...",
+        "published_at_meta": "2025-12-11T14:40:35+07:00",
+        "published_at_json_ld": "2025-12-11T14:40:35+07:00",
+        "headline_json_ld": "Tips pilih smartphone baru di akhir tahun 2025 untuk jangka panjang",
+        "image_og": "https://cdn.antaranews.com/cache/1200x800/2025/11/10/kv@2x.jpg",
+        "image_json_ld": "https://cdn.antaranews.com/cache/1200x800/2025/11/10/kv@2x.jpg",
+        "article_paragraph_count_raw": 41,
+        "article_paragraph_count_meaningful": 34,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Menjelang akhir tahun 2025, pasar smartphone kembali dipenuhi berbagai pilihan baru dengan teknologi yang semakin maju. Banyak orang memanfaatkan momen ini untuk mengganti perangkat mereka, tetapi tidak sedikit yang justru bingung menentukan pilihan karena begitu banyak fitur dan model yang ditawarkan.",
+          "Agar tidak salah membeli dan berakhir dengan perangkat yang cepat terasa ketinggalan zaman, penting untuk mengetahui aspek-aspek penting yang perlu diperhatikan sebelum memilih smartphone baru.",
+          "Dengan memahami kebutuhan serta fitur utama yang mendukung penggunaan jangka panjang, Anda dapat memperoleh perangkat yang tidak hanya nyaman dipakai saat ini, tetapi juga tetap relevan dalam beberapa tahun mendatang."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 11,
+      "feed_title": "Mana lebih aman untuk telinga, TWS atau earphone kabel?",
+      "feed_pub_date": "Tue, 09 Dec 2025 18:34:09 +0700",
+      "url": "https://www.antaranews.com/berita/5295706/mana-lebih-aman-untuk-telinga-tws-atau-earphone-kabel",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5295706/mana-lebih-aman-untuk-telinga-tws-atau-earphone-kabel",
+        "title_tag": "Mana lebih aman untuk telinga, TWS atau earphone kabel? - ANTARA News",
+        "og_title": "Mana lebih aman untuk telinga, TWS atau earphone kabel?",
+        "twitter_title": "Mana lebih aman untuk telinga, TWS atau earphone kabel?",
+        "meta_description": "Perdebatan soal mana yang lebih aman antara TWS (True Wireless Stereo) dan earphone kabel semakin sering muncul, apalagi di tengah makin populer-nya perangkat ...",
+        "published_at_meta": "2025-12-09T18:34:09+07:00",
+        "published_at_json_ld": "2025-12-09T18:34:09+07:00",
+        "headline_json_ld": "Mana lebih aman untuk telinga, TWS atau earphone kabel?",
+        "image_og": "https://img.antaranews.com/cache/1200x800/2020/02/08/oase-kt11-3.jpeg",
+        "image_json_ld": "https://img.antaranews.com/cache/1200x800/2020/02/08/oase-kt11-3.jpeg",
+        "article_paragraph_count_raw": 31,
+        "article_paragraph_count_meaningful": 26,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Perdebatan soal mana yang lebih aman antara TWS ( True Wireless Stereo ) dan earphone kabel semakin sering muncul, apalagi di tengah makin populer-nya perangkat audio nirkabel.",
+          "Banyak orang memilih TWS karena praktis dan bebas dari kata rumit, sementara sebagian lainnya masih setia dengan earphone kabel karena dianggap lebih stabil dan minim radiasi.",
+          "Meski keduanya sama-sama nyaman digunakan, pertanyaan tentang keamanannya tentu penting untuk dipahami. Baik dari sisi kesehatan telinga, kualitas suara, hingga potensi risiko lainnya, masing-masing punya kelebihan dan kekurangan."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 12,
+      "feed_title": "Cek fitur ini sebelum membeli smartphone agar tak ketinggalan zaman",
+      "feed_pub_date": "Tue, 09 Dec 2025 16:34:48 +0700",
+      "url": "https://www.antaranews.com/berita/5295268/cek-fitur-ini-sebelum-membeli-smartphone-agar-tak-ketinggalan-zaman",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5295268/cek-fitur-ini-sebelum-membeli-smartphone-agar-tak-ketinggalan-zaman",
+        "title_tag": "Cek fitur ini sebelum membeli smartphone agar tak ketinggalan zaman - ANTARA News",
+        "og_title": "Cek fitur ini sebelum membeli smartphone agar tak ketinggalan zaman",
+        "twitter_title": "Cek fitur ini sebelum membeli smartphone agar tak ketinggalan zaman",
+        "meta_description": "Di tengah pesatnya perkembangan teknologi, memilih smartphone yang tepat bukan lagi perkara mudah. Setiap tahun, berbagai merek menghadirkan model baru dengan ...",
+        "published_at_meta": "2025-12-09T16:34:48+07:00",
+        "published_at_json_ld": "2025-12-09T16:34:48+07:00",
+        "headline_json_ld": "Cek fitur ini sebelum membeli smartphone agar tak ketinggalan zaman",
+        "image_og": "https://img.antaranews.com/cache/1200x800/2022/08/04/IMG_20220804_083924.jpg",
+        "image_json_ld": "https://img.antaranews.com/cache/1200x800/2022/08/04/IMG_20220804_083924.jpg",
+        "article_paragraph_count_raw": 37,
+        "article_paragraph_count_meaningful": 31,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Di tengah pesatnya perkembangan teknologi, memilih smartphone yang tepat bukan lagi perkara mudah. Setiap tahun, berbagai merek menghadirkan model baru dengan beragam inovasi yang sering kali membuat konsumen bingung menentukan pilihan.",
+          "Agar tidak salah langkah dan berakhir dengan perangkat yang cepat terasa usang, penting untuk memahami fitur-fitur utama yang kini menjadi standar pada HP modern.",
+          "Dengan mengenali kebutuhan tersebut sejak awal, Anda dapat memastikan smartphone yang dibeli tetap relevan, nyaman digunakan, dan mampu mengikuti perkembangan zaman."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 13,
+      "feed_title": "Daftar konsol resmi untuk GTA 6: PS4 tidak termasuk, ini alasannya",
+      "feed_pub_date": "Tue, 09 Dec 2025 10:21:11 +0700",
+      "url": "https://www.antaranews.com/berita/5294599/daftar-konsol-resmi-untuk-gta-6-ps4-tidak-termasuk-ini-alasannya",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5294599/daftar-konsol-resmi-untuk-gta-6-ps4-tidak-termasuk-ini-alasannya",
+        "title_tag": "Daftar konsol resmi untuk GTA 6: PS4 tidak termasuk, ini alasannya - ANTARA News",
+        "og_title": "Daftar konsol resmi untuk GTA 6: PS4 tidak termasuk, ini alasannya",
+        "twitter_title": "Daftar konsol resmi untuk GTA 6: PS4 tidak termasuk, ini alasannya",
+        "meta_description": "Perilisan GTA 6 sudah menjadi salah satu momen yang paling ditunggu oleh para pecinta game di seluruh dunia. Setelah bertahun-tahun mengalami penundaan dan ...",
+        "published_at_meta": "2025-12-09T10:21:11+07:00",
+        "published_at_json_ld": "2025-12-09T10:21:11+07:00",
+        "headline_json_ld": "Daftar konsol resmi untuk GTA 6: PS4 tidak termasuk, ini alasannya",
+        "image_og": "https://cdn.antaranews.com/cache/1200x800/2025/11/07/InShot_20251107_101302298.jpg",
+        "image_json_ld": "https://cdn.antaranews.com/cache/1200x800/2025/11/07/InShot_20251107_101302298.jpg",
+        "article_paragraph_count_raw": 31,
+        "article_paragraph_count_meaningful": 23,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Perilisan GTA 6 sudah menjadi salah satu momen yang paling ditunggu oleh para pecinta game di seluruh dunia. Setelah bertahun-tahun mengalami penundaan dan berbagai revisi jadwal, Rockstar akhirnya memastikan bahwa game ini akan meluncur pada November 2026.",
+          "Antusiasme pun kembali memuncak, terutama soal satu hal penting, yakni konsol apa saja yang bisa memainkan GTA 6? Pertanyaan ini makin sering muncul karena banyak pemain yang masih menggunakan PS4 dan berharap konsol generasi lama itu masih bisa menjalankan game bertaraf raksasa tersebut.",
+          "Melihat perkembangan teknologi dan standar grafis yang dibawa GTA 6, penting untuk mengecek langsung platform resmi yang didukung Rockstar agar tidak salah beli konsol."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 14,
+      "feed_title": "10 tips efektif untuk menguasai komputer bagi pemula dengan mudah",
+      "feed_pub_date": "Tue, 09 Dec 2025 10:15:00 +0700",
+      "url": "https://www.antaranews.com/berita/5294578/10-tips-efektif-untuk-menguasai-komputer-bagi-pemula-dengan-mudah",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5294578/10-tips-efektif-untuk-menguasai-komputer-bagi-pemula-dengan-mudah",
+        "title_tag": "10 tips efektif untuk menguasai komputer bagi pemula dengan mudah - ANTARA News",
+        "og_title": "10 tips efektif untuk menguasai komputer bagi pemula dengan mudah",
+        "twitter_title": "10 tips efektif untuk menguasai komputer bagi pemula dengan mudah",
+        "meta_description": "Seiring perkembangan zaman, kemampuan mengoperasikan komputer menjadi kebutuhan dasar di berbagai bidang.Hampir semua aktivitas, mulai dari pekerjaan, ...",
+        "published_at_meta": "2025-12-09T10:15:00+07:00",
+        "published_at_json_ld": "2025-12-09T10:15:00+07:00",
+        "headline_json_ld": "10 tips efektif untuk menguasai komputer bagi pemula dengan mudah",
+        "image_og": "https://img.antaranews.com/cache/1200x800/2025/11/25/Guru-penyandang-disabilitas-mengajar-di-sekolah-luar-biasa-251125-sth-02.jpg",
+        "image_json_ld": "https://img.antaranews.com/cache/1200x800/2025/11/25/Guru-penyandang-disabilitas-mengajar-di-sekolah-luar-biasa-251125-sth-02.jpg",
+        "article_paragraph_count_raw": 41,
+        "article_paragraph_count_meaningful": 29,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Seiring perkembangan zaman, kemampuan mengoperasikan komputer menjadi kebutuhan dasar di berbagai bidang.",
+          "Hampir semua aktivitas, mulai dari pekerjaan, pendidikan, hingga bisnis dan hiburan, bergantung pada teknologi.",
+          "Sebab, komputer dapat mempermudah pekerjaan, menunjang pendidikan, memperluas peluang kerja, hingga mendukung aktivitas bisnis."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 15,
+      "feed_title": "Apa itu Spotify Wrapped?",
+      "feed_pub_date": "Thu, 04 Dec 2025 16:20:17 +0700",
+      "url": "https://www.antaranews.com/berita/5286850/apa-itu-spotify-wrapped",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5286850/apa-itu-spotify-wrapped",
+        "title_tag": "Apa itu Spotify Wrapped? - ANTARA News",
+        "og_title": "Apa itu Spotify Wrapped?",
+        "twitter_title": "Apa itu Spotify Wrapped?",
+        "meta_description": "Setiap akhir tahun, para pengguna Spotify selalu menantikan momen dirilis-nya Spotify Wrapped fitur tahunan yang merangkum lagu, artis, dan kebiasaan ...",
+        "published_at_meta": "2025-12-04T16:20:17+07:00",
+        "published_at_json_ld": "2025-12-04T16:20:17+07:00",
+        "headline_json_ld": "Apa itu Spotify Wrapped?",
+        "image_og": "https://img.antaranews.com/cache/1200x800/2025/05/27/IMG_0104.jpeg",
+        "image_json_ld": "https://img.antaranews.com/cache/1200x800/2025/05/27/IMG_0104.jpeg",
+        "article_paragraph_count_raw": 35,
+        "article_paragraph_count_meaningful": 21,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Setiap akhir tahun, para pengguna Spotify selalu menantikan momen dirilis-nya Spotify Wrapped fitur tahunan yang merangkum lagu, artis, dan kebiasaan mendengarkan musik sepanjang tahun.",
+          "Menjelang penutup 2025, antusiasme semakin terasa karena Spotify Wrapped 2025 diprediksi akan segera meluncur. Meski tanggal pastinya belum diumumkan secara resmi, pola rilis dari tahun-tahun sebelumnya bisa menjadi acuan untuk menebak kapan fitur favorit ini akan hadir.",
+          "Jadi, apa itu sebenarnya Spotify Wrapped dan kapan bakal dirilis-nya di tahun 2025? Berikut penjelasan dan prediksi jadwal-nya, berdasarkan informasi yang telah dihimpun dari berbagai sumber."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 16,
+      "feed_title": "Sejarah Hari Literasi Komputer Sedunia",
+      "feed_pub_date": "Wed, 03 Dec 2025 13:47:14 +0700",
+      "url": "https://www.antaranews.com/berita/5284249/sejarah-hari-literasi-komputer-sedunia",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5284249/sejarah-hari-literasi-komputer-sedunia",
+        "title_tag": "Sejarah Hari Literasi Komputer Sedunia - ANTARA News",
+        "og_title": "Sejarah Hari Literasi Komputer Sedunia",
+        "twitter_title": "Sejarah Hari Literasi Komputer Sedunia",
+        "meta_description": "Di kehidupan modern yang serba digital saat ini, kemampuan menggunakan komputer bukan lagi sekadar nilai tambah, namun menjadi kebutuhan dasar dalam ...",
+        "published_at_meta": "2025-12-03T13:47:14+07:00",
+        "published_at_json_ld": "2025-12-03T13:47:14+07:00",
+        "headline_json_ld": "Sejarah Hari Literasi Komputer Sedunia",
+        "image_og": "https://img.antaranews.com/cache/1200x800/2023/06/25/IMG_20230625_093445.jpg",
+        "image_json_ld": "https://img.antaranews.com/cache/1200x800/2023/06/25/IMG_20230625_093445.jpg",
+        "article_paragraph_count_raw": 29,
+        "article_paragraph_count_meaningful": 22,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Di kehidupan modern yang serba digital saat ini, kemampuan menggunakan komputer bukan lagi sekadar nilai tambah, namun menjadi kebutuhan dasar dalam beraktivitas sehari-hari, bekerja, hingga berinteraksi.",
+          "Kesadaran ini juga yang melatarbelakangi lahirnya peringatan Hari Literasi Komputer Sedunia (World Computer Literacy Day) setiap 2 Desember. Hari ini merupakan momentum global untuk mengingatkan pentingnya penguasaan teknologi bagi masyarakat.",
+          "Awal mula peringatan Hari Literasi Komputer Sedunia"
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 17,
+      "feed_title": "iQOO 15 akan rilis di Indonesia, ini spesifikasi dan estimasi harganya",
+      "feed_pub_date": "Mon, 01 Dec 2025 19:27:56 +0700",
+      "url": "https://www.antaranews.com/berita/5280117/iqoo-15-akan-rilis-di-indonesia-ini-spesifikasi-dan-estimasi-harganya",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5280117/iqoo-15-akan-rilis-di-indonesia-ini-spesifikasi-dan-estimasi-harganya",
+        "title_tag": "iQOO 15 akan rilis di Indonesia, ini spesifikasi dan estimasi harganya - ANTARA News",
+        "og_title": "iQOO 15 akan rilis di Indonesia, ini spesifikasi dan estimasi harganya",
+        "twitter_title": "iQOO 15 akan rilis di Indonesia, ini spesifikasi dan estimasi harganya",
+        "meta_description": "Peluncuran smartphone terbaru dari iQOO kembali mencuri perhatian para penggemar teknologi di Tanah Air. Pada 2 Desember, iQOO akan resmi merilis iQOO 15 ke ...",
+        "published_at_meta": "2025-12-01T19:27:56+07:00",
+        "published_at_json_ld": "2025-12-01T19:27:56+07:00",
+        "headline_json_ld": "iQOO 15 akan rilis di Indonesia, ini spesifikasi dan estimasi harganya",
+        "image_og": "https://img.antaranews.com/cache/1200x800/2025/12/01/iqooooo.v1_2.jpg",
+        "image_json_ld": "https://img.antaranews.com/cache/1200x800/2025/12/01/iqooooo.v1_2.jpg",
+        "article_paragraph_count_raw": 44,
+        "article_paragraph_count_meaningful": 33,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Peluncuran smartphone terbaru dari iQOO kembali mencuri perhatian para penggemar teknologi di Tanah Air. Pada 2 Desember, iQOO akan resmi merilis iQOO 15 ke pasar Indonesia, membawa chipset generasi terbaru Snapdragon 8 Elite Gen 5 sebagai daya tarik utamanya.",
+          "Kehadiran ponsel ini tak hanya menandai langkah maju iQOO dalam menghadirkan performa ekstrem untuk mobile gaming , tetapi juga memperkuat posisi mereka sebagai salah satu brand yang konsisten menawarkan spesifikasi flagship dengan harga kompetitif.",
+          "Dengan kombinasi teknologi terkini dan desain yang semakin matang, iQOO 15 digadang-gadang menjadi salah satu perangkat kelas premium yang paling layak ditunggu tahun ini."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 18,
+      "feed_title": "Spesifikasi & harga global POCO F8 Ultra",
+      "feed_pub_date": "Mon, 01 Dec 2025 10:47:18 +0700",
+      "url": "https://www.antaranews.com/berita/5278517/spesifikasi-harga-global-poco-f8-ultra",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5278517/spesifikasi-harga-global-poco-f8-ultra",
+        "title_tag": "Spesifikasi & harga global POCO F8 Ultra - ANTARA News",
+        "og_title": "Spesifikasi & harga global POCO F8 Ultra",
+        "twitter_title": "Spesifikasi & harga global POCO F8 Ultra",
+        "meta_description": "POCO kembali menggemparkan pasar smartphone dengan kehadiran POCO F8 Ultra, perangkat yang dirancang untuk menjadi rival paling agresif di kelas flagship. ...",
+        "published_at_meta": "2025-12-01T10:47:18+07:00",
+        "published_at_json_ld": "2025-12-01T10:47:18+07:00",
+        "headline_json_ld": "Spesifikasi &amp; harga global POCO F8 Ultra",
+        "image_og": "https://img.antaranews.com/cache/1200x800/2025/12/01/ac50e5698c4d521bccb27cfe62dad362_2.jpeg",
+        "image_json_ld": "https://img.antaranews.com/cache/1200x800/2025/12/01/ac50e5698c4d521bccb27cfe62dad362_2.jpeg",
+        "article_paragraph_count_raw": 32,
+        "article_paragraph_count_meaningful": 22,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - POCO kembali menggemparkan pasar smartphone dengan kehadiran POCO F8 Ultra, perangkat yang dirancang untuk menjadi rival paling agresif di kelas flagship . Bersama sang “saudara” POCO F8 Pro, ponsel ini melakukan debut globalnya di Bali pada 26 November 2025.",
+          "Hal ini menandai pertama kalinya POCO memilih Indonesia sebagai panggung peluncuran dunia. Kehadiran F8 Ultra langsung mencuri perhatian berkat kombinasi performa kelas atas, teknologi kamera canggih, dan sistem audio premium yang diklaim menjadi salah satu yang terbaik di segmennya.",
+          "Dengan bekal hardware kelas atas, POCO F8 Ultra jelas ditujukan bagi pengguna yang membutuhkan performa maksimal tanpa batasan. Berikut ini adalah rangkuman spesifikasi POCO F8 Ultra, berdasarkan informasi yang telah dihimpun dari berbagai sumber."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 19,
+      "feed_title": "Apa yang baru di POCO F8 Pro? Ini spesifikasi dan harga globalnya",
+      "feed_pub_date": "Mon, 01 Dec 2025 10:42:43 +0700",
+      "url": "https://www.antaranews.com/berita/5278489/apa-yang-baru-di-poco-f8-pro-ini-spesifikasi-dan-harga-globalnya",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5278489/apa-yang-baru-di-poco-f8-pro-ini-spesifikasi-dan-harga-globalnya",
+        "title_tag": "Apa yang baru di POCO F8 Pro? Ini spesifikasi dan harga globalnya - ANTARA News",
+        "og_title": "Apa yang baru di POCO F8 Pro? Ini spesifikasi dan harga globalnya",
+        "twitter_title": "Apa yang baru di POCO F8 Pro? Ini spesifikasi dan harga globalnya",
+        "meta_description": "POCO F8 Pro dan F8 Ultra resmi diperkenalkan di Bali, Indonesia, pada 26 November 2025. POCO F8 Pro hadir sebagai salah satu flagship killer yang lebih ...",
+        "published_at_meta": "2025-12-01T10:42:43+07:00",
+        "published_at_json_ld": "2025-12-01T10:42:43+07:00",
+        "headline_json_ld": "Apa yang baru di POCO F8 Pro? Ini spesifikasi dan harga globalnya",
+        "image_og": "https://img.antaranews.com/cache/1200x800/2025/11/21/IMG_0493.jpeg",
+        "image_json_ld": "https://img.antaranews.com/cache/1200x800/2025/11/21/IMG_0493.jpeg",
+        "article_paragraph_count_raw": 31,
+        "article_paragraph_count_meaningful": 18,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - POCO F8 Pro dan F8 Ultra resmi diperkenalkan di Bali, Indonesia, pada 26 November 2025. POCO F8 Pro hadir sebagai salah satu flagship killer yang lebih terjangkau daripada POCO F8 Ultra.",
+          "Mengusung chipset kelas atas, baterai besar, serta tampilan premium, POCO F8 Pro ini dirancang untuk pengguna yang menginginkan kecepatan, efisiensi, dan fitur modern tanpa harus membayar harga setinggi seri flagship utama.",
+          "Dengan strategi agresif khas POCO, F8 Pro menjadi pilihan menarik bagi siapa saja yang mengutamakan spesifikasi mumpuni untuk kebutuhan harian, gaming, maupun produktivitas jangka panjang."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 20,
+      "feed_title": "Cara berbagi file iPhone - Android melalui AirDrop - Quick Share",
+      "feed_pub_date": "Wed, 26 Nov 2025 22:05:04 +0700",
+      "url": "https://www.antaranews.com/berita/5269133/cara-berbagi-file-iphone-android-melalui-airdrop-quick-share",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.antaranews.com/berita/5269133/cara-berbagi-file-iphone-android-melalui-airdrop-quick-share",
+        "title_tag": "Cara berbagi file iPhone - Android melalui AirDrop - Quick Share - ANTARA News",
+        "og_title": "Cara berbagi file iPhone - Android melalui AirDrop - Quick Share",
+        "twitter_title": "Cara berbagi file iPhone - Android melalui AirDrop - Quick Share",
+        "meta_description": "Google resmi menghadirkan pembaruan pada fitur Quick Share yang kini dapat mengirim file lintas platform dengan AirDrop milik Apple.Peningkatan ini menjadi ...",
+        "published_at_meta": "2025-11-26T22:05:04+07:00",
+        "published_at_json_ld": "2025-11-26T22:05:04+07:00",
+        "headline_json_ld": "Cara berbagi file iPhone - Android melalui AirDrop - Quick Share",
+        "image_og": "https://img.antaranews.com/cache/1200x800/2021/10/27/IMG_20211027_085038.jpg",
+        "image_json_ld": "https://img.antaranews.com/cache/1200x800/2021/10/27/IMG_20211027_085038.jpg",
+        "article_paragraph_count_raw": 27,
+        "article_paragraph_count_meaningful": 23,
+        "article_paragraph_samples": [
+          "Jakarta (ANTARA) - Google resmi menghadirkan pembaruan pada fitur Quick Share yang kini dapat mengirim file lintas platform dengan AirDrop milik Apple.",
+          "Peningkatan ini menjadi kabar baik bagi pengguna Android dan iPhone yang selama ini selalu terbatas saat ingin berbagi file tanpa aplikasi tambahan.",
+          "Dengan integrasi baru tersebut, proses pengiriman data seperti foto, video, dan dokumen kini dapat dilakukan lebih cepat, stabil, dan praktis antara perangkat Android dan Apple, mulai dari iPhone, iPad, hingga Mac."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 4,
+        "news_article_json_ld_count": 1
+      }
+    }
+  ]
+}

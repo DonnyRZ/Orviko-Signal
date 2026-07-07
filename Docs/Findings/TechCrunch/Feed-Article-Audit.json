@@ -1,0 +1,862 @@
+[
+  {
+    "index": 1,
+    "rss_title": "New Google commercial imagines a Declaration of Independence written with help from AI",
+    "rss_pubDate": "Sat, 04 Jul 2026 20:55:25 +0000",
+    "url": "https://techcrunch.com/2026/07/04/new-google-commercial-imagines-a-declaration-of-independence-written-with-help-from-ai/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/04/new-google-commercial-imagines-a-declaration-of-independence-written-with-help-from-ai/",
+      "title_tag": "New Google commercial imagines a Declaration of Independence written with help from AI | TechCrunch",
+      "og_title": "New Google commercial imagines a Declaration of Independence written with help from AI | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "Two hundred and fifty years after the signing of the Declaration of Independence, a new commercial asks: What if the Founding Fathers had access to Google Workspace?",
+      "published_at_meta": "2026-07-04T20:55:25+00:00",
+      "published_at_json_ld": "2026-07-04T20:55:25+00:00",
+      "headline_json_ld": "New Google commercial imagines a Declaration of Independence written with help from AI",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2026/07/google-declaration-of-independence.jpg?w=1200",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 18,
+      "article_paragraph_count_meaningful": 17,
+      "article_paragraph_samples": [
+        "Two hundred and fifty years after the signing of the Declaration of Independence, a new commercial from Google asks : What if the Founding Fathers had access to Google Workspace?",
+        "With the tagline “Group project, but make it 1776,” the ad depicts a largely unseen Thomas Jefferson mid-draft when he gets a nagging text from Ben Franklin, leading to a very Google-centric collaboration process. Edits are suggested in Google Docs, a meeting gets scheduled in Google Calendar and conducted remotely via Google Meet (with every single attendee apparently turning their camera off?), then the whole thing is finalized with e-signatures; cue the fireworks.",
+        "Of course, since this is an ad from a tech company in the year 2026, AI has a role to play. The fictionalized founders use Google’s “help me visualize” AI tool to try out different animals on the national seal, Gemini takes notes on the meeting, and the founders also ask the chatbot for advice before declining King George III’s document access request."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 2,
+    "rss_title": "Midjourney wants Hollywood studios to reveal the details of their AI usage",
+    "rss_pubDate": "Sat, 04 Jul 2026 18:00:05 +0000",
+    "url": "https://techcrunch.com/2026/07/04/midjourney-wants-hollywood-studios-to-reveal-the-details-of-their-ai-usage/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/04/midjourney-wants-hollywood-studios-to-reveal-the-details-of-their-ai-usage/",
+      "title_tag": "Midjourney wants Hollywood studios to reveal the details of their AI usage | TechCrunch",
+      "og_title": "Midjourney wants Hollywood studios to reveal the details of their AI usage | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "As part of an ongoing legal dispute with three Hollywood studios, Midjourney is seeking to compel those studios to reveal how they use AI themselves.",
+      "published_at_meta": "2026-07-04T18:00:05+00:00",
+      "published_at_json_ld": "2026-07-04T18:00:05+00:00",
+      "headline_json_ld": "Midjourney wants Hollywood studios to reveal the details of their AI usage",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1387623215.jpg?resize=1200,900",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 22,
+      "article_paragraph_count_meaningful": 21,
+      "article_paragraph_samples": [
+        "As part of an ongoing legal dispute with three Hollywood studios, AI startup Midjourney is seeking to compel those studios to reveal how they use AI themselves.",
+        "Disney and Universal sued Midjourney for alleged copyright infringement last year, noting that the startup’s image-generation models could create images of characters, such as Bart Simpson and Darth Vader, who are owned by the studios. A few months later, Warner Bros. sued Midjourney as well.",
+        "The startup argues that training its AI models on images of copyrighted characters is permitted under fair use."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 3,
+    "rss_title": "Alibaba reportedly bans employees from using Claude Code",
+    "rss_pubDate": "Sat, 04 Jul 2026 16:32:08 +0000",
+    "url": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+      "title_tag": "Alibaba reportedly bans employees from using Claude Code | TechCrunch",
+      "og_title": "Alibaba reportedly bans employees from using Claude Code | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "Alibaba has reportedly classified Claude Code as high-risk software.",
+      "published_at_meta": "2026-07-04T16:32:08+00:00",
+      "published_at_json_ld": "2026-07-04T16:32:08+00:00",
+      "headline_json_ld": "Alibaba reportedly bans employees from using Claude Code",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 14,
+      "article_paragraph_count_meaningful": 12,
+      "article_paragraph_samples": [
+        "China’s Alibaba will ban employees from using Anthropic’s programming tool Claude Code, starting on July 10, according to multiple reports .",
+        "Anthropic already prohibits Chinese companies, as well as foreign entities owned by those companies, from using its models. The company has reportedly been working to close loopholes that allow Chinese users to access Claude.",
+        "According to a recent Reddit post , some of that loophole-closing involved a version of Claude Code that could secretly identify Chinese users. Anthropic’s Thariq Shihipar said in a post on X that this was “an experiment we launched in March that was meant to prevent account abuse from unauthorized resellers and protect against distillation.” ( Distillation is a practice where AI models are trained on the outputs of other models.)"
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 4,
+    "rss_title": "What is Mistral AI? Everything to know about the OpenAI competitor",
+    "rss_pubDate": "Sat, 04 Jul 2026 15:51:32 +0000",
+    "url": "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/",
+      "title_tag": "What is Mistral AI? Everything to know about the OpenAI competitor | TechCrunch",
+      "og_title": "What is Mistral AI? Everything to know about the OpenAI competitor | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "Mistral AI, which offers some open source AI models, has raised significant funding since its creation in 2023, with the ambition to “put frontier AI in the hands of everyone.”",
+      "published_at_meta": "2026-07-04T15:51:32+00:00",
+      "published_at_json_ld": "2026-07-04T15:51:32+00:00",
+      "headline_json_ld": "What is Mistral AI? Everything to know about the OpenAI competitor",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2219786590.jpg?w=1024",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 50,
+      "article_paragraph_count_meaningful": 48,
+      "article_paragraph_samples": [
+        "Following the Trump directive that led Anthropic to pull its latest AI models offline and growing calls for sovereign tech that reduces reliance on the U.S. , Mistral AI has been caught in a whirlwind of attention. But the French AI darling is often misunderstood, and the fact that it develops large language models (LLMs) has muddied the picture.",
+        "Anyone who judges Mistral by how close it is to becoming ‘the OpenAI from Europe’ is in for disappointment. Its chat and agent Vibe, formerly Le Chat , only has an ounce of ChatGPT’s brand recognition, and Claude is more popular than Mistral’s models even among founders based at Station F, Paris’ startup campus .",
+        "On the other hand, casual observers tend to miss that the French decacorn is following the Palantir playbook, with forward-deployed engineers that help governments and large corporations adopt AI and tailor it for their use cases."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 5,
+    "rss_title": "The only AI glossary you’ll need this year",
+    "rss_pubDate": "Fri, 03 Jul 2026 21:20:00 +0000",
+    "url": "https://techcrunch.com/2026/07/03/artificial-intelligence-definition-glossary-hallucinations-guide-to-common-ai-terms/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/03/artificial-intelligence-definition-glossary-hallucinations-guide-to-common-ai-terms/",
+      "title_tag": "The only AI glossary you'll need this year | TechCrunch",
+      "og_title": "The only AI glossary you'll need this year | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "The rise of AI has brought an avalanche of new terms and slang. Here is a glossary with definitions of some of the most important words and phrases you might encounter.",
+      "published_at_meta": "2026-07-03T21:20:00+00:00",
+      "published_at_json_ld": "2026-07-03T21:20:00+00:00",
+      "headline_json_ld": "The only AI glossary you&#8217;ll need this year",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2025/03/GettyImages-ai-generated-eb728837-4a65-4ce4-b814-abd0c140d20c.jpg?w=1024",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 74,
+      "article_paragraph_count_meaningful": 59,
+      "article_paragraph_samples": [
+        "Artificial intelligence is rewriting the world, and simultaneously inventing a whole new language to describe how it’s doing it. Sit in on any product meeting, pitch, or panel these days, and you’ll hear people toss around LLMs, RAG, RLHF, and a dozen other terms that can make even very smart people in the tech world feel a little insecure. This glossary is our attempt to fix that: pain-English definitions of the AI terms you’re most likely to actually run into, whether you’re building with this stuff, investing in it, or just trying to keep up by reading TechCrunch or listening to related podcasts. We update it regularly as the field evolves, so consider it a living document, much like the AI systems it describes.",
+        "Artificial general intelligence, or AGI, is a nebulous term. But it generally refers to AI that’s more capable than the average human at many, if not most, tasks. OpenAI CEO Sam Altman once described AGI as the “equivalent of a median human that you could hire as a co-worker .” Meanwhile,  OpenAI’s charter  defines AGI as “highly autonomous systems that outperform humans at most economically valuable work.” Google DeepMind’s understanding differs slightly from these two definitions; the lab views AGI as “AI that’s at least as capable as humans at most cognitive tasks.” Confused? Not to worry —  so are experts at the forefront of AI research .",
+        "An AI agent refers to a tool that uses AI technologies to perform a series of tasks on your behalf — beyond what a more basic AI chatbot could do — such as filing expenses, booking tickets or a table at a restaurant, or even writing and maintaining code. However, as we’ve explained before , there are lots of moving pieces in this emergent space, so “AI agent” might mean different things to different people. Infrastructure is also still being built out to deliver on its envisaged capabilities. But the basic concept implies an autonomous system that may draw on multiple AI systems to carry out multistep tasks."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 6,
+    "rss_title": "The browser wars aren’t about search anymore — here are the best alternatives to Chrome and Safari",
+    "rss_pubDate": "Fri, 03 Jul 2026 18:43:00 +0000",
+    "url": "https://techcrunch.com/2026/07/03/as-the-browser-wars-heat-up-here-are-the-hottest-alternatives-to-chrome-and-safari-in-2026/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/03/as-the-browser-wars-heat-up-here-are-the-hottest-alternatives-to-chrome-and-safari-in-2026/",
+      "title_tag": "The browser wars aren't about search anymore — here are the best alternatives to Chrome and Safari | TechCrunch",
+      "og_title": "The browser wars aren't about search anymore — here are the best alternatives to Chrome and Safari | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "We’ve compiled an overview of some of the top alternative browsers available today aiming to challenge Chrome and Safari.",
+      "published_at_meta": "2026-07-03T18:43:00+00:00",
+      "published_at_json_ld": "2026-07-03T18:43:00+00:00",
+      "headline_json_ld": "The browser wars aren&#8217;t about search anymore — here are the best alternatives to Chrome and Safari",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2024/08/search-engine.jpg?resize=1200,700",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 37,
+      "article_paragraph_count_meaningful": 36,
+      "article_paragraph_samples": [
+        "The browser wars have entered a new phase this year: The fight isn’t just over search results anymore — it’s over which company’s AI gets to act on your behalf inside the browser. Google Chrome and Apple’s Safari still dominate the market overall, with Chrome’s edge coming largely from how aggressively it has woven generative AI into search. But 2026 has brought a wave of new entrants — from well-funded startups to Big Tech — all betting that the browser is about to become less like a window onto the web and more like an assistant that gets things done for you.",
+        "Users looking for alternatives to Chrome and Safari can choose from a growing variety of browsers aimed at challenging the industry giants. To help navigate the competitive landscape, we’ve compiled an overview of some of the top alternative browsers available today. This includes browsers leveraging AI, open source browsers that promote customization and privacy, and “mindful browsers” — a new term that refers to browsers designed to enhance user well-being.",
+        "Perplexity is the most recent startup in the space to launch an AI-powered web browser . Called Comet , the company’s new product acts as a chatbot-based search engine, and can perform actions like summarizing emails, browsing web pages, and performing tasks such as sending calendar invites. It’s currently only available to users with Perplexity’s $200/month Max plan, but there’s also a waitlist where people can sign up."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 7,
+    "rss_title": "The Dune keypad device can be your meeting controller and more",
+    "rss_pubDate": "Fri, 03 Jul 2026 18:28:30 +0000",
+    "url": "https://techcrunch.com/2026/07/03/the-dune-keypad-device-can-be-your-meeting-controller-and-more/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/03/the-dune-keypad-device-can-be-your-meeting-controller-and-more/",
+      "title_tag": "The Dune keypad device can be your meeting controller and more | TechCrunch",
+      "og_title": "The Dune keypad device can be your meeting controller and more | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "The gadget has three buttons, and it changes context based on what app you are looking at. For instance, in meeting apps and sites, it could be toggle mic, toggle video, and bring window to the front.",
+      "published_at_meta": "2026-07-03T18:28:30+00:00",
+      "published_at_json_ld": "2026-07-03T18:28:30+00:00",
+      "headline_json_ld": "The Dune keypad device can be your meeting controller and more",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2026/07/Flat11.jpeg?resize=1200,675",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 24,
+      "article_paragraph_count_meaningful": 23,
+      "article_paragraph_samples": [
+        "My biggest pet peeve with meeting apps is that each one has a different shortcut for muting your mic or turning off your webcam. It’s hard to remember which keys do what when you’re mid-meeting and trying to make a point or ask a question. I always wanted a physical, universal button for mute and camera control — something I could hit without thinking. Project Mirage’s Dune , a tiny, three-key aluminum keypad — about the size of a stick of gum — that plugs into your MacBook’s USB-C port, does just that.",
+        "The $119 gadget has three buttons, and it changes context based on what app you are looking at. For instance, in meeting apps and sites, it could be toggle mic, toggle video, and bring window to the front. For Excel or Sheets, it could be copy, paste, and undo. For Chrome, it could be refresh, jump to URL bar, and paste. You get the gist. Developers can also use it with apps like VS Code or GitHub to merge, approve, or close a pull request.",
+        "The startup builds each unit to match your specific Mac model, so it sits flush against the laptop with no gap underneath. If your ports are already in use, you can connect it through a dongle instead. Dune has no battery and needs no separate charger — it draws power straight from the MacBook."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 8,
+    "rss_title": "Chevy built an all-American EV truck — why is nobody buying it?",
+    "rss_pubDate": "Fri, 03 Jul 2026 16:30:00 +0000",
+    "url": "https://techcrunch.com/2026/07/03/chevy-built-an-all-american-ev-truck-why-is-nobody-buying-it/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/03/chevy-built-an-all-american-ev-truck-why-is-nobody-buying-it/",
+      "title_tag": "Chevy built an all-American EV truck — why is nobody buying it? | TechCrunch",
+      "og_title": "Chevy built an all-American EV truck — why is nobody buying it? | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "The Chevy Silverado EV is a solid first draft of an EV pickup truck. Here's what could make it better.",
+      "published_at_meta": "2026-07-03T16:30:00+00:00",
+      "published_at_json_ld": "2026-07-03T16:30:00+00:00",
+      "headline_json_ld": "Chevy built an all-American EV truck — why is nobody buying it?",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2026/06/silverado-ev-front-quarter.jpeg?resize=1200,900",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 33,
+      "article_paragraph_count_meaningful": 30,
+      "article_paragraph_samples": [
+        "Although I grew up shifting my dad’s Chevrolet S-10 pickup truck from the passenger seat, I’m not exactly Chevy’s target market. I favor hatchbacks over cargo beds. But after tooling around Detroit for a day in the Silverado EV, I realized that Chevy might make a truck guy out of me yet.",
+        "The Silverado EV drives, well, almost like a car. Yet the bed is massive, its frunk, cavernous. The back seat has enough room for me to cross my cursedly long legs, and the cabin is quiet. It’ll power your house in case of a hurricane, and it’ll haul, tow, and navigate down the freeway without a finger on the steering wheel. Plus it travels over 400 miles on a charge. That should be a dream combination for an American pickup lover.",
+        "And yet, it hasn’t exactly been flying out of showrooms. GM sold about 14,000 last year in the U.S. and Canada. The fossil fuel Silverado sells 10 times that in a quarter. After my drive, I’m kind of stumped. GM might have made the perfect American EV, but nobody’s buying it."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 9,
+    "rss_title": "Politician who investigated spyware abuses had his phone hacked with Pegasus spyware",
+    "rss_pubDate": "Fri, 03 Jul 2026 05:05:00 +0000",
+    "url": "https://techcrunch.com/2026/07/02/politician-who-investigated-spyware-abuses-had-his-phone-hacked-with-pegasus-spyware/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/02/politician-who-investigated-spyware-abuses-had-his-phone-hacked-with-pegasus-spyware/",
+      "title_tag": "Politician who investigated spyware abuses had his phone hacked with Pegasus spyware | TechCrunch",
+      "og_title": "Politician who investigated spyware abuses had his phone hacked with Pegasus spyware | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "A government customer of NSO Group used the company's Pegasus spyware to hack into the phone of a European politician, who at the time was serving on an EU committee tasked with investigating the spyware industry.",
+      "published_at_meta": "2026-07-03T05:05:00+00:00",
+      "published_at_json_ld": "2026-07-03T05:05:00+00:00",
+      "headline_json_ld": "Politician who investigated spyware abuses had his phone hacked with Pegasus spyware",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2026/07/stelios-1243041618.jpg?resize=1200,800",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 31,
+      "article_paragraph_count_meaningful": 28,
+      "article_paragraph_samples": [
+        "Security researchers have confirmed that a European politician had his phone hacked with the Pegasus spyware while serving on an investigatory committee probing abuses of the notorious surveillance tool. This has reignited fresh controversy over governments abusing spyware to collect information about their critics.",
+        "The researchers at the University of Toronto’s digital rights unit The Citizen Lab say the confirmed phone hacking of Greek journalist and former politician Stelios Kouloglou during 2022 and 2023 marks the first time that a member of the European Parliament’s PEGA committee, tasked with investigating phone spyware attacks by European governments , has been publicly identified as a victim of spyware.",
+        "Kouloglou told TechCrunch in a phone call that the deliberate compromise of his phone was “reckless.” One serving European lawmaker described the hacking of Kouloglou’s phone as a “direct attack on the rule of law,” and called on the European Commission to take concrete action by imposing strict limits on the use of spyware across the 27 member-state bloc."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 10,
+    "rss_title": "Last chance to apply — Startup Battlefield Australia applications close July 6",
+    "rss_pubDate": "Fri, 03 Jul 2026 00:00:00 +0000",
+    "url": "https://techcrunch.com/2026/07/02/last-chance-to-apply-startup-battlefield-australia-applications-close-july-6-2/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/02/last-chance-to-apply-startup-battlefield-australia-applications-close-july-6-2/",
+      "title_tag": "Last chance to apply — Startup Battlefield Australia applications close July 6 | TechCrunch",
+      "og_title": "Last chance to apply — Startup Battlefield Australia applications close July 6 | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "If you're going to apply for Startup Battlefield Australia, now is the time. Applications close July 6, and once the deadline passes, the opportunity is gone.",
+      "published_at_meta": "2026-07-03T00:00:00+00:00",
+      "published_at_json_ld": "2026-07-03T00:00:00+00:00",
+      "headline_json_ld": "Last chance to apply — Startup Battlefield Australia applications close July 6",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2025/11/54889393608_2493644601_o-2.jpg?resize=1200,800",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 34,
+      "article_paragraph_count_meaningful": 27,
+      "article_paragraph_samples": [
+        "Every startup has a moment that changes everything.",
+        "For some, it’s landing their first customer. For others, it’s closing their first funding round.",
+        "For a select few, it starts with one pitch."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 11,
+    "rss_title": "Mark Zuckerberg tells staff that AI agents haven’t progressed as quickly as he’d hoped",
+    "rss_pubDate": "Thu, 02 Jul 2026 23:38:10 +0000",
+    "url": "https://techcrunch.com/2026/07/02/mark-zuckerberg-tells-staff-that-ai-agents-havent-progressed-as-quickly-as-hed-hoped/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/02/mark-zuckerberg-tells-staff-that-ai-agents-havent-progressed-as-quickly-as-hed-hoped/",
+      "title_tag": "Mark Zuckerberg tells staff that AI agents haven't progressed as quickly as he'd hoped | TechCrunch",
+      "og_title": "Mark Zuckerberg tells staff that AI agents haven't progressed as quickly as he'd hoped | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "At an internal meeting, the Meta CEO reportedly said that AI development efforts were not moving as quickly as anticipated.",
+      "published_at_meta": "2026-07-02T23:38:10+00:00",
+      "published_at_json_ld": "2026-07-02T23:38:10+00:00",
+      "headline_json_ld": "Mark Zuckerberg tells staff that AI agents haven&#8217;t progressed as quickly as he&#8217;d hoped",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-1968119319.jpg?resize=1200,800",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 16,
+      "article_paragraph_count_meaningful": 14,
+      "article_paragraph_samples": [
+        "Replacing people with AI doesn’t seem to be that easy to do, if Meta can be seen as an example.",
+        "Reuters reports that at an internal town hall Thursday, CEO Mark Zuckerberg told staff that the pace of AI agent development had not “accelerated in the way” executives had previously expected them to.",
+        "Earlier this year, Meta laid off some 8,000 employees — approximately 10% of its corporate workforce — and reassigned another 7,000 to various AI groups, including one called Agent Transformation, Bloomberg reported ."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 12,
+    "rss_title": "Private space pilots are flying orbital missions for the US Space Force",
+    "rss_pubDate": "Thu, 02 Jul 2026 23:01:06 +0000",
+    "url": "https://techcrunch.com/2026/07/02/private-space-pilots-are-flying-orbital-missions-for-the-us-space-force/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/02/private-space-pilots-are-flying-orbital-missions-for-the-us-space-force/",
+      "title_tag": "Private space pilots are flying orbital missions for the US Space Force | TechCrunch",
+      "og_title": "Private space pilots are flying orbital missions for the US Space Force | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "True Anomaly and Rocket Lab are performing Top Gun-style satellite fly-bys for the U.S. military.",
+      "published_at_meta": "2026-07-02T23:01:06+00:00",
+      "published_at_json_ld": "2026-07-02T23:01:06+00:00",
+      "headline_json_ld": "Private space pilots are flying orbital missions for the US Space Force",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2026/07/Jackal_1.png?resize=1200,800",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 24,
+      "article_paragraph_count_meaningful": 22,
+      "article_paragraph_samples": [
+        "Militaries routinely send satellites to fly by rival vehicles and suss out their capabilities, but scaling up this kind of reconnaissance is increasingly seen by the U.S. military as a challenge best handled by the private sector.",
+        "That’s why two space startups, True Anomaly and Rocket Lab, completed a rendezvous mission for the U.S. Space Force last week so complex, it was like something out of “Top Gun.” Their two rival satellites met up in orbit, close enough for one to capture imagery of the other.",
+        "The exercise, dubbed Victus Haze, demonstrated the close inspection of a space vehicle soon after it arrived in orbit, a necessity in a world where the U.S., Russia, and China are deploying novel space weapons."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 13,
+    "rss_title": "Thiel Capital’s Jack Selby nabs stakes in hot startups like Etched through Arizona connections",
+    "rss_pubDate": "Thu, 02 Jul 2026 21:57:10 +0000",
+    "url": "https://techcrunch.com/2026/07/02/thiel-capitals-jack-selby-nabs-stakes-in-hot-startups-like-etched-through-arizona-connections/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/02/thiel-capitals-jack-selby-nabs-stakes-in-hot-startups-like-etched-through-arizona-connections/",
+      "title_tag": "Thiel Capital’s Jack Selby nabs stakes in hot startups like Etched through Arizona connections | TechCrunch",
+      "og_title": "Thiel Capital’s Jack Selby nabs stakes in hot startups like Etched through Arizona connections | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "Selby's VC firm, Copper Sky Capital, is currently raising a $300 million second fund, according to a regulatory filing.",
+      "published_at_meta": "2026-07-02T21:57:10+00:00",
+      "published_at_json_ld": "2026-07-02T21:57:10+00:00",
+      "headline_json_ld": "Thiel Capital’s Jack Selby nabs stakes in hot startups like Etched through Arizona connections",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2026/07/Jack-Selby.jpeg?resize=1133,1200",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 20,
+      "article_paragraph_count_meaningful": 18,
+      "article_paragraph_samples": [
+        "Nvidia competitor Etched announced this week that TSMC had manufactured its first chip earlier this year. While the four-year-old startup valued at $5 billion is getting ready to ship systems powered by that chip to customers later this summer, scaling production may prove challenging. Like other chip designers, Etched must compete for limited capacity at TSMC’s Taiwan factories.",
+        "Copper Sky Capital, one of Etched’s early investors, is hopeful that the chipmaker will find a solution to its manufacturing constraints by eventually producing chips at Arizona’s TSMC facility. When the four-year-old VC firm invested in Etched’s $120 million Series A two years ago, founder Jack Selby secured an allocation in part by promising to help the startup eventually reshore its chip fabrication to Arizona.",
+        "Selby, a former PayPal exec and longtime managing director to Peter Thiel’s family office, Thiel Capital, founded Phoenix-based Copper Sky in 2021 (formerly known as AZ-VC). The firm’s first $115 million fund focused primarily on startups based in Arizona and the Southwest. Selby’s thesis was that most coastal startups, particularly those based in California, Massachusetts, and New York, are grossly overpriced compared to companies popping up in his region. However, Selby saw an opportunity to bridge the gap in the other direction by helping California-based hardware startups move their production to Arizona."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 14,
+    "rss_title": "IQM, Europe’s first public quantum company, admits the future of the tech is uncertain",
+    "rss_pubDate": "Thu, 02 Jul 2026 20:42:48 +0000",
+    "url": "https://techcrunch.com/2026/07/02/iqm-europes-first-public-quantum-company-admits-the-future-of-the-tech-is-uncertain/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/02/iqm-europes-first-public-quantum-company-admits-the-future-of-the-tech-is-uncertain/",
+      "title_tag": "IQM, Europe's first public quantum company, admits the future of the tech is uncertain | TechCrunch",
+      "og_title": "IQM, Europe's first public quantum company, admits the future of the tech is uncertain | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "IQM, a full-stack quantum company out of Finland, went public on the Nasdaq today at a valuation of about $1.9 billion.",
+      "published_at_meta": "2026-07-02T20:42:48+00:00",
+      "published_at_json_ld": "2026-07-02T20:42:48+00:00",
+      "headline_json_ld": "IQM, Europe&#8217;s first public quantum company, admits the future of the tech is uncertain",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2026/07/IQM-Nasdaq-Tower.jpg?resize=1200,675",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 30,
+      "article_paragraph_count_meaningful": 28,
+      "article_paragraph_samples": [
+        "IQM , a full-stack quantum company out of Finland, went public on the Nasdaq Thursday via a SPAC merger at a valuation of about $1.9 billion. But share prices didn’t pop. They spent most the day below the IPO price — a lukewarm welcome.",
+        "SPAC mergers are often not immediately popular with retail investors these days. But this fizzle was arguably fueled by IQM’s own admission in its prospectus that “large-scale commercial traction of quantum computing technology may never occur.”",
+        "In fairness, this warning applies to all quantum companies. Yet, that hasn’t stopped the industry, including IQM, from acquiring customers, who use the tech as it is today for tasks like simulations and optimizations. IQM, which sells actual physical computers, as well as a cloud service, has customers like VTT Technical Research Centre of Finland and Leibniz Supercomputing Centre in Germany."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 15,
+    "rss_title": "Jersey Mike’s IPO illustrates how bad the AI hype has become",
+    "rss_pubDate": "Thu, 02 Jul 2026 20:11:59 +0000",
+    "url": "https://techcrunch.com/2026/07/02/jersey-mikes-ipo-illustrates-how-bad-the-ai-hype-has-become/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/02/jersey-mikes-ipo-illustrates-how-bad-the-ai-hype-has-become/",
+      "title_tag": "Jersey Mike's IPO illustrates how bad the AI hype has become | TechCrunch",
+      "og_title": "Jersey Mike's IPO illustrates how bad the AI hype has become | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "Just for kicks, I took a look at Jersey Mike's IPO documents. Surely a sandwich shop would have no need to mention AI. But lo and behold.",
+      "published_at_meta": "2026-07-02T20:11:59+00:00",
+      "published_at_json_ld": "2026-07-02T20:11:59+00:00",
+      "headline_json_ld": "Jersey Mike&#8217;s IPO illustrates how bad the AI hype has become",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2026/07/AI-sandwich-hunger.png?resize=1200,960",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 19,
+      "article_paragraph_count_meaningful": 16,
+      "article_paragraph_samples": [
+        "I can’t tell the exact tipping point from realistic excitement over a new technology, to hype, to aww-come-on — but I’m pretty sure when a sandwich shop with Danny DeVito as its public face talks about AI in its IPO documents, we must be getting close.",
+        "Because of investor thirst for all things AI these days, I understand why tech companies feel the need to sprinkle AI dust all over their pitches. This is as true for non-AI startups raising venture capital as it is for Bending Spoons’ public debut , a company in the business of buying aging, “not-AI” tech companies to rehabilitate.",
+        "Just for kicks, I took a look at Jersey Mike’s IPO documents to see how far this compulsion may go. Surely a sandwich shop would have no need to mention AI in its S-1 . But lo and behold!"
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 16,
+    "rss_title": "A warning sign about AI’s real cost, courtesy of Google and Amazon",
+    "rss_pubDate": "Thu, 02 Jul 2026 19:14:46 +0000",
+    "url": "https://techcrunch.com/2026/07/02/a-warning-sign-about-ais-real-cost-courtesy-of-google-and-amazon/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/02/a-warning-sign-about-ais-real-cost-courtesy-of-google-and-amazon/",
+      "title_tag": "A warning sign about AI’s real cost, courtesy of Google and Amazon | TechCrunch",
+      "og_title": "A warning sign about AI’s real cost, courtesy of Google and Amazon | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "AI has made it a lot harder for tech companies like Amazon and Google to deliver on their net-zero pledges.",
+      "published_at_meta": "2026-07-02T19:14:46+00:00",
+      "published_at_json_ld": "2026-07-02T19:14:46+00:00",
+      "headline_json_ld": "A warning sign about AI’s real cost, courtesy of Google and Amazon",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2022/01/GettyImages-1136629211.jpg?resize=1200,798",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 28,
+      "article_paragraph_count_meaningful": 26,
+      "article_paragraph_samples": [
+        "It’s no secret that AI is a hog, consuming energy and water like no digital technology before it. Now we know just how much Big Tech’s pursuit of AI is costing the environment.",
+        "Both Google and Amazon released their sustainability reports this week, and the numbers aren’t pretty. Each company has pledged to zero-out its carbon emissions in the coming years, but AI has made those goals a lot harder to hit. Google’s total carbon emissions are up 25% since last year , Amazon’s are up 16%.",
+        "A close reading of the reports suggests that both Amazon and Google will have to make some serious, and potentially costly, adjustments to their businesses if they’re going to achieve their net-zero targets."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 17,
+    "rss_title": "Meta quietly launches vibe-coded gaming app Pocket",
+    "rss_pubDate": "Thu, 02 Jul 2026 18:44:02 +0000",
+    "url": "https://techcrunch.com/2026/07/02/meta-quietly-launches-vibe-coded-gaming-app-pocket/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/02/meta-quietly-launches-vibe-coded-gaming-app-pocket/",
+      "title_tag": "Meta quietly launches vibe-coded gaming app Pocket | TechCrunch",
+      "og_title": "Meta quietly launches vibe-coded gaming app Pocket | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "Meta has quietly launched Pocket, an experimental AI app that lets users generate and share interactive mini games using text prompts.",
+      "published_at_meta": "2026-07-02T18:44:02+00:00",
+      "published_at_json_ld": "2026-07-02T18:44:02+00:00",
+      "headline_json_ld": "Meta quietly launches vibe-coded gaming app Pocket",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2026/06/Meta-image.jpg?w=1024",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 19,
+      "article_paragraph_count_meaningful": 17,
+      "article_paragraph_samples": [
+        "Meta is getting into gaming with the launch of a new app called Pocket , which allows people to generate small, interactive apps and games using AI prompts. The software, a result of Meta’s acquisition of the team at the vibe-coded gaming platform Gizmo earlier this year, describes itself as “a creative platform for making and sharing gizmos,” which is what the interactive experiences are called. It also offers a scrollable feed where you can play with gizmos others have made.",
+        "Based on the app’s screenshots in Google Play, there are many similarities to Gizmo’s original app, which is still listed . Like Pocket, Gizmo also offers a way to use written AI prompts to build small, interactive experiences, and it includes a discovery feed.",
+        "Alessandro Paluzzi, a reverse engineer and regular spotter of new apps and features, first noticed the app’s launch this morning and published a Play Store screenshot of the app on X. According to data from app intelligence provider Appfigures , however, Pocket was first launched on June 29, 2026 on the App Store and Google Play. (Because of its newness, the firm can’t tell if it’s yet to see any downloads.)"
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 18,
+    "rss_title": "Travel app Hopper to pay $35M in FTC settlement over ‘unfairly’ charging hidden fees",
+    "rss_pubDate": "Thu, 02 Jul 2026 18:39:14 +0000",
+    "url": "https://techcrunch.com/2026/07/02/travel-app-hopper-to-pay-35m-in-ftc-settlement-over-unfairly-charging-hidden-fees/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/02/travel-app-hopper-to-pay-35m-in-ftc-settlement-over-unfairly-charging-hidden-fees/",
+      "title_tag": "Travel app Hopper to pay $35M in FTC settlement over ‘unfairly’ charging hidden fees | TechCrunch",
+      "og_title": "Travel app Hopper to pay $35M in FTC settlement over ‘unfairly’ charging hidden fees | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "Hopper will pay $35 million to settle FTC allegations that it used deceptive “dark patterns” to hide fees and mislead travelers about the costs and benefits of services.",
+      "published_at_meta": "2026-07-02T18:39:14+00:00",
+      "published_at_json_ld": "2026-07-02T18:39:14+00:00",
+      "headline_json_ld": "Travel app Hopper to pay $35M in FTC settlement over ‘unfairly’ charging hidden fees",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2020/09/GettyImages-1140153524.jpg?resize=1200,800",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 23,
+      "article_paragraph_count_meaningful": 22,
+      "article_paragraph_samples": [
+        "Hopper , the travel app known for its AI-driven flight and hotel price predictions, has agreed to a $35 million settlement following a lawsuit brought by the U.S. Federal Trade Commission (FTC). The lawsuit accused the company of misleading users by imposing hidden fees and misrepresenting the total costs of Hopper’s services.",
+        "The case is another example of regulators targeting the use of “ dark patterns, ” or interface designs that manipulate users into making choices they might not otherwise have made, including those that hide charges, pre-select optional add-ons, or make it difficult to understand the true cost of a service. It follows similar FTC settlements aimed at other companies, like Match , StubHub , neobank Dave , Fortnite , and others .",
+        "The FTC alleged that Hopper deceived consumers regarding the benefits of its “VIP Support” and “Price Freeze” services. Many users were led to believe that these features would enhance their booking experience, only to find themselves facing additional costs and limited access to customer support."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 19,
+    "rss_title": "Anthropic is discussing a new custom chip with Samsung",
+    "rss_pubDate": "Thu, 02 Jul 2026 18:31:09 +0000",
+    "url": "https://techcrunch.com/2026/07/02/anthropic-is-discussing-a-new-custom-chip-with-samsung/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/02/anthropic-is-discussing-a-new-custom-chip-with-samsung/",
+      "title_tag": "Anthropic is discussing a new custom chip with Samsung | TechCrunch",
+      "og_title": "Anthropic is discussing a new custom chip with Samsung | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "The news comes about a week after OpenAI announced its own custom AI chip in a partnership with Broadcom.",
+      "published_at_meta": "2026-07-02T18:31:09+00:00",
+      "published_at_json_ld": "2026-07-02T18:31:09+00:00",
+      "headline_json_ld": "Anthropic is discussing a new custom chip with Samsung",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2278736523.jpeg?resize=1200,798",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 17,
+      "article_paragraph_count_meaningful": 15,
+      "article_paragraph_samples": [
+        "Back in April, Reuters reported that Anthropic was toying with the idea of producing its own AI chips as a means of responding to chip shortages. Now, it would appear that the company is getting serious about this idea.",
+        "On Thursday, The Information reported that Anthropic was in contact with Samsung to explore a collaboration around the pending chip. However, Anthropic hasn’t yet decided what the chip will be used for, how it will fit into the server, or how powerful it will be, according to the report.",
+        "When reached for comment, Anthropic told TechCrunch that a diversified hardware stack that includes chips from Google, Amazon, and Nvidia will continue to be pivotal to its compute strategy. On the topic of a potential Samsung partnership, the company said it had nothing further to add."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  },
+  {
+    "index": 20,
+    "rss_title": "Boeing-owned Wisk Aero accused of firing manager who raised safety concerns",
+    "rss_pubDate": "Thu, 02 Jul 2026 17:30:04 +0000",
+    "url": "https://techcrunch.com/2026/07/02/boeing-owned-wisk-aero-accused-of-firing-manager-who-raised-safety-concerns/",
+    "field_availability": {
+      "canonical_url": true,
+      "title_tag": true,
+      "og_title": true,
+      "twitter_title": false,
+      "meta_description": true,
+      "published_at_meta": true,
+      "json_ld_present": true,
+      "news_article_json_ld": true,
+      "og_image": true,
+      "article_paragraphs_in_initial_html": true
+    },
+    "extracted_values": {
+      "canonical_url": "https://techcrunch.com/2026/07/02/boeing-owned-wisk-aero-accused-of-firing-manager-who-raised-safety-concerns/",
+      "title_tag": "Boeing-owned Wisk Aero accused of firing manager who raised safety concerns | TechCrunch",
+      "og_title": "Boeing-owned Wisk Aero accused of firing manager who raised safety concerns | TechCrunch",
+      "twitter_title": "",
+      "meta_description": "A former software manager claims Wisk rushed software testing ahead of a crucial 2025 flight test.",
+      "published_at_meta": "2026-07-02T17:30:04+00:00",
+      "published_at_json_ld": "2026-07-02T17:30:04+00:00",
+      "headline_json_ld": "Boeing-owned Wisk Aero accused of firing manager who raised safety concerns",
+      "image_og": "https://techcrunch.com/wp-content/uploads/2024/06/Wisk_Aero_Media_Kit_Gen6_4.jpg?resize=1200,675",
+      "image_json_ld": "",
+      "article_paragraph_count_raw": 13,
+      "article_paragraph_count_meaningful": 11,
+      "article_paragraph_samples": [
+        "Wisk Aero, the electric air taxi company owned by Boeing, has been hit with a lawsuit from a former employee, who claims she was fired after raising safety concerns.",
+        "Former software manager Briahna O’Neill sued Wisk in Santa Clara Superior Court earlier this week, alleging discrimination and wrongful termination. The Seattle Times first reported on the lawsuit , noting that Boeing declined to comment.",
+        "O’Neill said she filed two internal safety reports that outlined how Wisk had engineers reduce the amount of FAA-required software testing being done in order to hit a test flight deadline in 2025. O’Neill claims she was fired just weeks after filing the second complaint."
+      ]
+    },
+    "page_characteristics": {
+      "content_in_initial_html": true,
+      "needs_javascript_for_basic_article_text": false,
+      "json_ld_block_count": 1,
+      "news_article_json_ld_count": 1
+    }
+  }
+]

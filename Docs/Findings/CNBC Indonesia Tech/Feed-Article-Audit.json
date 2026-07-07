@@ -1,0 +1,959 @@
+{
+  "summary": {
+    "audited_articles": 20,
+    "field_consistency": {
+      "canonical_url": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "title_tag": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "og_title": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "twitter_title": {
+        "present_count": 0,
+        "missing_count": 20,
+        "all_present": false
+      },
+      "meta_description": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "published_at_meta": {
+        "present_count": 0,
+        "missing_count": 20,
+        "all_present": false
+      },
+      "json_ld_present": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "news_article_json_ld": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "og_image": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "article_paragraphs_in_initial_html": {
+        "present_count": 20,
+        "missing_count": 0,
+        "all_present": true
+      }
+    }
+  },
+  "details": [
+    {
+      "index": 1,
+      "feed_title": "Profesi Gaji Tinggi Terancam Jadi Pengangguran",
+      "feed_pub_date": "Sun, 05 Jul 2026 20:15:44 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260705170944-37-748173/profesi-gaji-tinggi-terancam-jadi-pengangguran",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260705170944-37-748173/profesi-gaji-tinggi-terancam-jadi-pengangguran",
+        "title_tag": "Profesi Gaji Tinggi Terancam Jadi Pengangguran",
+        "og_title": "Profesi Gaji Tinggi Terancam Jadi Pengangguran",
+        "twitter_title": "",
+        "meta_description": "Gelombang PHK di sektor teknologi dan keuangan meningkat akibat restrukturisasi dan adopsi AI.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-05T20:15:44+07:00",
+        "headline_json_ld": "Profesi Gaji Tinggi Terancam Jadi Pengangguran",
+        "image_og": "https://awsimages.detik.net.id/visual/2018/09/17/24356bdc-3f50-4cff-8efd-af629cf5c8de_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2018/09/17/24356bdc-3f50-4cff-8efd-af629cf5c8de_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 22,
+        "article_paragraph_count_meaningful": 20,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Profesi bergaji tinggi yang dulu menjadi karier impian kini tak lagi menjamin keamanan kerja. Perubahan besar di pasar tenaga kerja global dan domestik membuat sejumlah industri mulai memangkas ribuan pekerja sebagai bagian dari restrukturisasi bisnis.",
+          "Gelombang PHK yang semula dipandang sebagai langkah efisiensi jangka pendek kini masih berlanjut. Akibatnya, sektor teknologi, jasa keuangan, hingga perusahaan konsultan yang selama ini dianggap tahan terhadap krisis justru menjadi penyumbang terbesar lonjakan pengangguran.",
+          "Analisis dari firma konsultan Janco Associates berdasarkan temuan data Departemen Tenaga kerja Amerika Serikat (AS) mengungkapkan tingkat pengangguran pasar kerja teknologi informasi 3,8% pada April 2026. Naik tipis dari Maret 2026 sebanyak 3,6%."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 2,
+      "feed_title": "Jangan Asal Pinjam Kabel Charger! Ini Alasannya",
+      "feed_pub_date": "Sun, 05 Jul 2026 17:45:00 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260705152453-37-748158/jangan-asal-pinjam-kabel-charger-ini-alasannya",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260705152453-37-748158/jangan-asal-pinjam-kabel-charger-ini-alasannya",
+        "title_tag": "Jangan Asal Pinjam Kabel Charger! Ini Alasannya",
+        "og_title": "Jangan Asal Pinjam Kabel Charger! Ini Alasannya",
+        "twitter_title": "",
+        "meta_description": "Pakar keamanan siber memperingatkan bahaya meminjam kabel charger. Kabel yang dimodifikasi dapat menanam malware dan mengambil alih perangkat Anda.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-05T17:45:00+07:00",
+        "headline_json_ld": "Jangan Asal Pinjam Kabel Charger! Ini Alasannya",
+        "image_og": "https://awsimages.detik.net.id/visual/2024/08/23/charger-hp-dok-pixabay_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2024/08/23/charger-hp-dok-pixabay_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 12,
+        "article_paragraph_count_meaningful": 12,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Meminjam kabel charger dari orang lain ternyata bukan sekadar persoalan kebersihan atau kenyamanan. Pakar keamanan siber memperingatkan kabel yang telah dimodifikasi dapat menjadi sarana menanam malware dan mengambil alih perangkat korban.",
+          "Tak sedikit orang meminjam kabel charger saat berada di ruang tunggu bandara, hotel, atau tempat umum lainnya. Namun, kebiasaan tersebut sebaiknya dihindari, terutama jika kabel berasal dari pihak yang tidak dikenal.",
+          "\"Ada hal-hal tertentu dalam hidup yang tidak boleh Anda pinjam,\" kata Charles Henderson, Global Managing Partner sekaligus Kepala X-Force Red di IBM Security, dikutip Minggu (5/6/2026)."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 3,
+      "feed_title": "Kota Kuno yang Hilang Ditemukan, Ungkap Kisah Peradaban Manusia",
+      "feed_pub_date": "Sun, 05 Jul 2026 15:00:00 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260705134408-37-748149/kota-kuno-yang-hilang-ditemukan-ungkap-kisah-peradaban-manusia",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260705134408-37-748149/kota-kuno-yang-hilang-ditemukan-ungkap-kisah-peradaban-manusia",
+        "title_tag": "Kota Kuno yang Hilang Ditemukan, Ungkap Kisah Peradaban Manusia",
+        "og_title": "Kota Kuno yang Hilang Ditemukan, Ungkap Kisah Peradaban Manusia",
+        "twitter_title": "",
+        "meta_description": "Arkeolog Mesir menemukan kota kuno Bizantium di Oasis Dakhla, lengkap dengan gereja basilika dan artefak bersejarah.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-05T15:00:00+07:00",
+        "headline_json_ld": "Kota Kuno yang Hilang Ditemukan, Ungkap Kisah Peradaban Manusia",
+        "image_og": "https://awsimages.detik.net.id/visual/2025/01/06/foto-udara-menunjukkan-penemuan-gereja-zaman-bizantium-di-kiryat-gat-israel-612025-1_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2025/01/06/foto-udara-menunjukkan-penemuan-gereja-zaman-bizantium-di-kiryat-gat-israel-612025-1_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 18,
+        "article_paragraph_count_meaningful": 18,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Arkeolog di Mesir menemukan sebuah kota kuno di era kekaisaran Bizantium di wilayah gurun barat.",
+          "Pemukiman itu berasal dari abad ke-4 Masehi mencakup bangungn tempat tinggal dan bangunan keagamaan, termasuk sebuah gereja bergaya basilika di Oasis Dakhla. Arkeolog itu juga menemukan koin, pecahan tembikar, serta berbagai peralatan.",
+          "Dalam penemuan terpisah, tim arkeolog lainnya juga menemukan 18 makan kuno di Marina el-Alamein, yang terletak dekat Alexandria. Penemuan itu terdiri dari makam yang dipahat batu, makam dari batu kapur, tembikar, serta sebuah sarkofagus granit."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 4,
+      "feed_title": "Sakit Hati Dipecat, Eks Pegawai Nekat Hapus Server Senilai Rp12,8 M",
+      "feed_pub_date": "Sun, 05 Jul 2026 11:45:00 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260705110409-37-748132/sakit-hati-dipecat-eks-pegawai-nekat-hapus-server-senilai-rp128-m",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260705110409-37-748132/sakit-hati-dipecat-eks-pegawai-nekat-hapus-server-senilai-rp128-m",
+        "title_tag": "Sakit Hati Dipecat, Eks Pegawai Nekat Hapus Server Senilai Rp12,8 M",
+        "og_title": "Sakit Hati Dipecat, Eks Pegawai Nekat Hapus Server Senilai Rp12,8 M",
+        "twitter_title": "",
+        "meta_description": "Seorang mantan tenaga ahli asal India dihukum penjara setelah meretas dan menghapus 180 server virtual perusahaannya, menyebabkan kerugian S$918.000.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-05T11:45:00+07:00",
+        "headline_json_ld": "Sakit Hati Dipecat, Eks Pegawai Nekat Hapus Server Senilai Rp12,8 M",
+        "image_og": "https://awsimages.detik.net.id/visual/2018/10/25/41efad97-3897-43ba-8f48-029262725c86_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2018/10/25/41efad97-3897-43ba-8f48-029262725c86_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 14,
+        "article_paragraph_count_meaningful": 14,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Tindakan nekat bermotif balas dendam dilaporkan telah dilakukan oleh seorang mantan tenaga ahli teknologi asal India setelah dirinya diberhentikan. Lelaki berumur 39 tahun bernama Kandula Nagaraju tersebut secara ilegal meretas basis data internal mantan perusahaannya dan menyabotase ratusan server virtual, yang berujung pada kerugian finansial yang masif.",
+          "Aksi sabotase siber ini terjadi pasca-berakhirnya masa kerja pelaku di NCS, sebuah firma penyedia layanan teknologi yang berbasis di Singapura. Memanfaatkan celah keamanan berupa kredensial lama yang belum dicabut, ia menyusup ke sistem pengujian korporasi dan secara sepihak melenyapkan total 180 server virtual.",
+          "Dari perbuatannya, perusahaan ditaksir mengalami kerugian sekitar S$918.000 atau setara Rp12,8 miliar. Kasus ini pun berujung pada proses hukum, di mana pelaku dijatuhi hukuman penjara selama dua tahun delapan bulan."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 5,
+      "feed_title": "Ramai-Ramai Negara Terapkan Aturan RI, dari Amerika hingga Eropa",
+      "feed_pub_date": "Sun, 05 Jul 2026 10:30:00 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260705094804-37-748124/ramai-ramai-negara-terapkan-aturan-ri-dari-amerika-hingga-eropa",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260705094804-37-748124/ramai-ramai-negara-terapkan-aturan-ri-dari-amerika-hingga-eropa",
+        "title_tag": "Ramai-Ramai Negara Terapkan Aturan RI, dari Amerika hingga Eropa",
+        "og_title": "Ramai-Ramai Negara Terapkan Aturan RI, dari Amerika hingga Eropa",
+        "twitter_title": "",
+        "meta_description": "Akses media sosial bagi anak di bawah 16 tahun dibatasi, dukungan meningkat di AS.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-05T10:30:00+07:00",
+        "headline_json_ld": "Ramai-Ramai Negara Terapkan Aturan RI, dari Amerika hingga Eropa",
+        "image_og": "https://awsimages.detik.net.id/visual/2026/03/30/sejumlah-anak-memainkan-ponsel-mereka-sesuai-pulang-sekolah-di-jakarta-senin-3032026-pemerintah-resmi-melarang-anak-di-bawah-u-1774857452595_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2026/03/30/sejumlah-anak-memainkan-ponsel-mereka-sesuai-pulang-sekolah-di-jakarta-senin-3032026-pemerintah-resmi-melarang-anak-di-bawah-u-1774857452595_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 13,
+        "article_paragraph_count_meaningful": 13,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Pemerintah resmi menerapkan Peraturan Pemerintah Nomor 17 Tahun 2025 tentang Tata Kelola Penyelenggaraan Sistem ELektrolit dalam Perlindungan Anak (PP Tunas). Aturan ini menjadi payung hukum perlindungan anak di ruang digital.",
+          "Melalui aturan turunannya, Peraturan Menteri Nomor 0 Tahun 2026, kini akses anak di bawah 16 tahun dibatasi untuk menggunakan media sosial. Aturan ini juga semakin ramai diterapkan di negara lain.",
+          "Sebelumnya, Australia sudah lebih dulu mengambil tindakan tegas untuk memblokir akses media sosial bagi anak di bawah umur 16 tahun sejak Desember 2025. Kini negara-negara di Eropa dan Asia lainnya juga sudah atau berencana menerapkan aturan serupa."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 6,
+      "feed_title": "Pengganti Freon Sudah Ditemukan, AC dan Kulkas Bakal Berubah",
+      "feed_pub_date": "Sun, 05 Jul 2026 08:30:00 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260705073447-37-748099/pengganti-freon-sudah-ditemukan-ac-dan-kulkas-bakal-berubah",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260705073447-37-748099/pengganti-freon-sudah-ditemukan-ac-dan-kulkas-bakal-berubah",
+        "title_tag": "Pengganti Freon Sudah Ditemukan, AC dan Kulkas Bakal Berubah",
+        "og_title": "Pengganti Freon Sudah Ditemukan, AC dan Kulkas Bakal Berubah",
+        "twitter_title": "",
+        "meta_description": "Penelitian baru mengembangkan sistem pendingin ramah lingkungan menggunakan garam, menggantikan freon. Metode ini berpotensi menurunkan emisi gas rumah kaca.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-05T08:30:00+07:00",
+        "headline_json_ld": "Pengganti Freon Sudah Ditemukan, AC dan Kulkas Bakal Berubah",
+        "image_og": "https://awsimages.detik.net.id/visual/2025/04/26/ac-daiki-business-wire-via-ap-1745649865679_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2025/04/26/ac-daiki-business-wire-via-ap-1745649865679_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 15,
+        "article_paragraph_count_meaningful": 15,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Pendingin udara dan lemari es bakal berubah di masa depan. Setelah puluhan tahun mengandalkan freon sebagai refrigeran, kini ada zat pendingin yang lebih ramah lingkungan.",
+          "Perubahan ini dipicu upaya dunia mengurangi emisi gas rumah kaca. Sebabnya freon yang ada di AC maupun kulkas disebut-sebut berpotensi menjadi penyebab pemanasan global.",
+          "Para peneliti berhasil mengembangkan metode alternatif untuk menurunkan suhu ruangan tanpa mengandalkan zat kimia berisiko seperti hydrofluorocarbon (HFC), yang selama ini dikenal luas sebagai freon. Sebagai gantinya, penelitian tersebut memanfaatkan garam sebagai komponen utama sistem pendingin."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 7,
+      "feed_title": "Ahli IPB \"Salahkan\" Lampu LED, Kunang-Kunang Satu per Satu Hilang",
+      "feed_pub_date": "Sat, 04 Jul 2026 20:45:00 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260704192940-37-748079/ahli-ipb-salahkan-lampu-led-kunang-kunang-satu-per-satu-hilang",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260704192940-37-748079/ahli-ipb-salahkan-lampu-led-kunang-kunang-satu-per-satu-hilang",
+        "title_tag": "Ahli IPB Salahkan Lampu LED, Kunang-Kunang Satu per Satu Hilang",
+        "og_title": "Ahli IPB \"Salahkan\" Lampu LED, Kunang-Kunang Satu per Satu Hilang",
+        "twitter_title": "",
+        "meta_description": "Populasi kunang-kunang menurun akibat kerusakan habitat dan polusi cahaya. Lindungi mereka dengan menjaga lingkungan dan mengurangi pencahayaan berlebihan.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T20:45:00+07:00",
+        "headline_json_ld": "Ahli IPB \"Salahkan\" Lampu LED, Kunang-Kunang Satu per Satu Hilang",
+        "image_og": "https://awsimages.detik.net.id/visual/2026/06/25/hewan-kunang-kunang-1782356753360_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2026/06/25/hewan-kunang-kunang-1782356753360_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 10,
+        "article_paragraph_count_meaningful": 10,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Kunang-kunang kini semakin jarang dijumpai di alam liar. Fenomena yang juga banyak dikeluhkan masyarakat di media sosial ini ternyata berkaitan erat dengan menurunnya kualitas lingkungan.",
+          "Dosen dan peneliti entomologi dari Sekolah Kedokteran Hewan dan Biomedis (SKHB) IPB University, Kesumawati Hadi, mengatakan kunang-kunang merupakan salah satu indikator kesehatan suatu ekosistem.",
+          "\"Kunang-kunang merupakan bioindikator, yaitu organisme yang keberadaan atau ketidakhadirannya dapat mencerminkan kesehatan suatu ekosistem. Ketika kualitas lingkungan memburuk, populasinya akan cepat menyusut bahkan menghilang,\" jelasnya, dikutip dari laman resmi IPB University, Sabtu (4/7/2026)."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 8,
+      "feed_title": "Aktor China Jadi Korban AI, Banting Setir Jualan Sayur di Pasar",
+      "feed_pub_date": "Sat, 04 Jul 2026 20:15:00 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260704184311-37-748060/aktor-china-jadi-korban-ai-banting-setir-jualan-sayur-di-pasar",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260704184311-37-748060/aktor-china-jadi-korban-ai-banting-setir-jualan-sayur-di-pasar",
+        "title_tag": "Aktor China Jadi Korban AI, Banting Setir Jualan Sayur di Pasar",
+        "og_title": "Aktor China Jadi Korban AI, Banting Setir Jualan Sayur di Pasar",
+        "twitter_title": "",
+        "meta_description": "Aktor Xu Peng kehilangan pekerjaan akibat dominasi teknologi AI di industri hiburan China. Kini, ia berjualan sayuran untuk membantu keluarga.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T20:15:00+07:00",
+        "headline_json_ld": "Aktor China Jadi Korban AI, Banting Setir Jualan Sayur di Pasar",
+        "image_og": "https://awsimages.detik.net.id/visual/2026/07/04/aktor-china-xu-peng-tangkapan-layar-weibo-1783157155344_169.png?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2026/07/04/aktor-china-xu-peng-tangkapan-layar-weibo-1783157155344_169.png?w=1200",
+        "article_paragraph_count_raw": 12,
+        "article_paragraph_count_meaningful": 12,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Kemajuan teknologi kecerdasan buatan (AI) mulai mengubah wajah industri hiburan China. Salah satu dampaknya dirasakan aktor Xu Peng yang kehilangan banyak pekerjaan setelah rumah produksi drama pendek beralih menggunakan teknologi AI.",
+          "Kini, aktor yang pernah dikenal sebagai bintang drama mikro itu memilih membantu keluarga dengan berjualan sayuran di pasar tradisional.",
+          "\"Akting hanyalah sebuah pekerjaan. Jika tidak ada peran yang bisa diambil, saya akan mencari cara lain untuk mencari nafkah. Selama saya bisa mencari nafkah dengan jujur melalui kerja keras, tidak ada rintangan yang tidak bisa saya atasi,\" ujar Xu Peng, dikutip dari HK01, Sabtu (4/7/2026). Ia mengaku menerima perubahan tersebut dengan lapang dada meski profesinya berubah drastis."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 9,
+      "feed_title": "Fenomena Baru di Korea: Aplikasi Belanja \"Palsu\" Jadi Pelarian Gen Z",
+      "feed_pub_date": "Sat, 04 Jul 2026 18:15:00 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260704165244-37-748049/fenomena-baru-di-korea-aplikasi-belanja-palsu-jadi-pelarian-gen-z",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260704165244-37-748049/fenomena-baru-di-korea-aplikasi-belanja-palsu-jadi-pelarian-gen-z",
+        "title_tag": "Fenomena Baru di Korea: Aplikasi Belanja Palsu Jadi Pelarian Gen Z",
+        "og_title": "Fenomena Baru di Korea: Aplikasi Belanja \"Palsu\" Jadi Pelarian Gen Z",
+        "twitter_title": "",
+        "meta_description": "Fenomena \"dopamine sites\" di Korea Selatan memungkinkan Gen Z berbelanja tanpa mengeluarkan uang. Ini jadi pelarian dari tekanan ekonomi dan hasrat konsumtif.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T18:15:00+07:00",
+        "headline_json_ld": "Fenomena Baru di Korea: Aplikasi Belanja \"Palsu\" Jadi Pelarian Gen Z",
+        "image_og": "https://awsimages.detik.net.id/visual/2026/07/04/situs-web-pemesanan-makanan-palsu-foodneverarrives-menampilkan-pilihan-menu-ayam-tangkapan-layar-1783159393741_169.png?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2026/07/04/situs-web-pemesanan-makanan-palsu-foodneverarrives-menampilkan-pilihan-menu-ayam-tangkapan-layar-1783159393741_169.png?w=1200",
+        "article_paragraph_count_raw": 19,
+        "article_paragraph_count_meaningful": 19,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Fenomena unik tengah merebak di Korea Selatan. Di tengah tekanan biaya hidup yang semakin tinggi, muncul sederet aplikasi dan situs belanja \"palsu\" yang memungkinkan pengguna merasakan sensasi berbelanja atau memesan makanan tanpa benar-benar mengeluarkan uang.",
+          "Tren yang dijuluki sebagai dopamine sites ini menjadi cara baru bagi Generasi Z untuk memuaskan hasrat konsumtif tanpa harus benar-benar mengeluarkan uang maupun menanggung penyesalan setelah berbelanja.",
+          "Menurut profesor emeritus psikologi Universitas Nasional Seoul, Kwak Keum-joo, daya tarik platform tersebut bukan sekadar memberikan sensasi berbelanja, tetapi juga menjadi pelampiasan dorongan konsumsi di tengah tekanan ekonomi."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 10,
+      "feed_title": "Bukan Main! Para Raksasa Korea Mau Tebar Duit Rp3.661 T di Lokasi Ini",
+      "feed_pub_date": "Sat, 04 Jul 2026 17:15:00 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260704155037-37-748044/bukan-main-para-raksasa-korea-mau-tebar-duit-rp3661-t-di-lokasi-ini",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260704155037-37-748044/bukan-main-para-raksasa-korea-mau-tebar-duit-rp3661-t-di-lokasi-ini",
+        "title_tag": "Bukan Main! Para Raksasa Korea Mau Tebar Duit Rp3.661 T di Lokasi Ini",
+        "og_title": "Bukan Main! Para Raksasa Korea Mau Tebar Duit Rp3.661 T di Lokasi Ini",
+        "twitter_title": "",
+        "meta_description": "Konglomerat Korea Selatan mengumumkan investasi gabungan 312 triliun won untuk AI di Yeongnam.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T17:15:00+07:00",
+        "headline_json_ld": "Bukan Main! Para Raksasa Korea Mau Tebar Duit Rp3.661 T di Lokasi Ini",
+        "image_og": "https://awsimages.detik.net.id/visual/2026/07/04/southkorea-chips-1783155745692_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2026/07/04/southkorea-chips-1783155745692_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 13,
+        "article_paragraph_count_meaningful": 13,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Konglomerat besar Korea pada hari Jumat mengumumkan rencana investasi gabungan untuk akal imitasi (AI) senilai 312 triliun won atau Rp3.661 triliun (kurs Rp11,74/KRW), untuk wilayah Yeongnam di Korea Tenggara. Aksi ini seiring dengan upaya negara tersebut untuk membangun basis regional bagi industri berbasis AI.",
+          "Mengutip Korea Herald, Hanwha Group dan Hyundai Motor Group mengumumkan investasi gabungan sebesar 97 triliun won selama dekade berikutnya, yang menargetkan sektor kedirgantaraan, pertahanan, mobilitas masa depan, dan manufaktur canggih.",
+          "Samsung Group menyusul dengan rencana investasi sebesar 60 triliun won untuk transformasi AI, robotika, baterai, dan pembuatan kapal. Sementara SK Group berkomitmen 140 triliun won untuk infrastruktur pusat data AI di seluruh wilayah tersebut."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 11,
+      "feed_title": "Manusia Kawin Campur dengan Spesies Lain, Umur Anak Hanya 5 Tahun",
+      "feed_pub_date": "Sat, 04 Jul 2026 15:45:54 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260704125354-37-748031/manusia-kawin-campur-dengan-spesies-lain-umur-anak-hanya-5-tahun",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260704125354-37-748031/manusia-kawin-campur-dengan-spesies-lain-umur-anak-hanya-5-tahun",
+        "title_tag": "Manusia Kawin Campur dengan Spesies Lain, Umur Anak Hanya 5 Tahun",
+        "og_title": "Manusia Kawin Campur dengan Spesies Lain, Umur Anak Hanya 5 Tahun",
+        "twitter_title": "",
+        "meta_description": "Ilmuwan menemukan bukti baru bahwa Homo sapiens dan Neanderthal kawin silang 140.000 tahun lalu, mengubah pemahaman tentang evolusi manusia.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T15:45:54+07:00",
+        "headline_json_ld": "Manusia Kawin Campur dengan Spesies Lain, Umur Anak Hanya 5 Tahun",
+        "image_og": "https://awsimages.detik.net.id/visual/2025/07/14/skhul-cave-pixabay-1752480527517_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2025/07/14/skhul-cave-pixabay-1752480527517_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 14,
+        "article_paragraph_count_meaningful": 14,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Para ilmuwan menemukan bukti baru yang mengubah pemahaman tentang sejarah evolusi manusia.",
+          "Analisis terhadap fosil tengkorak seorang anak yang ditemukan di Israel menunjukkan bahwa manusia modern (Homo sapiens) dan manusia purba Neanderthal telah melakukan kawin silang sekitar 140.000 tahun lalu, jauh lebih awal dari perkiraan sebelumnya.",
+          "Penemuan ini dinilai penting karena menjadi bukti tertua sejauh ini mengenai persilangan antara dua spesies manusia purba. Fosil yang diteliti merupakan tengkorak seorang anak berusia sekitar lima tahun yang ditemukan di Gua Skhul, Gunung Carmel, Israel, dan dianalisis oleh tim peneliti dari Universitas Tel Aviv serta National Centre for Scientific Research (CNRS) Prancis."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 12,
+      "feed_title": "Tinggalkan Sekolah Formal, Orang Kaya Kini Pilih Sekolah AI",
+      "feed_pub_date": "Sat, 04 Jul 2026 15:30:09 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260704122709-37-748030/tinggalkan-sekolah-formal-orang-kaya-kini-pilih-sekolah-ai",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260704122709-37-748030/tinggalkan-sekolah-formal-orang-kaya-kini-pilih-sekolah-ai",
+        "title_tag": "Tinggalkan Sekolah Formal, Orang Kaya Kini Pilih Sekolah AI",
+        "og_title": "Tinggalkan Sekolah Formal, Orang Kaya Kini Pilih Sekolah AI",
+        "twitter_title": "",
+        "meta_description": "Tren baru muncul di AS, keluarga kaya memilih sekolah alternatif yang mengintegrasikan AI dan keterampilan hidup.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T15:30:09+07:00",
+        "headline_json_ld": "Tinggalkan Sekolah Formal, Orang Kaya Kini Pilih Sekolah AI",
+        "image_og": "https://awsimages.detik.net.id/visual/2023/11/14/ilustrasi-transformasi-digital_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2023/11/14/ilustrasi-transformasi-digital_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 23,
+        "article_paragraph_count_meaningful": 23,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Muncul tren baru di kalangan keluarga berpenghasilan tinggi di Amerika Serikat. Mereka mulai meninggalkan sekolah konvensional dan memilih sekolah alternatif yang menggabungkan kecerdasan buatan (AI), pembelajaran berbasis proyek, hingga pelatihan keterampilan hidup seperti negosiasi, berbicara di depan umum, hingga membangun bisnis.",
+          "Salah satunya dilakukan Ankur Jain, seorang presiden hedge fund di New Jersey. Meski anaknya yang berusia 11 tahun berprestasi dan nyaman di sekolah negeri, ia memutuskan memindahkannya ke Forge Prep, sekolah baru yang mengajarkan siswa memecahkan masalah nyata, merancang produk, hingga membangun perusahaan sejak usia dini.",
+          "Menurut Jain, kemampuan seperti negosiasi, penjualan, dan public speaking justru menjadi bekal penting yang baru ia kuasai saat berusia 20-an tahun."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 13,
+      "feed_title": "Dukung UKM Go Global, Telkomsel Tuntaskan DCE Academy dan Summit 2026",
+      "feed_pub_date": "Sat, 04 Jul 2026 15:23:55 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260704150844-37-748041/dukung-ukm-go-global-telkomsel-tuntaskan-dce-academy-summit-2026",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260704150844-37-748041/dukung-ukm-go-global-telkomsel-tuntaskan-dce-academy-summit-2026",
+        "title_tag": "Dukung UKM Go Global, Telkomsel Tuntaskan DCE Academy & Summit 2026",
+        "og_title": "Dukung UKM Go Global, Telkomsel Tuntaskan DCE Academy & Summit 2026",
+        "twitter_title": "",
+        "meta_description": "Telkomsel menggelar DCE Academy & Summit 2026 di Bandung untuk mendukung UKM dalam era digital dan AI. Program ini menawarkan mentoring, live shopping",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T15:23:55+07:00",
+        "headline_json_ld": "Dukung UKM Go Global, Telkomsel Tuntaskan DCE Academy & Summit 2026",
+        "image_og": "https://awsimages.detik.net.id/visual/2026/07/04/dok-telkomsel-1783153394543_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2026/07/04/dok-telkomsel-1783153394543_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 54,
+        "article_paragraph_count_meaningful": 18,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Telkomsel melalui program Digital Creative Entrepreneurs (DCE) menyelenggarakan DCE Academy & Summit 2026 di Bandung, sebagai bagian dari komitmen perusahaan dalam mendampingi pelaku UKM agar semakin siap bertumbuh di era digital dan kecerdasan artifisial (AI). Mengangkat tema \"AI-Enabled SMEs Growth: How Locals Go Global\", rangkaian program ini menghadirkan pembelajaran, mentoring, live shopping, benchmarking, pitching, hingga sesi inspiratif bersama pelaku usaha dan ekosistem kreatif.",
+          "DCE dirancang untuk memperkuat kapabilitas, kreativitas, dan daya saing UKM melalui pendekatan pertumbuhan berbasis AI, agar pelaku usaha dapat menjalankan transformasi digital secara lebih berkelanjutan. Dalam pelaksanaannya, DCE Academy membekali peserta dengan berbagai materi praktis, mulai dari tren pasar dan pengembangan produk, akses pendanaan, branding dan digital marketing, networking, leadership, hingga pemanfaatan kanal digital seperti live shopping.",
+          "VP Corporate Communications & Social Responsibility Telkomsel Abdullah Fahmi mengatakan, melalui DCE Academy & Summit 2026, Telkomsel ingin memastikan teknologi, termasuk AI, dapat dipahami dan dimanfaatkan secara relevan oleh pelaku UKM."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 14,
+      "feed_title": "NASA Blak-blakan Tanda Kiamat, Wilayah RI Dalam Bahaya Besar",
+      "feed_pub_date": "Sat, 04 Jul 2026 14:45:01 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260704122101-37-748028/nasa-blak-blakan-tanda-kiamat-wilayah-ri-dalam-bahaya-besar",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260704122101-37-748028/nasa-blak-blakan-tanda-kiamat-wilayah-ri-dalam-bahaya-besar",
+        "title_tag": "NASA Blak-blakan Tanda Kiamat, Wilayah RI Dalam Bahaya Besar",
+        "og_title": "NASA Blak-blakan Tanda Kiamat, Wilayah RI Dalam Bahaya Besar",
+        "twitter_title": "",
+        "meta_description": "Kenaikan permukaan air laut akibat perubahan iklim mengancam kota-kota besar, termasuk Jakarta. Banjir parah dan tenggelam jadi risiko nyata di masa depan.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T14:45:01+07:00",
+        "headline_json_ld": "NASA Blak-blakan Tanda Kiamat, Wilayah RI Dalam Bahaya Besar",
+        "image_og": "https://awsimages.detik.net.id/visual/2019/07/29/d9f783a8-0708-420e-9140-4504a96796b7_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2019/07/29/d9f783a8-0708-420e-9140-4504a96796b7_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 41,
+        "article_paragraph_count_meaningful": 32,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Ancaman kenaikan permukaan air laut akibat perubahan iklim diperkirakan akan semakin nyata dalam beberapa dekade mendatang. Sejumlah wilayah pesisir di berbagai negara, termasuk Indonesia, disebut menghadapi risiko banjir yang semakin parah hingga potensi tenggelam apabila laju kenaikan air laut terus berlanjut.",
+          "Badan Antariksa Amerika Serikat (NASA) memperkirakan permukaan air laut global dapat naik sekitar 3 hingga 6 kaki (sekitar 0,9-1,8 meter) pada tahun 2100. Kenaikan ini dipicu oleh mencairnya lapisan es di kutub akibat pemanasan global, yang berpotensi mengancam ratusan juta penduduk yang tinggal di kawasan pesisir.",
+          "Salah satu wilayah yang menjadi sorotan adalah Jakarta. Mengutip laporan Sciencing, Sabtu (4/7/2026), ibu kota Indonesia masuk dalam daftar kota-kota besar dunia yang dinilai paling rentan terhadap ancaman kenaikan muka air laut dan penurunan permukaan tanah."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 15,
+      "feed_title": "OpenAI-Anthropic Terancam, Ada Pesaing Ngeri dan Lebih Murah dari China",
+      "feed_pub_date": "Sat, 04 Jul 2026 14:30:45 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260704120445-37-748025/openai-anthropic-terancam-ada-pesaing-ngeri-lebih-murah-dari-china",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260704120445-37-748025/openai-anthropic-terancam-ada-pesaing-ngeri-lebih-murah-dari-china",
+        "title_tag": "OpenAI-Anthropic Terancam, Ada Pesaing Ngeri & Lebih Murah dari China",
+        "og_title": "OpenAI-Anthropic Terancam, Ada Pesaing Ngeri & Lebih Murah dari China",
+        "twitter_title": "",
+        "meta_description": "Model AI GLM-5.2 dari China menarik perhatian dengan biaya rendah dan kemampuan mendekati OpenAI.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T14:30:45+07:00",
+        "headline_json_ld": "OpenAI-Anthropic Terancam, Ada Pesaing Ngeri & Lebih Murah dari China",
+        "image_og": "https://awsimages.detik.net.id/visual/2026/04/14/usa-banksanthropic-cybersecurity-1776149802246_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2026/04/14/usa-banksanthropic-cybersecurity-1776149802246_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 15,
+        "article_paragraph_count_meaningful": 15,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Model kecerdasan buatan (AI) asal China bernama GLM-5.2 mulai menarik perhatian perusahaan dan pengembang teknologi di Barat. Model yang dikembangkan startup Beijing Z.ai tersebut dinilai mampu menawarkan kemampuan yang mendekati produk unggulan OpenAI dan Anthropic dengan biaya yang jauh lebih murah.",
+          "Selama ini, pengguna global umumnya dihadapkan pada pilihan antara model AI China yang murah namun kurang mumpuni atau model buatan perusahaan Amerika Serikat seperti OpenAI dan Anthropic yang memiliki kemampuan lebih tinggi tetapi membutuhkan biaya besar. Kehadiran GLM-5.2 disebut mulai mengubah peta persaingan tersebut.",
+          "Model yang diluncurkan bulan lalu itu ramai diperbincangkan di Silicon Valley berkat kemampuan coding dan agentic AI-nya, yakni kemampuan menyelesaikan tugas kompleks dengan instruksi minimal. Sejumlah pengamat bahkan menyebut kemunculannya sebagai \"mini DeepSeek moment\" karena dinilai berpotensi mengguncang industri AI global."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 16,
+      "feed_title": "Tanda WhatsApp Disadap dari Jauh dan Cara Hentikan",
+      "feed_pub_date": "Sat, 04 Jul 2026 12:45:31 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260704114631-37-748020/tanda-whatsapp-disadap-dari-jauh-dan-cara-hentikan",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260704114631-37-748020/tanda-whatsapp-disadap-dari-jauh-dan-cara-hentikan",
+        "title_tag": "Tanda WhatsApp Disadap dari Jauh dan Cara Hentikan",
+        "og_title": "Tanda WhatsApp Disadap dari Jauh dan Cara Hentikan",
+        "twitter_title": "",
+        "meta_description": "Waspadai tanda-tanda penyadapan akun WhatsApp, seperti menerima kode OTP tak dikenal dan pesan terkirim sendiri. Lindungi akun dengan verifikasi dua langkah.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T12:45:31+07:00",
+        "headline_json_ld": "Tanda WhatsApp Disadap dari Jauh dan Cara Hentikan",
+        "image_og": "https://awsimages.detik.net.id/visual/2026/02/03/whatsapp-reutersdado-ruvicillustrationfile-photo-1770118007754_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2026/02/03/whatsapp-reutersdado-ruvicillustrationfile-photo-1770118007754_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 35,
+        "article_paragraph_count_meaningful": 22,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Akun WhatsApp yang tiba-tiba melakukan hal yang tidak biasa bisa menjadi pertanda sedang diakses orang lain tanpa izin. Jika dibiarkan, pelaku bisa membaca percakapan, melihat data pribadi, bahkan memanfaatkan akun untuk melakukan penipuan.",
+          "Penyadapan atau pembajakan akun WhatsApp umumnya terjadi karena pengguna tidak sengaja memberikan kode verifikasi (OTP), login di perangkat yang tidak aman, atau menjadi korban aplikasi dan tautan berbahaya. Jadi penting untuk mengenali gejalanya sejak awal agar akun dapat segera diamankan.",
+          "WhatsApp sendiri menyediakan sejumlah fitur keamanan yang dapat membantu pengguna mengetahui apakah ada perangkat lain yang mengakses akun mereka. Selain itu, ada beberapa tanda yang dapat dikenali jika akun diduga telah disadap."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 17,
+      "feed_title": "Pura-Pura Kerja Pakai Keyboard Palsu, Puluhan Karyawan Bank Kena PHK",
+      "feed_pub_date": "Sat, 04 Jul 2026 10:30:17 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260704081717-37-747986/pura-pura-kerja-pakai-keyboard-palsu-puluhan-karyawan-bank-kena-phk",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260704081717-37-747986/pura-pura-kerja-pakai-keyboard-palsu-puluhan-karyawan-bank-kena-phk",
+        "title_tag": "Pura-Pura Kerja Pakai Keyboard Palsu, Puluhan Karyawan Bank Kena PHK",
+        "og_title": "Pura-Pura Kerja Pakai Keyboard Palsu, Puluhan Karyawan Bank Kena PHK",
+        "twitter_title": "",
+        "meta_description": "Wells Fargo memecat karyawan yang pura-pura bekerja menggunakan alat keyboard palsu. Perusahaan menegaskan tidak toleransi perilaku tidak etis.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T10:30:17+07:00",
+        "headline_json_ld": "Pura-Pura Kerja Pakai Keyboard Palsu, Puluhan Karyawan Bank Kena PHK",
+        "image_og": "https://awsimages.detik.net.id/visual/2025/11/13/perusahaan-teknologi-china-insta360-memberikan-penghargaan-kepada-karyawannya-yang-berprestasi-dengan-tombol-keyboard-emas-mur-1763003117129_169.webp?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2025/11/13/perusahaan-teknologi-china-insta360-memberikan-penghargaan-kepada-karyawannya-yang-berprestasi-dengan-tombol-keyboard-emas-mur-1763003117129_169.webp?w=1200",
+        "article_paragraph_count_raw": 10,
+        "article_paragraph_count_meaningful": 10,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Sejumlah karyawan Bank Wells Fargo kedapatan pura-pura kerja . Pihak perusahaan pun membongkar modusnya dan langsung memecat mereka yang ketahuan melakukan hal tersebut.",
+          "\"Setelah meninjau tuduhan yang melibatkan simulasi aktivitas keyboard yang menciptakan kesan kerja yang aktif,\" kata perusahaan pada pengajuan ke Otoritas Regulasi Industri Keuangan (FINRA) soal alasan pemecatan dikutip dari Quartz, Senin (6/1/2025).",
+          "Juru bicara Wells Fargo menjelaskan pihak bank tak bisa menoleransi perilaku tersebut. \"Wells Fargo memiliki standar tinggi untuk karyawan dan tidak menoleransi perilaku tidak etis,\" ucapnya."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 18,
+      "feed_title": "HP Mulai Ditinggalkan di 2026, Ramai-ramai Beralih ke Penggantinya",
+      "feed_pub_date": "Sat, 04 Jul 2026 06:00:12 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260703233012-37-747968/hp-mulai-ditinggalkan-di-2026-ramai-ramai-beralih-ke-penggantinya",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260703233012-37-747968/hp-mulai-ditinggalkan-di-2026-ramai-ramai-beralih-ke-penggantinya",
+        "title_tag": "HP Mulai Ditinggalkan di 2026, Ramai-ramai Beralih ke Penggantinya",
+        "og_title": "HP Mulai Ditinggalkan di 2026, Ramai-ramai Beralih ke Penggantinya",
+        "twitter_title": "",
+        "meta_description": "Kelangkaan memori chip dorong harga perangkat elektronik naik hingga 20%. HP lipat diprediksi tumbuh signifikan, sementara HP konvensional mengalami penurunan.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T06:00:12+07:00",
+        "headline_json_ld": "HP Mulai Ditinggalkan di 2026, Ramai-ramai Beralih ke Penggantinya",
+        "image_og": "https://awsimages.detik.net.id/visual/2026/01/20/harga-ram-di-indonesia-mengalami-kenaikan-sejak-beberapa-bulan-lalu-fenomena-tersebut-terjadi-saat-krisis-chip-ram-terjadi-sec-1768895471077_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2026/01/20/harga-ram-di-indonesia-mengalami-kenaikan-sejak-beberapa-bulan-lalu-fenomena-tersebut-terjadi-saat-krisis-chip-ram-terjadi-sec-1768895471077_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 14,
+        "article_paragraph_count_meaningful": 14,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Kelangkaan memori chip berdampak pada industri perangkat elektronik konsumen seperti komputer, HP, dan peralatan rumah tangga. Harga komponen diprediksi akan naik signifikan, sehingga menyebabkan harga ritel turut melonjak hingga 20% menurut para analis yang dilaporkan Financial Times beberapa saat lalu.",
+          "Di tengah kondisi ekonomi global yang tak pasti, kenaikan harga perangkat elektronik yang tidak disertai dengan peningkatan kualitas, bisa menyebabkan penurunan minat beli.",
+          "Dalam proyeksinya beberapa saat lalu, IDC melihat risiko penurunan pasar HP global pada tahun 2026, yakni menyentuh 5% dalam skenario pesimistis, bersamaan dengan peningkatan harga jual rata-rata dan siklus penggantian yang lebih panjang."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 19,
+      "feed_title": "Harga HP Oppo Terbaru Naik Gila-Gilaan, Manajemen Buka Suara",
+      "feed_pub_date": "Fri, 03 Jul 2026 21:43:07 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260703210437-37-747965/harga-hp-oppo-terbaru-naik-gila-gilaan-manajemen-buka-suara",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260703210437-37-747965/harga-hp-oppo-terbaru-naik-gila-gilaan-manajemen-buka-suara",
+        "title_tag": "Harga HP Oppo Terbaru Naik Gila-Gilaan, Manajemen Buka Suara",
+        "og_title": "Harga HP Oppo Terbaru Naik Gila-Gilaan, Manajemen Buka Suara",
+        "twitter_title": "",
+        "meta_description": "Harga HP Oppo terbaru, terutama seri Reno, mengalami kenaikan signifikan. Simak selengkapnya!",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-03T21:43:07+07:00",
+        "headline_json_ld": "Harga HP Oppo Terbaru Naik Gila-Gilaan, Manajemen Buka Suara",
+        "image_og": "https://awsimages.detik.net.id/visual/2026/06/24/oppo-reno-16-1782293994368_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2026/06/24/oppo-reno-16-1782293994368_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 27,
+        "article_paragraph_count_meaningful": 10,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Harga HP Oppo terbaru mengalami kenaikan harga signifikan. Seri Reno yang selama ini dikenal sebagai HP segmen menengah (mid-range), kini dipatok dengan harga hingga belasan juta rupiah.",
+          "Sebagai perbandingan, Oppo Reno 16 F yang baru diresmikan di Tanah Air, kini dibanderol mulai dari Rp7.999.000 untuk penyimpanan 8/128GB. Harganya naik sekitar Rp 2 juta dari Reno 15 F yang dibanderol Rp 5.999.000.",
+          "Begitu pula dengan Reno 16 model reguler yang kini dijual mulai dari Rp 11.999.000, beda lebih dari Rp3 juta dibandingkan Reno 15 yang dijual Rp8.299.000 saat diluncurkan di Indonesia pada awal 2026."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 20,
+      "feed_title": "Fenomena Anak Muda Lebih Cepat Tua, Ternyata Ini Penjelasan Ilmiahnya",
+      "feed_pub_date": "Fri, 03 Jul 2026 21:00:00 +0700",
+      "url": "https://www.cnbcindonesia.com/tech/20260703163427-37-747908/fenomena-anak-muda-lebih-cepat-tua-ternyata-ini-penjelasan-ilmiahnya",
+      "request_status": 200,
+      "request_error": "",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": false,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.cnbcindonesia.com/tech/20260703163427-37-747908/fenomena-anak-muda-lebih-cepat-tua-ternyata-ini-penjelasan-ilmiahnya",
+        "title_tag": "Fenomena Anak Muda Lebih Cepat Tua, Ternyata Ini Penjelasan Ilmiahnya",
+        "og_title": "Fenomena Anak Muda Lebih Cepat Tua, Ternyata Ini Penjelasan Ilmiahnya",
+        "twitter_title": "",
+        "meta_description": "Studi terbaru menunjukkan generasi muda mengalami penuaan biologis lebih cepat, meningkatkan risiko kanker onset dini. Simak!",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-03T21:00:00+07:00",
+        "headline_json_ld": "Fenomena Anak Muda Lebih Cepat Tua, Ternyata Ini Penjelasan Ilmiahnya",
+        "image_og": "https://awsimages.detik.net.id/visual/2023/07/28/infografis-ini-alasan-mengapa-abg-zaman-dulu-tampak-jauh-lebih-tua_169.jpeg?w=650&q=90",
+        "image_json_ld": "https://awsimages.detik.net.id/visual/2023/07/28/infografis-ini-alasan-mengapa-abg-zaman-dulu-tampak-jauh-lebih-tua_169.jpeg?w=1200",
+        "article_paragraph_count_raw": 18,
+        "article_paragraph_count_meaningful": 18,
+        "article_paragraph_samples": [
+          "Jakarta, CNBC Indonesia - Kasus kanker yang menyerang generasi muda kian melonjak di berbagai belahan dunia. Para ilmuwan mencoba mencari tahu alasan di balik fenomena ini.",
+          "Studi terbaru dari Washington University School of Medicine di St. Louis, Missouri, Amerika Serikat (AS), yang melibatkan puluhan ribu partisipan di Inggris dan AS, menunjukkan bahwa risiko terkena kanker bukan sekadar masalah pertambahan usia kronologis, melainkan bergantung pada seberapa cepat tubuh menua secara biologis.",
+          "Analisis terhadap 154.000 data dari UK Biobank menunjukkan fakta mengejutkan. Generasi yang lebih muda ternyata mengalami penuaan biologis lebih cepat dibandingkan orang yang lebih tua, dikutip dari Refractor, Jumat (3/7/2026)."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    }
+  ]
+}

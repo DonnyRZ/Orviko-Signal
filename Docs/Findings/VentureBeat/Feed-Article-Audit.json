@@ -1,0 +1,361 @@
+{
+  "summary": {
+    "audited_articles": 7,
+    "blocked_or_checkpointed_count": 7,
+    "field_consistency": {
+      "canonical_url": {
+        "present_count": 0,
+        "missing_count": 7,
+        "all_present": false
+      },
+      "title_tag": {
+        "present_count": 7,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "og_title": {
+        "present_count": 0,
+        "missing_count": 7,
+        "all_present": false
+      },
+      "twitter_title": {
+        "present_count": 0,
+        "missing_count": 7,
+        "all_present": false
+      },
+      "meta_description": {
+        "present_count": 0,
+        "missing_count": 7,
+        "all_present": false
+      },
+      "published_at_meta": {
+        "present_count": 0,
+        "missing_count": 7,
+        "all_present": false
+      },
+      "json_ld_present": {
+        "present_count": 0,
+        "missing_count": 7,
+        "all_present": false
+      },
+      "news_article_json_ld": {
+        "present_count": 0,
+        "missing_count": 7,
+        "all_present": false
+      },
+      "og_image": {
+        "present_count": 0,
+        "missing_count": 7,
+        "all_present": false
+      },
+      "article_paragraphs_in_initial_html": {
+        "present_count": 7,
+        "missing_count": 0,
+        "all_present": true
+      }
+    }
+  },
+  "details": [
+    {
+      "index": 1,
+      "feed_title": "How America's 250th birthday became a test of AI-powered collective intelligence",
+      "feed_pub_date": "Sat, 04 Jul 2026 19:00:12 GMT",
+      "url": "https://venturebeat.com/technology/how-americas-250th-birthday-became-a-test-of-ai-powered-collective-intelligence",
+      "request_status": 429,
+      "request_error": "HTTP Error 429: Too Many Requests",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": true,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "Vercel Security Checkpoint",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 1,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "blocked_or_checkpointed": true,
+        "security_checkpoint_detected": true,
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 2,
+      "feed_title": "Trunk Tools' stack cut document review from 60 days to 10 by ditching general-purpose models",
+      "feed_pub_date": "Sat, 04 Jul 2026 14:34:50 GMT",
+      "url": "https://venturebeat.com/orchestration/trunk-tools-stack-cut-document-review-from-60-days-to-10-by-ditching-general-purpose-models",
+      "request_status": 429,
+      "request_error": "HTTP Error 429: Too Many Requests",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": true,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "Vercel Security Checkpoint",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 1,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "blocked_or_checkpointed": true,
+        "security_checkpoint_detected": true,
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 3,
+      "feed_title": "Enterprises lost Claude Fable 5 for a few weeks. New data shows two-thirds had already built their hedge",
+      "feed_pub_date": "Fri, 03 Jul 2026 00:33:00 GMT",
+      "url": "https://venturebeat.com/orchestration/enterprises-lost-claude-fable-5-for-a-few-weeks-new-data-shows-two-thirds-had-already-built-their-hedge",
+      "request_status": 429,
+      "request_error": "HTTP Error 429: Too Many Requests",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": true,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "Vercel Security Checkpoint",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 1,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "blocked_or_checkpointed": true,
+        "security_checkpoint_detected": true,
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 4,
+      "feed_title": "New Alibaba AI framework skips loading every tool, cutting agent token use 99%",
+      "feed_pub_date": "Thu, 02 Jul 2026 20:54:12 GMT",
+      "url": "https://venturebeat.com/orchestration/new-alibaba-ai-framework-skips-loading-every-tool-cutting-agent-token-use-99",
+      "request_status": 429,
+      "request_error": "HTTP Error 429: Too Many Requests",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": true,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "Vercel Security Checkpoint",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 1,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "blocked_or_checkpointed": true,
+        "security_checkpoint_detected": true,
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 5,
+      "feed_title": "Z.ai launches ZCode to challenge Cursor, Claude Code and GitHub Copilot in AI coding",
+      "feed_pub_date": "Thu, 02 Jul 2026 10:00:00 GMT",
+      "url": "https://venturebeat.com/technology/z-ai-launches-zcode-to-challenge-cursor-claude-code-and-github-copilot-in-ai-coding",
+      "request_status": 429,
+      "request_error": "HTTP Error 429: Too Many Requests",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": true,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "Vercel Security Checkpoint",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 1,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "blocked_or_checkpointed": true,
+        "security_checkpoint_detected": true,
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 6,
+      "feed_title": "The Control Gap: Enterprise AI organizations have an ownership problem, not a technology problem — and most are governing it by hand",
+      "feed_pub_date": "Wed, 01 Jul 2026 21:50:00 GMT",
+      "url": "https://venturebeat.com/resources/the-control-gap-enterprise-ai-organizations-have-an-ownership-problem-not-a-technology-problem-and-most-are-governing-it-by-hand",
+      "request_status": 429,
+      "request_error": "HTTP Error 429: Too Many Requests",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": true,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "Vercel Security Checkpoint",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 1,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "blocked_or_checkpointed": true,
+        "security_checkpoint_detected": true,
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 7,
+      "feed_title": "Anthropic is bringing back Claude Fable 5 globally after US lifts export control order — where can enterprises access it?",
+      "feed_pub_date": "Wed, 01 Jul 2026 15:51:00 GMT",
+      "url": "https://venturebeat.com/technology/anthropic-is-bringing-back-claude-fable-5-globally-after-us-lifts-export-control-order-where-can-enterprises-access-it",
+      "request_status": 429,
+      "request_error": "HTTP Error 429: Too Many Requests",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": true,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "Vercel Security Checkpoint",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 1,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "blocked_or_checkpointed": true,
+        "security_checkpoint_detected": true,
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "summary": {
+    "audited_articles": 10,
+    "field_consistency": {
+      "canonical_url": {
+        "present_count": 0,
+        "missing_count": 10,
+        "all_present": false
+      },
+      "title_tag": {
+        "present_count": 0,
+        "missing_count": 10,
+        "all_present": false
+      },
+      "og_title": {
+        "present_count": 0,
+        "missing_count": 10,
+        "all_present": false
+      },
+      "twitter_title": {
+        "present_count": 0,
+        "missing_count": 10,
+        "all_present": false
+      },
+      "meta_description": {
+        "present_count": 0,
+        "missing_count": 10,
+        "all_present": false
+      },
+      "published_at_meta": {
+        "present_count": 0,
+        "missing_count": 10,
+        "all_present": false
+      },
+      "json_ld_present": {
+        "present_count": 0,
+        "missing_count": 10,
+        "all_present": false
+      },
+      "news_article_json_ld": {
+        "present_count": 0,
+        "missing_count": 10,
+        "all_present": false
+      },
+      "og_image": {
+        "present_count": 0,
+        "missing_count": 10,
+        "all_present": false
+      },
+      "article_paragraphs_in_initial_html": {
+        "present_count": 0,
+        "missing_count": 10,
+        "all_present": false
+      }
+    }
+  },
+  "details": [
+    {
+      "index": 1,
+      "feed_title": "Chemical accidents rise as Trump administration proposes weakening safety rules",
+      "feed_pub_date": "Sun, 05 Jul 2026 11:05:22 +0000",
+      "url": "https://arstechnica.com/science/2026/07/chemical-accidents-rise-as-trump-administration-proposes-weakening-safety-rules/",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": false,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": false
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 0,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "content_in_initial_html": false,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 2,
+      "feed_title": "The missing 500 million: Cosmic bombardment melted Earth's first crust",
+      "feed_pub_date": "Sun, 05 Jul 2026 10:55:02 +0000",
+      "url": "https://arstechnica.com/science/2026/07/the-missing-500-million-cosmic-bombardment-melted-earths-first-crust/",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": false,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": false
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 0,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "content_in_initial_html": false,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 3,
+      "feed_title": "Review: Supergirl is not the disaster its low box office suggests",
+      "feed_pub_date": "Sat, 04 Jul 2026 16:49:14 +0000",
+      "url": "https://arstechnica.com/culture/2026/07/review-supergirl-is-not-the-disaster-its-low-box-office-suggests/",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": false,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": false
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 0,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "content_in_initial_html": false,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 4,
+      "feed_title": "When the ability to smell goes away",
+      "feed_pub_date": "Sat, 04 Jul 2026 11:04:31 +0000",
+      "url": "https://arstechnica.com/science/2026/07/when-the-ability-to-smell-goes-away/",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": false,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": false
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 0,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "content_in_initial_html": false,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 5,
+      "feed_title": "A martian rock has lots of carbon on it, and it's not clear why",
+      "feed_pub_date": "Sat, 04 Jul 2026 11:00:41 +0000",
+      "url": "https://arstechnica.com/science/2026/07/a-martian-rock-has-lots-of-carbon-on-it-and-its-not-clear-why/",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": false,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": false
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 0,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "content_in_initial_html": false,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 6,
+      "feed_title": "Rocket Report: Indian startup nears first launch; SpaceX's millenary milestone",
+      "feed_pub_date": "Fri, 03 Jul 2026 13:55:35 +0000",
+      "url": "https://arstechnica.com/space/2026/07/rocket-report-indian-startup-nears-first-launch-spacexs-millenary-milestone/",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": false,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": false
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 0,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "content_in_initial_html": false,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 7,
+      "feed_title": "Inside the Luddite festival harnessing Gen Z’s rage against Big Tech",
+      "feed_pub_date": "Fri, 03 Jul 2026 12:00:36 +0000",
+      "url": "https://arstechnica.com/culture/2026/07/inside-the-luddite-festival-harnessing-gen-zs-rage-against-big-tech/",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": false,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": false
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 0,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "content_in_initial_html": false,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 8,
+      "feed_title": "Despite the darkness, I still see signs of hope in America",
+      "feed_pub_date": "Fri, 03 Jul 2026 11:30:22 +0000",
+      "url": "https://arstechnica.com/culture/2026/07/at-250-years-there-are-still-reasons-for-hope-in-america/",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": false,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": false
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 0,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "content_in_initial_html": false,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 9,
+      "feed_title": "Visiting the stars (and planets, and telescopes) in VR",
+      "feed_pub_date": "Fri, 03 Jul 2026 11:15:35 +0000",
+      "url": "https://arstechnica.com/culture/2026/07/smithsonian-starstruck-vr-exhibit-lets-you-stroll-through-the-stars/",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": false,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": false
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 0,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "content_in_initial_html": false,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 10,
+      "feed_title": "Wing Commander IV and the FMV future that never quite was",
+      "feed_pub_date": "Fri, 03 Jul 2026 11:03:39 +0000",
+      "url": "https://arstechnica.com/gaming/2026/07/wing-commander-iv-and-the-fmv-future-that-never-quite-was/",
+      "field_availability": {
+        "canonical_url": false,
+        "title_tag": false,
+        "og_title": false,
+        "twitter_title": false,
+        "meta_description": false,
+        "published_at_meta": false,
+        "json_ld_present": false,
+        "news_article_json_ld": false,
+        "og_image": false,
+        "article_paragraphs_in_initial_html": false
+      },
+      "extracted_values": {
+        "canonical_url": "",
+        "title_tag": "",
+        "og_title": "",
+        "twitter_title": "",
+        "meta_description": "",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 0,
+        "article_paragraph_count_meaningful": 0,
+        "article_paragraph_samples": []
+      },
+      "page_characteristics": {
+        "content_in_initial_html": false,
+        "needs_javascript_for_basic_article_text": true,
+        "json_ld_block_count": 0,
+        "news_article_json_ld_count": 0
+      }
+    }
+  ]
+}

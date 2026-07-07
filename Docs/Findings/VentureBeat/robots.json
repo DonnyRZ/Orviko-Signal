@@ -1,0 +1,393 @@
+{
+  "url": "https://venturebeat.com/robots.txt",
+  "sitemaps": [
+    "https://venturebeat.com/sitemap.xml",
+    "https://venturebeat.com/news-sitemap.xml"
+  ],
+  "groups": [
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [],
+      "disallow": [
+        "/search",
+        "/_next/",
+        "/api/",
+        "/login",
+        "/sponsored-posts"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Googlebot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/search",
+        "/_next/",
+        "/api/",
+        "/login"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Bingbot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/search",
+        "/_next/",
+        "/api/",
+        "/login"
+      ],
+      "other": [
+        {
+          "key": "crawl-delay",
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "user_agents": [
+        "MSNBot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/_next/",
+        "/api/",
+        "/login"
+      ],
+      "other": [
+        {
+          "key": "crawl-delay",
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "user_agents": [
+        "BingPreview"
+      ],
+      "allow": [],
+      "disallow": [
+        "/_next/",
+        "/api/",
+        "/login"
+      ],
+      "other": [
+        {
+          "key": "crawl-delay",
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "user_agents": [
+        "Slurp"
+      ],
+      "allow": [],
+      "disallow": [
+        "/search",
+        "/_next/",
+        "/api/",
+        "/login"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Google-Extended"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [
+        "/search",
+        "/_next/",
+        "/api/",
+        "/login"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "GPTBot"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [
+        "/search",
+        "/_next/",
+        "/api/",
+        "/login"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "ClaudeBot"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [
+        "/search",
+        "/_next/",
+        "/api/",
+        "/login"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Claude-Web"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [
+        "/search",
+        "/_next/",
+        "/api/",
+        "/login"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "anthropic-ai"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [
+        "/search",
+        "/_next/",
+        "/api/",
+        "/login"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "PerplexityBot"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [
+        "/search",
+        "/_next/",
+        "/api/",
+        "/login"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "TermlyBot"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "AhrefsBot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "SemrushBot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "MJ12bot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "dotbot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "CCBot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Bytespider"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "YandexBot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Amazonbot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "amazon-QBusiness"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Applebot-Extended"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "ImagesiftBot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "MotoMinerBot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "SentiBot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "IRLbot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "DF Bot 1.0"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "proximic"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "AwarioSmartBot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    }
+  ],
+  "wildcard_groups": [
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [],
+      "disallow": [
+        "/search",
+        "/_next/",
+        "/api/",
+        "/login",
+        "/sponsored-posts"
+      ],
+      "other": []
+    }
+  ],
+  "line_count": 151,
+  "status": 200,
+  "final_url": "https://venturebeat.com/robots.txt",
+  "content_type": "text/plain; charset=utf-8",
+  "body_preview": "# ============================================================\n# Last updated: 2026-03\n# ============================================================\n\n# ── Sitemaps ────────────────────────────────────────────────\nSitemap: https://venturebeat.com/sitemap.xml\nSitemap: https://venturebeat.com/news-sitemap.xml\n\n# ── Default rules (all crawlers not listed below) ───────────\nUser-agent: *\nDisallow: /search\nDisallow: /_next/\nDisallow: /api/\nDisallow: /login\nDisallow: /sponsored-posts\n\n# ── Search engi",
+  "error": ""
+}

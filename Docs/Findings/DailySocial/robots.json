@@ -1,0 +1,38 @@
+{
+  "url": "https://news.dailysocial.id/robots.txt",
+  "sitemaps": [
+    "https://news.dailysocial.id/sitemap_index.xml"
+  ],
+  "groups": [
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [],
+      "disallow": [
+        "/wp-json/",
+        "/?rest_route="
+      ],
+      "other": []
+    }
+  ],
+  "wildcard_groups": [
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [],
+      "disallow": [
+        "/wp-json/",
+        "/?rest_route="
+      ],
+      "other": []
+    }
+  ],
+  "line_count": 9,
+  "status": 200,
+  "final_url": "https://news.dailysocial.id/robots.txt",
+  "content_type": "text/plain; charset=utf-8",
+  "body_preview": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow: /wp-json/\nDisallow: /?rest_route=\n\nSitemap: https://news.dailysocial.id/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "error": ""
+}

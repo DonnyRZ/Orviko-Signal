@@ -1,0 +1,4577 @@
+[
+  {
+    "page": 1430,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "2005": 30,
+      "startup-battlefield": 4,
+      "office-hours": 2,
+      "disrupt-video": 2,
+      "2006": 1,
+      "2009": 1,
+      "techcrunch-affiliate-monetization-standards": 1,
+      "2026-startup-battlefield-200-application-2": 1,
+      "2026-startup-battlefield-200-application": 1,
+      "cta-test-page": 1,
+      "waiver-and-release-of-liability": 1,
+      "event-participant-terms-conditions": 1,
+      "advertising-terms-of-service": 1,
+      "event-terms-and-conditions": 1,
+      "terms-of-service": 1,
+      "privacy-policy": 1,
+      "guest-columns": 1,
+      "about-techcrunch": 1,
+      "latest": 1,
+      "videos": 1,
+      "scout-from-sailthru": 1,
+      "thetruthspy-investigation": 1,
+      "rss-terms-of-use": 1,
+      "techcrunch-survey-sweepstakes-official-rules-no-purchase-required-to-enter-or-win": 1,
+      "techcrunch-live-2": 1,
+      "newsletters": 1,
+      "gift-guide-2022": 1,
+      "site-map": 1,
+      "crunchies-awards": 1,
+      "got-a-tip": 1,
+      "brand-studio": 1,
+      "techcrunch-survey-sweepstakes-official-rules": 1,
+      "gift-guide-2021": 1,
+      "extra-crunch-terms-of-service-english": 1,
+      "ec1": 1,
+      "pdt": 1,
+      "extra-crunch-terms-of-service-croatian": 1,
+      "extra-crunch-terms-of-service-danish": 1,
+      "gift-guide-2020": 1,
+      "extra-crunch-terms-of-service-swedish": 1,
+      "extra-crunch-terms-of-service-norwegian": 1,
+      "extra-crunch-terms-of-service-hebrew": 1,
+      "extra-crunch-terms-of-service-arabic": 1,
+      "event-series-debut-tc-early-stage": 1,
+      "best-practices-for-hosting-a-virtual-expo-booth": 1,
+      "techcrunch-amas-virtual-events-and-event-technology": 1,
+      "extra-crunch-terms-of-service-romanian": 1,
+      "extra-crunch-terms-of-service-finnish": 1,
+      "extra-crunch-terms-of-service-spanish": 1,
+      "extra-crunch-terms-of-service-portuguese": 1,
+      "extra-crunch-terms-of-service-polish": 1,
+      "extra-crunch-terms-of-service-italian": 1,
+      "extra-crunch-terms-of-service-greek": 1,
+      "extra-crunch-terms-of-service-german": 1,
+      "extra-crunch-terms-of-service-french": 1,
+      "extra-crunch-terms-of-service-dutch": 1,
+      "extra-crunch-terms-of-service-belgian": 1,
+      "extra-crunch-terms-of-service-austrian": 1,
+      "extra-crunch-terms-of-service": 1,
+      "envoy-at-disrupt-sf-2019": 1,
+      "covid-19-updates": 1,
+      "brex-at-disrupt-sf-2019": 1,
+      "extra-crunch-partner-perks": 1,
+      "how-to-develop-a-growth-strategy-with-verified-experts": 1,
+      "extra-crunch-summer-party-attendee-discount": 1,
+      "here-technologies-pivots-their-approach-at-disrupt-sf": 1,
+      "techcrunch-announces-enterprise-focused-event-with-sap": 1,
+      "tcbs-reach-audiences": 1,
+      "edawn-plays-to-win-at-disrupt-sf": 1,
+      "how-to-recruit-developers-at-disrupt-sf": 1,
+      "making-partnerships-happen-through-networking-receptions-at-disrupt": 1,
+      "video-segway-x-techcrunch-brand-studio-at-tc-sessions-robotics-ai": 1,
+      "video-nvidia-x-techcrunch-brand-studio-at-tc-sessions-robotics-ai": 1,
+      "discover-the-attendees-of-disrupt-sf": 1,
+      "starsky-scoot-mobileye-and-more-at-tc-sessions-mobility": 1,
+      "techcrunch-include-2": 1,
+      "indiana-shines-at-disrupt-sf-highlighting-startups-in-the-midwest": 1,
+      "how-to-set-your-company-apart-at-tc-sessions-mobility": 1,
+      "the-insiders-guide-to-partnering-with-techcrunch-at-disrupt-sf": 1,
+      "how-techcrunch-helped-byton-recruit-and-fundraise": 1,
+      "techcrunch-hosts-its-first-mobility-focused-event-this-july": 1,
+      "how-tc-sessions-robotics-helped-skydio-soar-sky-high": 1,
+      "montana-puts-the-spotlight-on-innovation-at-disrupt-sf": 1,
+      "extra-crunch-river": 1,
+      "subscribe": 1,
+      "where-do-recruiters-go-for-top-engineering-talent": 1,
+      "disrupt-berlin-2018-by-the-numbers": 1,
+      "machine-learning-takes-the-stage-at-tc-sessions-roboticsai": 1,
+      "techcrunch-2018-12000-posts-19-events-in-9-countries-560-gallons-of-coffee": 1,
+      "techcrunch-partnered-with-facebooks-fbstart-to-discover-startups-from-around-the-world": 1,
+      "artificial-intelligence-added-to-tc-sessions-robotics-event-in-partnership-with-uc-berkeley": 1,
+      "usps-breached-facebook-drama-continues-and-asana-joins-the-unicorn-club": 1,
+      "techcrunch-returns-to-berkeley-this-april-for-tc-sessions-robotics-ai": 1,
+      "gift-guide-2018": 1,
+      "disrupt-sf-2018-an-epic-start-to-a-new-era-for-techcrunchs-disrupt-events": 1,
+      "greylock-partners-recognizes-female-founders-at-disrupt-sf": 1,
+      "disrupt-sf-2018-next-stage": 1,
+      "code-of-conduct": 1,
+      "debut-blockchain-event-sells-out-in-zug": 1,
+      "israeli-tech-innovation-comes-to-tc-tel-aviv": 1,
+      "mission-statement": 1,
+      "disrupt-berlin-2017-the-biggest-tc-international-event-yet": 1,
+      "techcrunch-is-scaling-up-disrupt-sf-with-a-move-to-moscone-west-in-september-2018": 1,
+      "gifts": 1,
+      "disrupt-sf-2017-another-record-breaking-year": 1,
+      "bmws-show-stopping-disrupt-debut": 1,
+      "techcrunch-brings-disrupt-after-hours-to-berlins-funkhaus-providing-unique-opportunities-for-sponsors": 1,
+      "techcrunch-expands-event-portfolio-with-tc-sessions": 1,
+      "techcrunch-makes-a-huge-splash-at-ces": 1,
+      "introducing-tc-brand-studio": 1,
+      "going-off-platform-with-braintree-at-disrupt-sf": 1,
+      "welcome-to-the-tc-activations-blog": 1,
+      "how-to-disable-adblock-on-techcrunch": 1,
+      "advertisement-events-calendar": 1,
+      "anti-harassment-policy": 1,
+      "community-guidelines": 1,
+      "cyber-intelligence-sharing-and-protection-act-hr-3523": 1,
+      "jumpstart-our-business-startups-act-hr-3606": 1,
+      "internet-freedom-act-hr-96": 1,
+      "stop-online-piracy-act-hr-3261": 1,
+      "leahy-smith-america-invents-act-hr-1249": 1,
+      "the-stem-jobs-act-hr-6429": 1,
+      "crunchgov-faq": 1,
+      "the-fairness-for-high-skilled-immigrants-act-hr-3012": 1,
+      "test-policy-1": 1,
+      "index-explained": 1,
+      "columnists-and-contributors": 1,
+      "beijing-2011": 1,
+      "the-mobile-first-crunchup-and-6th-annual-summer-party-at-august-capital-july-29th-2011": 1,
+      "contests": 1,
+      "sxsw": 1,
+      "adstesting": 1,
+      "classics": 1,
+      "social-currency-crunchup-and-summer-party-at-august-capital": 1,
+      "techcrunch-pr-firm-blacklist": 1,
+      "search": 1,
+      "tips": 1,
+      "events": 1,
+      "contest-entrant-7-lego-dude": 1,
+      "contest-entrant-4-firefox": 1,
+      "contest-entrant-11-bonus-iron-man": 1,
+      "contest-entrant-10-guyphones": 1,
+      "contest-entrant-9-dalen": 1,
+      "contest-entrant-8-kid-from-kid-and-play": 1,
+      "contest-entrant-6-the-claw": 1,
+      "contest-entrant-5-wall-e": 1,
+      "contest-entrant-3-iron-man-heavy-artillery": 1,
+      "contest-entrant-2-wild-thing": 1,
+      "contest-entrant-1-sackboy": 1,
+      "techcrunch-comment-policy": 1,
+      "best-comment": 1,
+      "the-techcrunch-europe-top-100": 1,
+      "sweater-friends": 1,
+      "ipodwontboot": 1,
+      "crunchgear-live-the-macworld-2008-steve-jobs-keynote": 1,
+      "ces-skeds": 1,
+      "search-2": 1,
+      "photos": 1,
+      "submit-company-profile": 1,
+      "thank-you": 1,
+      "scorpion-watch-reef-diver-photo-gallery": 1,
+      "nokia-n800-gallery": 1,
+      "scorpion-watch-reef-diver": 1,
+      "archive": 1,
+      "smartphones-now": 1,
+      "crunchgear-best-bytes": 1
+    },
+    "first_samples": [
+      "https://techcrunch.com/2005/06/21/profile-podtech/",
+      "https://techcrunch.com/2005/06/21/profile-gataga-extended-features/",
+      "https://techcrunch.com/2005/06/21/profile-badfruit/",
+      "https://techcrunch.com/2005/06/20/profile-technorati-new/",
+      "https://techcrunch.com/2005/06/20/profile-google-wallet/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/nokia-n800-gallery/",
+      "https://techcrunch.com/scorpion-watch-reef-diver/",
+      "https://techcrunch.com/archive/",
+      "https://techcrunch.com/smartphones-now/",
+      "https://techcrunch.com/crunchgear-best-bytes/"
+    ]
+  },
+  {
+    "page": 1431,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "collection": 101,
+      "tc_event_type": 70,
+      "category": 25,
+      "archives": 1,
+      "advertise": 1,
+      "contact-us": 1,
+      "subscribing": 1
+    },
+    "first_samples": [
+      "https://techcrunch.com/archives/",
+      "https://techcrunch.com/advertise/",
+      "https://techcrunch.com/contact-us/",
+      "https://techcrunch.com/subscribing/",
+      "https://techcrunch.com/category/ben-test-2/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tc_event_type/extra-crunch-live-maverick-ventures-and-cityblock-health/",
+      "https://techcrunch.com/tc_event_type/extra-crunch-live-emergence-and-retail-zipline/",
+      "https://techcrunch.com/tc_event_type/extra-crunch-live-mac-venture-capital-and-wonderschool/",
+      "https://techcrunch.com/tc_event_type/extra-crunch-live-madrona-and-coda/",
+      "https://techcrunch.com/tc_event_type/extra-crunch-live-bessemer-and-toast/"
+    ]
+  },
+  {
+    "page": 1432,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tc_event_type": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tc_event_type/extra-crunch-live-sequoia-and-vise/",
+      "https://techcrunch.com/tc_event_type/extra-crunch-live-toyota-ai-ventures-and-may-mobility/",
+      "https://techcrunch.com/tc_event_type/extra-crunch-live-firstmark-capital-and-orchard/",
+      "https://techcrunch.com/tc_event_type/tc-sessions-space-2021/",
+      "https://techcrunch.com/tc_event_type/extreme-tech-challenge-2021/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tc_event_type/los-angelesmeetup/",
+      "https://techcrunch.com/tc_event_type/new-yorkmeetup/",
+      "https://techcrunch.com/tc_event_type/washington-dcmeetup/",
+      "https://techcrunch.com/tc_event_type/atlantameetup/",
+      "https://techcrunch.com/tc_event_type/disrupt-ny2014/"
+    ]
+  },
+  {
+    "page": 1433,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "region": 98,
+      "tc_event_type": 56,
+      "tag": 20,
+      "newsletter-type": 14,
+      "podcasts": 12
+    },
+    "first_samples": [
+      "https://techcrunch.com/tc_event_type/ces2012-ces/",
+      "https://techcrunch.com/tc_event_type/disrupt-sf2012/",
+      "https://techcrunch.com/tc_event_type/sxsw2012-sxsw-2/",
+      "https://techcrunch.com/tc_event_type/disrupt-sf-hackathon2012/",
+      "https://techcrunch.com/tc_event_type/torontomeetup/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/revelio-labs/",
+      "https://techcrunch.com/tag/storygraph/",
+      "https://techcrunch.com/tag/agent-marketplace/",
+      "https://techcrunch.com/tag/okx-ai/",
+      "https://techcrunch.com/tag/proception/"
+    ]
+  },
+  {
+    "page": 1434,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/omen-ai/",
+      "https://techcrunch.com/tag/thomas-umberg/",
+      "https://techcrunch.com/tag/the-small-stuff/",
+      "https://techcrunch.com/tag/ian-bogost/",
+      "https://techcrunch.com/tag/paul-meade/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/audio-creation/",
+      "https://techcrunch.com/tag/ethan-thornton/",
+      "https://techcrunch.com/tag/first-round-captial/",
+      "https://techcrunch.com/tag/quartermaster/",
+      "https://techcrunch.com/tag/gemini-flash-3-5/"
+    ]
+  },
+  {
+    "page": 1435,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/gemini-omni/",
+      "https://techcrunch.com/tag/pretraining/",
+      "https://techcrunch.com/tag/mini-shai-hulud/",
+      "https://techcrunch.com/tag/agentic-ai-assistant/",
+      "https://techcrunch.com/tag/gemini-spark/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/slash-financial/",
+      "https://techcrunch.com/tag/distributed-denial-of-service/",
+      "https://techcrunch.com/tag/deep-tech-startup/",
+      "https://techcrunch.com/tag/chaotic-good/",
+      "https://techcrunch.com/tag/katseye/"
+    ]
+  },
+  {
+    "page": 1436,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/geese/",
+      "https://techcrunch.com/tag/design-ai/",
+      "https://techcrunch.com/tag/antioch/",
+      "https://techcrunch.com/tag/personal-information/",
+      "https://techcrunch.com/tag/drug-research/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/amazon-shop-direct/",
+      "https://techcrunch.com/tag/taya/",
+      "https://techcrunch.com/tag/brain-tech/",
+      "https://techcrunch.com/tag/exoanalytic-solutions/",
+      "https://techcrunch.com/tag/farmtech/"
+    ]
+  },
+  {
+    "page": 1437,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/canopii/",
+      "https://techcrunch.com/tag/armadin/",
+      "https://techcrunch.com/tag/agentmail/",
+      "https://techcrunch.com/tag/legora/",
+      "https://techcrunch.com/tag/brian-taylor/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/kindle-scribe-coloroft/",
+      "https://techcrunch.com/tag/la-sapienza/",
+      "https://techcrunch.com/tag/agent-management-platforms/",
+      "https://techcrunch.com/tag/fundamental/",
+      "https://techcrunch.com/tag/ad-revenue/"
+    ]
+  },
+  {
+    "page": 1438,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/duna/",
+      "https://techcrunch.com/tag/ai-investment/",
+      "https://techcrunch.com/tag/jennifer-li/",
+      "https://techcrunch.com/tag/atma-sciences/",
+      "https://techcrunch.com/tag/kembara/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/dhar-mann/",
+      "https://techcrunch.com/tag/eric-wei/",
+      "https://techcrunch.com/tag/reed-dushsher/",
+      "https://techcrunch.com/tag/fizz-app/",
+      "https://techcrunch.com/tag/akara/"
+    ]
+  },
+  {
+    "page": 1439,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/mayimflow/",
+      "https://techcrunch.com/tag/2026-predictions/",
+      "https://techcrunch.com/tag/labor-market/",
+      "https://techcrunch.com/tag/enterprise-budgets/",
+      "https://techcrunch.com/tag/malaga/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/inference-optimization/",
+      "https://techcrunch.com/tag/sorm/",
+      "https://techcrunch.com/tag/peec-ai/",
+      "https://techcrunch.com/tag/david-ha/",
+      "https://techcrunch.com/tag/bone-ai/"
+    ]
+  },
+  {
+    "page": 1440,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/pulse-oximetry/",
+      "https://techcrunch.com/tag/em-dash/",
+      "https://techcrunch.com/tag/winston-weinberg/",
+      "https://techcrunch.com/tag/flatpay/",
+      "https://techcrunch.com/tag/amazon-leo/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/account-recovery/",
+      "https://techcrunch.com/tag/liberate/",
+      "https://techcrunch.com/tag/ai-relationships/",
+      "https://techcrunch.com/tag/agentic-shopping/",
+      "https://techcrunch.com/tag/ai-infrastrcuture/"
+    ]
+  },
+  {
+    "page": 1441,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/fleetworks/",
+      "https://techcrunch.com/tag/aquawise/",
+      "https://techcrunch.com/tag/airbound/",
+      "https://techcrunch.com/tag/dorothy-kilroy/",
+      "https://techcrunch.com/tag/eagleeye/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/tc-disrupt-25/",
+      "https://techcrunch.com/tag/meta-ray-ban-display/",
+      "https://techcrunch.com/tag/may-ray-ban/",
+      "https://techcrunch.com/tag/cloud-business/",
+      "https://techcrunch.com/tag/dirsrupt-2025/"
+    ]
+  },
+  {
+    "page": 1442,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/tech-crunch-disrupt/",
+      "https://techcrunch.com/tag/the-com-2/",
+      "https://techcrunch.com/tag/stopncii/",
+      "https://techcrunch.com/tag/homeland-security-investigations/",
+      "https://techcrunch.com/tag/hsi/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/shinyhunters/",
+      "https://techcrunch.com/tag/ron-deibert/",
+      "https://techcrunch.com/tag/black-hat-2025/",
+      "https://techcrunch.com/tag/emed/",
+      "https://techcrunch.com/tag/instagram-map/"
+    ]
+  },
+  {
+    "page": 1443,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/genie-3/",
+      "https://techcrunch.com/tag/vr-capital/",
+      "https://techcrunch.com/tag/big-sleep/",
+      "https://techcrunch.com/tag/grok-imagine/",
+      "https://techcrunch.com/tag/jeh-aerospace/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/better-auth/",
+      "https://techcrunch.com/tag/daydream/",
+      "https://techcrunch.com/tag/lux-aeterna/",
+      "https://techcrunch.com/tag/mass-bans/",
+      "https://techcrunch.com/tag/gokwik/"
+    ]
+  },
+  {
+    "page": 1444,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/ai-voice/",
+      "https://techcrunch.com/tag/google-earth-2/",
+      "https://techcrunch.com/tag/8th-note-press/",
+      "https://techcrunch.com/tag/rethink-impact/",
+      "https://techcrunch.com/tag/nippon-yusen-kabushiki-kaisha/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/google-app-2/",
+      "https://techcrunch.com/tag/jesse-tinsley/",
+      "https://techcrunch.com/tag/mainstreet-com/",
+      "https://techcrunch.com/tag/agree-com/",
+      "https://techcrunch.com/tag/recraft/"
+    ]
+  },
+  {
+    "page": 1445,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/deportations/",
+      "https://techcrunch.com/tag/globalx/",
+      "https://techcrunch.com/tag/telemessage/",
+      "https://techcrunch.com/tag/iphone-18/",
+      "https://techcrunch.com/tag/egypt-fintech/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/cape/",
+      "https://techcrunch.com/tag/plm/",
+      "https://techcrunch.com/tag/aletiq/",
+      "https://techcrunch.com/tag/iclr/",
+      "https://techcrunch.com/tag/multiply-mortgage/"
+    ]
+  },
+  {
+    "page": 1446,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/torc/",
+      "https://techcrunch.com/tag/dgx/",
+      "https://techcrunch.com/tag/groot-n1/",
+      "https://techcrunch.com/tag/core-devices/",
+      "https://techcrunch.com/tag/repebble/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/mercor/",
+      "https://techcrunch.com/tag/smartsuite/",
+      "https://techcrunch.com/tag/valar-atomics/",
+      "https://techcrunch.com/tag/fund-i/",
+      "https://techcrunch.com/tag/mollitiam-industries/"
+    ]
+  },
+  {
+    "page": 1447,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/munichre/",
+      "https://techcrunch.com/tag/spore-bio/",
+      "https://techcrunch.com/tag/plural/",
+      "https://techcrunch.com/tag/karman/",
+      "https://techcrunch.com/tag/electronx/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/paragon-solutions/",
+      "https://techcrunch.com/tag/dstlry/",
+      "https://techcrunch.com/tag/sotira/",
+      "https://techcrunch.com/tag/tabular-data/",
+      "https://techcrunch.com/tag/neuralk-ai/"
+    ]
+  },
+  {
+    "page": 1448,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/grammy/",
+      "https://techcrunch.com/tag/trademark-application/",
+      "https://techcrunch.com/tag/trademark-filing/",
+      "https://techcrunch.com/tag/tana/",
+      "https://techcrunch.com/tag/video-production-tools/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/ken-howery/",
+      "https://techcrunch.com/tag/bankruptcies/",
+      "https://techcrunch.com/tag/point72-private-investments/",
+      "https://techcrunch.com/tag/deep-brain-stimulation/",
+      "https://techcrunch.com/tag/ai-adoption/"
+    ]
+  },
+  {
+    "page": 1449,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/account-portability/",
+      "https://techcrunch.com/tag/federated-apps/",
+      "https://techcrunch.com/tag/autonomous-weapons/",
+      "https://techcrunch.com/tag/clop/",
+      "https://techcrunch.com/tag/link-shortner/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/w4-pro/",
+      "https://techcrunch.com/tag/spaghetti/",
+      "https://techcrunch.com/tag/ai-doom/",
+      "https://techcrunch.com/tag/cardio-check/",
+      "https://techcrunch.com/tag/bpm-vision/"
+    ]
+  },
+  {
+    "page": 1450,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/bloodpressure/",
+      "https://techcrunch.com/tag/tonal-2/",
+      "https://techcrunch.com/tag/canadian/",
+      "https://techcrunch.com/tag/tech-provider/",
+      "https://techcrunch.com/tag/it-provider/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/australia-news-tax/",
+      "https://techcrunch.com/tag/bereal-tracking/",
+      "https://techcrunch.com/tag/bereal-noyb-complaint/",
+      "https://techcrunch.com/tag/bereal-gdpr-complaint/",
+      "https://techcrunch.com/tag/skoda/"
+    ]
+  },
+  {
+    "page": 1451,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/humba-ventures/",
+      "https://techcrunch.com/tag/meta-video-seal/",
+      "https://techcrunch.com/tag/american-dynamism/",
+      "https://techcrunch.com/tag/rainmatter/",
+      "https://techcrunch.com/tag/microsoft-power-bi/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/akhetonics/",
+      "https://techcrunch.com/tag/australia-social-media-kids-ban/",
+      "https://techcrunch.com/tag/phone-usage/",
+      "https://techcrunch.com/tag/intenty/",
+      "https://techcrunch.com/tag/amazon-eu-state-aid/"
+    ]
+  },
+  {
+    "page": 1452,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/blue-green-algae-startup/",
+      "https://techcrunch.com/tag/cyanobacteria/",
+      "https://techcrunch.com/tag/deep-blue-biotech/",
+      "https://techcrunch.com/tag/hongshan/",
+      "https://techcrunch.com/tag/porter/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/food-prep/",
+      "https://techcrunch.com/tag/botinkit/",
+      "https://techcrunch.com/tag/quantization/",
+      "https://techcrunch.com/tag/ford-recall/",
+      "https://techcrunch.com/tag/afrotech2024/"
+    ]
+  },
+  {
+    "page": 1453,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/hannah-bronfman/",
+      "https://techcrunch.com/tag/team-gpt/",
+      "https://techcrunch.com/tag/quadri-ventures/",
+      "https://techcrunch.com/tag/keras/",
+      "https://techcrunch.com/tag/francois-chollet/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/assaf-rappaport/",
+      "https://techcrunch.com/tag/artificial-analysis/",
+      "https://techcrunch.com/tag/red-panda/",
+      "https://techcrunch.com/tag/red_panda/",
+      "https://techcrunch.com/tag/construction-materials-environmental-reporting/"
+    ]
+  },
+  {
+    "page": 1454,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/epd-automation/",
+      "https://techcrunch.com/tag/emidat/",
+      "https://techcrunch.com/tag/smash-capital/",
+      "https://techcrunch.com/tag/openssf/",
+      "https://techcrunch.com/tag/minder/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/constellation-technologies-and-operations/",
+      "https://techcrunch.com/tag/ryan-salame/",
+      "https://techcrunch.com/tag/xscape-photonics/",
+      "https://techcrunch.com/tag/optical-interconnects/",
+      "https://techcrunch.com/tag/interconnects/"
+    ]
+  },
+  {
+    "page": 1455,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/interlagos/",
+      "https://techcrunch.com/tag/social-media-child-safety/",
+      "https://techcrunch.com/tag/us-uk-online-child-safety/",
+      "https://techcrunch.com/tag/candidates/",
+      "https://techcrunch.com/tag/job-applications/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/karman-industries/",
+      "https://techcrunch.com/tag/zeno/",
+      "https://techcrunch.com/tag/tidal-metals/",
+      "https://techcrunch.com/tag/exantia-capital/",
+      "https://techcrunch.com/tag/phlair/"
+    ]
+  },
+  {
+    "page": 1456,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/brightband/",
+      "https://techcrunch.com/tag/am-radio/",
+      "https://techcrunch.com/tag/generative-media/",
+      "https://techcrunch.com/tag/fal-ai/",
+      "https://techcrunch.com/tag/nickelytics/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/system-prompts/",
+      "https://techcrunch.com/tag/orbitworks/",
+      "https://techcrunch.com/tag/marlan-space/",
+      "https://techcrunch.com/tag/planera/",
+      "https://techcrunch.com/tag/oncology-ventures/"
+    ]
+  },
+  {
+    "page": 1457,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/versa-networks/",
+      "https://techcrunch.com/tag/volt-typhoon/",
+      "https://techcrunch.com/tag/venture-trends/",
+      "https://techcrunch.com/tag/beam-mobility/",
+      "https://techcrunch.com/tag/ares-industries/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/knime/",
+      "https://techcrunch.com/tag/ecovacs/",
+      "https://techcrunch.com/tag/marketplace-startup/",
+      "https://techcrunch.com/tag/private-space-stations/",
+      "https://techcrunch.com/tag/commercial-space-stations/"
+    ]
+  },
+  {
+    "page": 1458,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/eu-ai-act-in-force/",
+      "https://techcrunch.com/tag/hpe/",
+      "https://techcrunch.com/tag/us-ai-safety-institute/",
+      "https://techcrunch.com/tag/heeyo-ai/",
+      "https://techcrunch.com/tag/gemma/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/pestle/",
+      "https://techcrunch.com/tag/microsoft-xandr-privacy/",
+      "https://techcrunch.com/tag/xandr-gdpr-complaint/",
+      "https://techcrunch.com/tag/dezerv/",
+      "https://techcrunch.com/tag/caliza/"
+    ]
+  },
+  {
+    "page": 1459,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/uber-for-teens/",
+      "https://techcrunch.com/tag/wayther/",
+      "https://techcrunch.com/tag/elaia/",
+      "https://techcrunch.com/tag/first-momentum/",
+      "https://techcrunch.com/tag/digital-services-act-amazon/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/ai-tools/",
+      "https://techcrunch.com/tag/e-bike-subscription/",
+      "https://techcrunch.com/tag/whizz/",
+      "https://techcrunch.com/tag/anat-ashkenazi/",
+      "https://techcrunch.com/tag/software-selection/"
+    ]
+  },
+  {
+    "page": 1460,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/yc-alum/",
+      "https://techcrunch.com/tag/taloflow/",
+      "https://techcrunch.com/tag/sitration/",
+      "https://techcrunch.com/tag/critical-minerals/",
+      "https://techcrunch.com/tag/tobiko/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/dsa-x/",
+      "https://techcrunch.com/tag/digital-services-act-x/",
+      "https://techcrunch.com/tag/axmed/",
+      "https://techcrunch.com/tag/certification-and-compliance/",
+      "https://techcrunch.com/tag/checkfirst/"
+    ]
+  },
+  {
+    "page": 1461,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/mycocycle/",
+      "https://techcrunch.com/tag/lucid-bots/",
+      "https://techcrunch.com/tag/robert-kahn/",
+      "https://techcrunch.com/tag/nca/",
+      "https://techcrunch.com/tag/honeycomb-insurance/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/patlytics/",
+      "https://techcrunch.com/tag/varda-space/",
+      "https://techcrunch.com/tag/symbolica/",
+      "https://techcrunch.com/tag/robovision/",
+      "https://techcrunch.com/tag/reshape/"
+    ]
+  },
+  {
+    "page": 1462,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/lunar-terrain-vehicle/",
+      "https://techcrunch.com/tag/y-combinator-winter-2024-batch/",
+      "https://techcrunch.com/tag/y-combinator-winter-2024-cohort/",
+      "https://techcrunch.com/tag/yc-demo-day-winter-2024/",
+      "https://techcrunch.com/tag/singleinterface/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/telegram-business/",
+      "https://techcrunch.com/tag/apple-macbook-air-m3/",
+      "https://techcrunch.com/tag/youverify/",
+      "https://techcrunch.com/tag/oft-3/",
+      "https://techcrunch.com/tag/nyt-games/"
+    ]
+  },
+  {
+    "page": 1463,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/borrowlenses/",
+      "https://techcrunch.com/tag/lensrentals/",
+      "https://techcrunch.com/tag/kurs-orbital/",
+      "https://techcrunch.com/tag/spain-worldcoin-ban/",
+      "https://techcrunch.com/tag/worldcoin-gdpr/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/hippo-harvest/",
+      "https://techcrunch.com/tag/memorizer/",
+      "https://techcrunch.com/tag/cambio/",
+      "https://techcrunch.com/tag/eu-dma-bing/",
+      "https://techcrunch.com/tag/eu-dma-edge/"
+    ]
+  },
+  {
+    "page": 1464,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/eu-dma-imessage/",
+      "https://techcrunch.com/tag/eu-ai-act-libe-vote/",
+      "https://techcrunch.com/tag/eu-ai-act-imco-vote/",
+      "https://techcrunch.com/tag/women-in-ai/",
+      "https://techcrunch.com/tag/macquarie/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/rockstar-north/",
+      "https://techcrunch.com/tag/build-a-rocket-boy/",
+      "https://techcrunch.com/tag/send-ai/",
+      "https://techcrunch.com/tag/fullcast/",
+      "https://techcrunch.com/tag/cultivated-beef/"
+    ]
+  },
+  {
+    "page": 1465,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/didier-toubia/",
+      "https://techcrunch.com/tag/aleph-farms/",
+      "https://techcrunch.com/tag/rypplzz/",
+      "https://techcrunch.com/tag/daniel-couvreur/",
+      "https://techcrunch.com/tag/michelle-winterfield/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/james-lowry/",
+      "https://techcrunch.com/tag/ces-2024/",
+      "https://techcrunch.com/tag/dimensional-energy/",
+      "https://techcrunch.com/tag/marc-bell/",
+      "https://techcrunch.com/tag/helicity-space/"
+    ]
+  },
+  {
+    "page": 1466,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/laredo-labs/",
+      "https://techcrunch.com/tag/fuzzy-door/",
+      "https://techcrunch.com/tag/distributional/",
+      "https://techcrunch.com/tag/general-purpose-ai/",
+      "https://techcrunch.com/tag/eu-ai-act-gpai-rules/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/copilot-studio/",
+      "https://techcrunch.com/tag/ignite-2023/",
+      "https://techcrunch.com/tag/gameplanner-ai/",
+      "https://techcrunch.com/tag/gameplanner/",
+      "https://techcrunch.com/tag/gocery-store/"
+    ]
+  },
+  {
+    "page": 1467,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/ida/",
+      "https://techcrunch.com/tag/supermarket/",
+      "https://techcrunch.com/tag/jesse-chor/",
+      "https://techcrunch.com/tag/fundamental-rights-impact-assessments/",
+      "https://techcrunch.com/tag/eu-ai-act-trilogues-latest/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/guidde/",
+      "https://techcrunch.com/tag/tucker-carlson/",
+      "https://techcrunch.com/tag/build-versus-buy/",
+      "https://techcrunch.com/tag/stem-toys-gift-guide-2023/",
+      "https://techcrunch.com/tag/nick-grassi/"
+    ]
+  },
+  {
+    "page": 1468,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/finerio-connect/",
+      "https://techcrunch.com/tag/zenml/",
+      "https://techcrunch.com/tag/zhipu-ai/",
+      "https://techcrunch.com/tag/large-language-model/",
+      "https://techcrunch.com/tag/luzia/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/pixel-8-pro/",
+      "https://techcrunch.com/tag/google-pixel-8-pro/",
+      "https://techcrunch.com/tag/l-1a-visa/",
+      "https://techcrunch.com/tag/remote-builds/",
+      "https://techcrunch.com/tag/electric-hydrogen/"
+    ]
+  },
+  {
+    "page": 1469,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/biomanufacturing/",
+      "https://techcrunch.com/tag/ai-deepfakes/",
+      "https://techcrunch.com/tag/shannon-hall/",
+      "https://techcrunch.com/tag/ouwei-wang/",
+      "https://techcrunch.com/tag/pow-bio/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/iphone-15-pro-max/",
+      "https://techcrunch.com/tag/mindtrip/",
+      "https://techcrunch.com/tag/greenfield-partners/",
+      "https://techcrunch.com/tag/iphone-15-pro/",
+      "https://techcrunch.com/tag/devialet-gemini/"
+    ]
+  },
+  {
+    "page": 1470,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/supply-chain-by-amazon/",
+      "https://techcrunch.com/tag/qruise/",
+      "https://techcrunch.com/tag/phalanx/",
+      "https://techcrunch.com/tag/cloud-spend/",
+      "https://techcrunch.com/tag/exostellar/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/refiberd/",
+      "https://techcrunch.com/tag/electric-era/",
+      "https://techcrunch.com/tag/oshaughnessy-ventures/",
+      "https://techcrunch.com/tag/snapchat-dsa/",
+      "https://techcrunch.com/tag/snap-digital-services-act-compliance/"
+    ]
+  },
+  {
+    "page": 1471,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/wykes-engineering/",
+      "https://techcrunch.com/tag/jlr/",
+      "https://techcrunch.com/tag/ai-writing-tool/",
+      "https://techcrunch.com/tag/qia/",
+      "https://techcrunch.com/tag/irreverent-labs/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/uk-antitrust-consumer-lawsuit/",
+      "https://techcrunch.com/tag/apple-amazon-price-collusion/",
+      "https://techcrunch.com/tag/taylor-lorenz/",
+      "https://techcrunch.com/tag/aws-summit/",
+      "https://techcrunch.com/tag/aws-summit-new-york-2023/"
+    ]
+  },
+  {
+    "page": 1472,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/wangie/",
+      "https://techcrunch.com/tag/apple-antitrust/",
+      "https://techcrunch.com/tag/apple-app-tracking-transparency/",
+      "https://techcrunch.com/tag/apple-att/",
+      "https://techcrunch.com/tag/ravi-sandepudi/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/alwayz/",
+      "https://techcrunch.com/tag/berry-health/",
+      "https://techcrunch.com/tag/cate-ambrose/",
+      "https://techcrunch.com/tag/jason-mok/",
+      "https://techcrunch.com/tag/supernova-invest/"
+    ]
+  },
+  {
+    "page": 1473,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/ingrasys/",
+      "https://techcrunch.com/tag/shadow-pc/",
+      "https://techcrunch.com/tag/quandri/",
+      "https://techcrunch.com/tag/eva-gouwens/",
+      "https://techcrunch.com/tag/memphis-dev/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/wwdc2023/",
+      "https://techcrunch.com/tag/sonoma/",
+      "https://techcrunch.com/tag/macos-14-sonoma/",
+      "https://techcrunch.com/tag/wwdc23/",
+      "https://techcrunch.com/tag/fednow/"
+    ]
+  },
+  {
+    "page": 1474,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/sam-robinson/",
+      "https://techcrunch.com/tag/maddie-raedts/",
+      "https://techcrunch.com/tag/reign-ventures/",
+      "https://techcrunch.com/tag/ourx/",
+      "https://techcrunch.com/tag/ty-schenk/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/sanctuary-ai/",
+      "https://techcrunch.com/tag/jeron-paul/",
+      "https://techcrunch.com/tag/rooms-xyz/",
+      "https://techcrunch.com/tag/logitech-g/",
+      "https://techcrunch.com/tag/vice-bankruptcy/"
+    ]
+  },
+  {
+    "page": 1475,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/ibs-software/",
+      "https://techcrunch.com/tag/pensions/",
+      "https://techcrunch.com/tag/growth-capital-as-a-service/",
+      "https://techcrunch.com/tag/growth-financing/",
+      "https://techcrunch.com/tag/space-forge/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/industrial-innovation-fund/",
+      "https://techcrunch.com/tag/ai-playlists/",
+      "https://techcrunch.com/tag/petey/",
+      "https://techcrunch.com/tag/devsecops/",
+      "https://techcrunch.com/tag/driver-monitoring/"
+    ]
+  },
+  {
+    "page": 1476,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/gpt4/",
+      "https://techcrunch.com/tag/seagpt/",
+      "https://techcrunch.com/tag/woodoo/",
+      "https://techcrunch.com/tag/near-protocol/",
+      "https://techcrunch.com/tag/crypto-payments/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/scott-pilgrim/",
+      "https://techcrunch.com/tag/p97/",
+      "https://techcrunch.com/tag/fixie/",
+      "https://techcrunch.com/tag/celine-dufetel/",
+      "https://techcrunch.com/tag/hampton/"
+    ]
+  },
+  {
+    "page": 1477,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/sam-parr/",
+      "https://techcrunch.com/tag/shift-technologies/",
+      "https://techcrunch.com/tag/wwdc-2023/",
+      "https://techcrunch.com/tag/xbloom/",
+      "https://techcrunch.com/tag/energy-renovation/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/silvergate/",
+      "https://techcrunch.com/tag/classical-music/",
+      "https://techcrunch.com/tag/prompts/",
+      "https://techcrunch.com/tag/houseware/",
+      "https://techcrunch.com/tag/leap-venture-studio/"
+    ]
+  },
+  {
+    "page": 1478,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/jessica-berger/",
+      "https://techcrunch.com/tag/bundle-x-joy/",
+      "https://techcrunch.com/tag/zarina-bahadur/",
+      "https://techcrunch.com/tag/123-baby-box/",
+      "https://techcrunch.com/tag/thousand-faces/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/voicemod/",
+      "https://techcrunch.com/tag/zili/",
+      "https://techcrunch.com/tag/ondc/",
+      "https://techcrunch.com/tag/bitwise/",
+      "https://techcrunch.com/tag/envisionit-deep-ai/"
+    ]
+  },
+  {
+    "page": 1479,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/mwc-2023/",
+      "https://techcrunch.com/tag/vive-hair/",
+      "https://techcrunch.com/tag/carma-car/",
+      "https://techcrunch.com/tag/lilu/",
+      "https://techcrunch.com/tag/japet/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/mauricio-braia/",
+      "https://techcrunch.com/tag/ricky-cassini/",
+      "https://techcrunch.com/tag/michroma/",
+      "https://techcrunch.com/tag/precision-neuroscience/",
+      "https://techcrunch.com/tag/teal-health/"
+    ]
+  },
+  {
+    "page": 1480,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/womens-telehealth/",
+      "https://techcrunch.com/tag/cervical-cancer-screening/",
+      "https://techcrunch.com/tag/ross-index/",
+      "https://techcrunch.com/tag/jumbo/",
+      "https://techcrunch.com/tag/gdpr-enforcement-reform/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/aeolus-robotics/",
+      "https://techcrunch.com/tag/the-cnil/",
+      "https://techcrunch.com/tag/apple-personalized-ads/",
+      "https://techcrunch.com/tag/profet-ai/",
+      "https://techcrunch.com/tag/free2move/"
+    ]
+  },
+  {
+    "page": 1481,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/afeela/",
+      "https://techcrunch.com/tag/chamaeleon/",
+      "https://techcrunch.com/tag/selin-sonmez/",
+      "https://techcrunch.com/tag/urine-analysis/",
+      "https://techcrunch.com/tag/investment-trends/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/messagegears/",
+      "https://techcrunch.com/tag/onward-mobility/",
+      "https://techcrunch.com/tag/soc-2/",
+      "https://techcrunch.com/tag/security-compliance-and-automation/",
+      "https://techcrunch.com/tag/kreditbee/"
+    ]
+  },
+  {
+    "page": 1482,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/lineupsupply/",
+      "https://techcrunch.com/tag/google-messages/",
+      "https://techcrunch.com/tag/uncover-skincare/",
+      "https://techcrunch.com/tag/active-replica/",
+      "https://techcrunch.com/tag/emm/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/atlar/",
+      "https://techcrunch.com/tag/carbon-re/",
+      "https://techcrunch.com/tag/eu-short-term-rental-initiative/",
+      "https://techcrunch.com/tag/blink-mini/",
+      "https://techcrunch.com/tag/worktorch/"
+    ]
+  },
+  {
+    "page": 1483,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/lentra/",
+      "https://techcrunch.com/tag/ftx-binance/",
+      "https://techcrunch.com/tag/cookie-consent-compliance/",
+      "https://techcrunch.com/tag/web3-messaging-infrastructure/",
+      "https://techcrunch.com/tag/movio/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/vitag/",
+      "https://techcrunch.com/tag/mensch-capital-partners/",
+      "https://techcrunch.com/tag/moko/",
+      "https://techcrunch.com/tag/waste4change/",
+      "https://techcrunch.com/tag/digestai/"
+    ]
+  },
+  {
+    "page": 1484,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/climate-fund/",
+      "https://techcrunch.com/tag/7wireventures/",
+      "https://techcrunch.com/tag/tatio/",
+      "https://techcrunch.com/tag/valence-security/",
+      "https://techcrunch.com/tag/intropic/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/killer-asteroid/",
+      "https://techcrunch.com/tag/regate/",
+      "https://techcrunch.com/tag/kharis-capital/",
+      "https://techcrunch.com/tag/dark-kitchen/",
+      "https://techcrunch.com/tag/not-so-dark/"
+    ]
+  },
+  {
+    "page": 1485,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/product-led-growth-strategy/",
+      "https://techcrunch.com/tag/aarogya-setu/",
+      "https://techcrunch.com/tag/immutable-x/",
+      "https://techcrunch.com/tag/loopin/",
+      "https://techcrunch.com/tag/partech-africa/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/jorge-vizcayno/",
+      "https://techcrunch.com/tag/kumo/",
+      "https://techcrunch.com/tag/silicon-valley-future-capital/",
+      "https://techcrunch.com/tag/vice-society/",
+      "https://techcrunch.com/tag/diveplane/"
+    ]
+  },
+  {
+    "page": 1486,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/cloostermans/",
+      "https://techcrunch.com/tag/vorboss/",
+      "https://techcrunch.com/tag/denim/",
+      "https://techcrunch.com/tag/andi/",
+      "https://techcrunch.com/tag/flighty/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/devin-lewtan/",
+      "https://techcrunch.com/tag/mad-realities/",
+      "https://techcrunch.com/tag/alexa-game-control/",
+      "https://techcrunch.com/tag/prosperity7-ventures/",
+      "https://techcrunch.com/tag/spectral/"
+    ]
+  },
+  {
+    "page": 1487,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/shuffles/",
+      "https://techcrunch.com/tag/loan-apps/",
+      "https://techcrunch.com/tag/digital-lending/",
+      "https://techcrunch.com/tag/ravel/",
+      "https://techcrunch.com/tag/scalenut/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/michelle-lu/",
+      "https://techcrunch.com/tag/nieves-martinez-marshall/",
+      "https://techcrunch.com/tag/novel-farms/",
+      "https://techcrunch.com/tag/investment-property/",
+      "https://techcrunch.com/tag/christine-quinn/"
+    ]
+  },
+  {
+    "page": 1488,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/christian-dumontet/",
+      "https://techcrunch.com/tag/luxury-real-estate/",
+      "https://techcrunch.com/tag/foodler/",
+      "https://techcrunch.com/tag/jiminny/",
+      "https://techcrunch.com/tag/privya/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/parfait/",
+      "https://techcrunch.com/tag/logan-head/",
+      "https://techcrunch.com/tag/grant-lafontaine/",
+      "https://techcrunch.com/tag/network1-financial-securities/",
+      "https://techcrunch.com/tag/aerovanti/"
+    ]
+  },
+  {
+    "page": 1489,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/candiru/",
+      "https://techcrunch.com/tag/milo-werner/",
+      "https://techcrunch.com/tag/withdrawal-suspension/",
+      "https://techcrunch.com/tag/symbiotics/",
+      "https://techcrunch.com/tag/visa-foundation/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/toyota-ev-tax-credits/",
+      "https://techcrunch.com/tag/toyota-bz4x-ev/",
+      "https://techcrunch.com/tag/microbusiness/",
+      "https://techcrunch.com/tag/rafael-broshi/",
+      "https://techcrunch.com/tag/peakflo/"
+    ]
+  },
+  {
+    "page": 1490,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/dream-capital/",
+      "https://techcrunch.com/tag/hemingway-app/",
+      "https://techcrunch.com/tag/mceasy/",
+      "https://techcrunch.com/tag/enduring-planet/",
+      "https://techcrunch.com/tag/marketwolf/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/rapidfort/",
+      "https://techcrunch.com/tag/flex-capital/",
+      "https://techcrunch.com/tag/vivanta/",
+      "https://techcrunch.com/tag/arch-emerging-markets-partners/",
+      "https://techcrunch.com/tag/microsoft-climate-innovation-fund/"
+    ]
+  },
+  {
+    "page": 1491,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/crossboundary-energy-access/",
+      "https://techcrunch.com/tag/oxyzo/",
+      "https://techcrunch.com/tag/vivriti-capital/",
+      "https://techcrunch.com/tag/venture-catalysts/",
+      "https://techcrunch.com/tag/winter-capital/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/douglas-reed/",
+      "https://techcrunch.com/tag/anwar-ghauche/",
+      "https://techcrunch.com/tag/constrafor/",
+      "https://techcrunch.com/tag/ultima-genomics/",
+      "https://techcrunch.com/tag/orba-2/"
+    ]
+  },
+  {
+    "page": 1492,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/seemplicity/",
+      "https://techcrunch.com/tag/ios-16/",
+      "https://techcrunch.com/tag/wwdc-2022/",
+      "https://techcrunch.com/tag/luther-king-capital-management/",
+      "https://techcrunch.com/tag/crypto-markets/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/victoria-beasley/",
+      "https://techcrunch.com/tag/sven-strohband/",
+      "https://techcrunch.com/tag/clozd/",
+      "https://techcrunch.com/tag/win-loss/",
+      "https://techcrunch.com/tag/north-coast-vc/"
+    ]
+  },
+  {
+    "page": 1493,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/studio-vc/",
+      "https://techcrunch.com/tag/ashland-stansbury/",
+      "https://techcrunch.com/tag/because/",
+      "https://techcrunch.com/tag/meta-quest/",
+      "https://techcrunch.com/tag/central-africa/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/amberdata/",
+      "https://techcrunch.com/tag/retail-workers/",
+      "https://techcrunch.com/tag/ewan-mcgregor/",
+      "https://techcrunch.com/tag/obi-wan-kenobi/",
+      "https://techcrunch.com/tag/star-wars-day/"
+    ]
+  },
+  {
+    "page": 1494,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/may-the-4th/",
+      "https://techcrunch.com/tag/fashinza/",
+      "https://techcrunch.com/tag/city-spotlight-columbus/",
+      "https://techcrunch.com/tag/ralph-gilles/",
+      "https://techcrunch.com/tag/collateral/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/liquifi/",
+      "https://techcrunch.com/tag/tc-sessions-climate/",
+      "https://techcrunch.com/tag/unicorn-bio/",
+      "https://techcrunch.com/tag/acequia-capital/",
+      "https://techcrunch.com/tag/non-fungible-token/"
+    ]
+  },
+  {
+    "page": 1495,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/3lau/",
+      "https://techcrunch.com/tag/freshflow/",
+      "https://techcrunch.com/tag/grocery-retail/",
+      "https://techcrunch.com/tag/demand-forecasting/",
+      "https://techcrunch.com/tag/greenly/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/axie/",
+      "https://techcrunch.com/tag/cisos/",
+      "https://techcrunch.com/tag/seemetrics/",
+      "https://techcrunch.com/tag/productsup/",
+      "https://techcrunch.com/tag/tapkit/"
+    ]
+  },
+  {
+    "page": 1496,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/cottage/",
+      "https://techcrunch.com/tag/fidel-api/",
+      "https://techcrunch.com/tag/velocity-capital-fintech-ventures/",
+      "https://techcrunch.com/tag/city-spotlight-austin/",
+      "https://techcrunch.com/tag/wale-ayeni/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/french-space-agency/",
+      "https://techcrunch.com/tag/french-public-investment-bank/",
+      "https://techcrunch.com/tag/payment-tech/",
+      "https://techcrunch.com/tag/gensyn/",
+      "https://techcrunch.com/tag/plotlogic/"
+    ]
+  },
+  {
+    "page": 1497,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/mobile-dating-apps/",
+      "https://techcrunch.com/tag/coinswitch/",
+      "https://techcrunch.com/tag/aspire-fund/",
+      "https://techcrunch.com/tag/ahimsa-investments/",
+      "https://techcrunch.com/tag/better-bite-ventures/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/circular-io/",
+      "https://techcrunch.com/tag/espresso-systems/",
+      "https://techcrunch.com/tag/benedikt-bunz/",
+      "https://techcrunch.com/tag/ben-fisch/",
+      "https://techcrunch.com/tag/jill-gunter/"
+    ]
+  },
+  {
+    "page": 1498,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/britishvolt/",
+      "https://techcrunch.com/tag/chain-reaction/",
+      "https://techcrunch.com/tag/lauren-gross/",
+      "https://techcrunch.com/tag/xn-lp/",
+      "https://techcrunch.com/tag/graovc/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/bob-van-luijt/",
+      "https://techcrunch.com/tag/semi-technologies/",
+      "https://techcrunch.com/tag/supply-change-capital/",
+      "https://techcrunch.com/tag/nick-wallace/",
+      "https://techcrunch.com/tag/mike-adkins/"
+    ]
+  },
+  {
+    "page": 1499,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/christian-ebersol/",
+      "https://techcrunch.com/tag/99-counties/",
+      "https://techcrunch.com/tag/essential-capital/",
+      "https://techcrunch.com/tag/yali-bio/",
+      "https://techcrunch.com/tag/precision-fermentation/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/chips-act/",
+      "https://techcrunch.com/tag/esna/",
+      "https://techcrunch.com/tag/aperturedb/",
+      "https://techcrunch.com/tag/aperturedata/",
+      "https://techcrunch.com/tag/pius/"
+    ]
+  },
+  {
+    "page": 1500,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/envisioning-partners/",
+      "https://techcrunch.com/tag/shopware/",
+      "https://techcrunch.com/tag/retail-investment/",
+      "https://techcrunch.com/tag/ingressive-capital/",
+      "https://techcrunch.com/tag/aboki-africa/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/oze/",
+      "https://techcrunch.com/tag/3-views/",
+      "https://techcrunch.com/tag/mike-marg/",
+      "https://techcrunch.com/tag/jason-heidema/",
+      "https://techcrunch.com/tag/eleven-ventures/"
+    ]
+  },
+  {
+    "page": 1501,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/cancer-care/",
+      "https://techcrunch.com/tag/sky-mavis/",
+      "https://techcrunch.com/tag/otta/",
+      "https://techcrunch.com/tag/future-of-venture/",
+      "https://techcrunch.com/tag/ainnovation/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/upward-farms/",
+      "https://techcrunch.com/tag/10xfounders/",
+      "https://techcrunch.com/tag/matt-ciolek/",
+      "https://techcrunch.com/tag/maja-schaefer/",
+      "https://techcrunch.com/tag/zowie/"
+    ]
+  },
+  {
+    "page": 1502,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/energy-entrepreneurs-growth-fund/",
+      "https://techcrunch.com/tag/payflow/",
+      "https://techcrunch.com/tag/salary-advance/",
+      "https://techcrunch.com/tag/bentley-motors/",
+      "https://techcrunch.com/tag/looksrare/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/ianacare/",
+      "https://techcrunch.com/tag/exotel/",
+      "https://techcrunch.com/tag/gaf-energy/",
+      "https://techcrunch.com/tag/solar-shingles/",
+      "https://techcrunch.com/tag/tim-schigel/"
+    ]
+  },
+  {
+    "page": 1503,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/refinery-ventures/",
+      "https://techcrunch.com/tag/irobot-ventures/",
+      "https://techcrunch.com/tag/tbd-health/",
+      "https://techcrunch.com/tag/healthcare-administration/",
+      "https://techcrunch.com/tag/smarter-health/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/big-cartel/",
+      "https://techcrunch.com/tag/clocktower-technology-ventures/",
+      "https://techcrunch.com/tag/jorge-vargas-neto/",
+      "https://techcrunch.com/tag/bhub/",
+      "https://techcrunch.com/tag/ibisa/"
+    ]
+  },
+  {
+    "page": 1504,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/i2bf-global-ventures/",
+      "https://techcrunch.com/tag/studyfree/",
+      "https://techcrunch.com/tag/teneo-ventures/",
+      "https://techcrunch.com/tag/globalwonks/",
+      "https://techcrunch.com/tag/enquire-ai/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/stride-funding/",
+      "https://techcrunch.com/tag/hotel-engine/",
+      "https://techcrunch.com/tag/hourly-worker/",
+      "https://techcrunch.com/tag/oakridge-management-group/",
+      "https://techcrunch.com/tag/spieker-partners/"
+    ]
+  },
+  {
+    "page": 1505,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/s12f/",
+      "https://techcrunch.com/tag/jeff-leventhal/",
+      "https://techcrunch.com/tag/aakash-kumar/",
+      "https://techcrunch.com/tag/shiftsmart/",
+      "https://techcrunch.com/tag/spotify-wrapped-2021/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/digital-addiction/",
+      "https://techcrunch.com/tag/porn-addiction/",
+      "https://techcrunch.com/tag/remojo/",
+      "https://techcrunch.com/tag/mens-sexual-health/",
+      "https://techcrunch.com/tag/hannah-grey/"
+    ]
+  },
+  {
+    "page": 1506,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/duro/",
+      "https://techcrunch.com/tag/trousdale-ventures/",
+      "https://techcrunch.com/tag/draper-startup-house-accelerator-program/",
+      "https://techcrunch.com/tag/arbo-works/",
+      "https://techcrunch.com/tag/gc1-ventures/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/integrated-capital/",
+      "https://techcrunch.com/tag/jeffrey-yam/",
+      "https://techcrunch.com/tag/the-naked-market/",
+      "https://techcrunch.com/tag/leo-von-kleist/",
+      "https://techcrunch.com/tag/franz-purucker/"
+    ]
+  },
+  {
+    "page": 1507,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/oskar-ziegler/",
+      "https://techcrunch.com/tag/carlotta-siniscalco/",
+      "https://techcrunch.com/tag/ecologi/",
+      "https://techcrunch.com/tag/bianca-gates/",
+      "https://techcrunch.com/tag/priti-choksi/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/european-council/",
+      "https://techcrunch.com/tag/digital-regulations/",
+      "https://techcrunch.com/tag/gafam/",
+      "https://techcrunch.com/tag/sanjay-bhargava/",
+      "https://techcrunch.com/tag/nubank-ipo/"
+    ]
+  },
+  {
+    "page": 1508,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/peak-state-ventures/",
+      "https://techcrunch.com/tag/abl-space-systems/",
+      "https://techcrunch.com/tag/social-media-apps/",
+      "https://techcrunch.com/tag/momentive/",
+      "https://techcrunch.com/tag/customer-due-diligence/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/routine/",
+      "https://techcrunch.com/tag/tmtg/",
+      "https://techcrunch.com/tag/xanpool/",
+      "https://techcrunch.com/tag/david-sandstrom/",
+      "https://techcrunch.com/tag/prakash-sikchi/"
+    ]
+  },
+  {
+    "page": 1509,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/anoop-goyal/",
+      "https://techcrunch.com/tag/citcon/",
+      "https://techcrunch.com/tag/world-within/",
+      "https://techcrunch.com/tag/juan-guillermo-azuero/",
+      "https://techcrunch.com/tag/daniela-izquierdo/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/graham-walker/",
+      "https://techcrunch.com/tag/sidewalk-riding/",
+      "https://techcrunch.com/tag/matik/",
+      "https://techcrunch.com/tag/leapfrog-investments/",
+      "https://techcrunch.com/tag/cardekho/"
+    ]
+  },
+  {
+    "page": 1510,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/fourfront/",
+      "https://techcrunch.com/tag/andrew-lindsay/",
+      "https://techcrunch.com/tag/hubspot-ventures/",
+      "https://techcrunch.com/tag/u-s-department-of-defense/",
+      "https://techcrunch.com/tag/embedded-ventures/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/zax/",
+      "https://techcrunch.com/tag/fernando-zanatta/",
+      "https://techcrunch.com/tag/bruno-ballardie/",
+      "https://techcrunch.com/tag/modernloop/",
+      "https://techcrunch.com/tag/eric-li/"
+    ]
+  },
+  {
+    "page": 1511,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/wasp/",
+      "https://techcrunch.com/tag/lawpath/",
+      "https://techcrunch.com/tag/sidewalk-delivery-robots/",
+      "https://techcrunch.com/tag/autonomous-delivery-robots/",
+      "https://techcrunch.com/tag/convenience-store-delivery/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/ace-capital-partners/",
+      "https://techcrunch.com/tag/android-automotive-os/",
+      "https://techcrunch.com/tag/johnnie-manzari/",
+      "https://techcrunch.com/tag/kaiann-drance/",
+      "https://techcrunch.com/tag/employer/"
+    ]
+  },
+  {
+    "page": 1512,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/tam/",
+      "https://techcrunch.com/tag/megapack/",
+      "https://techcrunch.com/tag/vyne/",
+      "https://techcrunch.com/tag/jiffy/",
+      "https://techcrunch.com/tag/cybellum/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/praveen-chekuri/",
+      "https://techcrunch.com/tag/andrew-wynn/",
+      "https://techcrunch.com/tag/spaceflight-inc/",
+      "https://techcrunch.com/tag/special-olympics/",
+      "https://techcrunch.com/tag/neil-malhotra/"
+    ]
+  },
+  {
+    "page": 1513,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/geojump/",
+      "https://techcrunch.com/tag/sourceful/",
+      "https://techcrunch.com/tag/enervenue/",
+      "https://techcrunch.com/tag/atlanta-ventures/",
+      "https://techcrunch.com/tag/battery-recycling/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/ledgy/",
+      "https://techcrunch.com/tag/renters/",
+      "https://techcrunch.com/tag/mobius-labs/",
+      "https://techcrunch.com/tag/iaa-mobility/",
+      "https://techcrunch.com/tag/cheki/"
+    ]
+  },
+  {
+    "page": 1514,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/car-financing/",
+      "https://techcrunch.com/tag/r1s/",
+      "https://techcrunch.com/tag/electric-pickup-trucks/",
+      "https://techcrunch.com/tag/amity-ventures/",
+      "https://techcrunch.com/tag/lobby-capital/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/heimdal/",
+      "https://techcrunch.com/tag/stipop/",
+      "https://techcrunch.com/tag/systems-thinking/",
+      "https://techcrunch.com/tag/vendir/",
+      "https://techcrunch.com/tag/saas-procurement/"
+    ]
+  },
+  {
+    "page": 1515,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/sastrify/",
+      "https://techcrunch.com/tag/seed-stage-fund/",
+      "https://techcrunch.com/tag/haas-alert/",
+      "https://techcrunch.com/tag/anti-competition/",
+      "https://techcrunch.com/tag/natalie-sandman/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/green-dragon/",
+      "https://techcrunch.com/tag/school-transportation/",
+      "https://techcrunch.com/tag/disrupt-2021/",
+      "https://techcrunch.com/tag/facebook-reels/",
+      "https://techcrunch.com/tag/technori/"
+    ]
+  },
+  {
+    "page": 1516,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/regology/",
+      "https://techcrunch.com/tag/lifepal/",
+      "https://techcrunch.com/tag/onyeka-akumah/",
+      "https://techcrunch.com/tag/vehicle-insurance/",
+      "https://techcrunch.com/tag/digisure/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/openai-codex/",
+      "https://techcrunch.com/tag/codex/",
+      "https://techcrunch.com/tag/samsung-galaxy-watch-4/",
+      "https://techcrunch.com/tag/ubco-2x2-adventure-bike/",
+      "https://techcrunch.com/tag/galaxy-buds-2/"
+    ]
+  },
+  {
+    "page": 1517,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/carbon-removal/",
+      "https://techcrunch.com/tag/carbon-credits/",
+      "https://techcrunch.com/tag/44-01/",
+      "https://techcrunch.com/tag/seth-rogen/",
+      "https://techcrunch.com/tag/toyin-ajayi/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/craft-aerospace/",
+      "https://techcrunch.com/tag/data-observability/",
+      "https://techcrunch.com/tag/social-audio-apps/",
+      "https://techcrunch.com/tag/chip-shortage/",
+      "https://techcrunch.com/tag/ford-q2-2021-earnings/"
+    ]
+  },
+  {
+    "page": 1518,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/ford-f-150-lightning/",
+      "https://techcrunch.com/tag/ram-barrouet/",
+      "https://techcrunch.com/tag/bryan-okeke/",
+      "https://techcrunch.com/tag/jason-saltzman/",
+      "https://techcrunch.com/tag/debt-consolidation/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/navmatic/",
+      "https://techcrunch.com/tag/rxall/",
+      "https://techcrunch.com/tag/angela-vranich/",
+      "https://techcrunch.com/tag/michelle-muller/",
+      "https://techcrunch.com/tag/ben-lewis/"
+    ]
+  },
+  {
+    "page": 1519,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/lisa-barnett/",
+      "https://techcrunch.com/tag/fabric8labs/",
+      "https://techcrunch.com/tag/jw-asset-management/",
+      "https://techcrunch.com/tag/first-american-title/",
+      "https://techcrunch.com/tag/greenspring/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/gembah/",
+      "https://techcrunch.com/tag/steve-schlenker/",
+      "https://techcrunch.com/tag/aspex-management/",
+      "https://techcrunch.com/tag/hermes-li/",
+      "https://techcrunch.com/tag/sophie-kim/"
+    ]
+  },
+  {
+    "page": 1520,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/kurly/",
+      "https://techcrunch.com/tag/music-breakr/",
+      "https://techcrunch.com/tag/breakr/",
+      "https://techcrunch.com/tag/romain-gauthier/",
+      "https://techcrunch.com/tag/didomi/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/carbon-capture-technologies/",
+      "https://techcrunch.com/tag/carbon-capture-and-storage/",
+      "https://techcrunch.com/tag/twitter-space/",
+      "https://techcrunch.com/tag/teamsters/",
+      "https://techcrunch.com/tag/melesio/"
+    ]
+  },
+  {
+    "page": 1521,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/airbank/",
+      "https://techcrunch.com/tag/tourettes/",
+      "https://techcrunch.com/tag/dyslexia/",
+      "https://techcrunch.com/tag/adhd/",
+      "https://techcrunch.com/tag/neurodiversity/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/vidhug/",
+      "https://techcrunch.com/tag/kartik-hosanagar/",
+      "https://techcrunch.com/tag/apollo-projects/",
+      "https://techcrunch.com/tag/nethack/",
+      "https://techcrunch.com/tag/e-signature/"
+    ]
+  },
+  {
+    "page": 1522,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/yasmin-razavi/",
+      "https://techcrunch.com/tag/scott-tong/",
+      "https://techcrunch.com/tag/electric-vehicle-batteries/",
+      "https://techcrunch.com/tag/ai-startups/",
+      "https://techcrunch.com/tag/people-management/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/battery-storage/",
+      "https://techcrunch.com/tag/decarbonization-plus-acquisition-corp-ii/",
+      "https://techcrunch.com/tag/cashflow-management/",
+      "https://techcrunch.com/tag/advent-tech/",
+      "https://techcrunch.com/tag/axel/"
+    ]
+  },
+  {
+    "page": 1523,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/f2-venture-capital/",
+      "https://techcrunch.com/tag/v1-vc/",
+      "https://techcrunch.com/tag/alante-capital/",
+      "https://techcrunch.com/tag/interlace-ventures/",
+      "https://techcrunch.com/tag/bam-ventures/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/metaplanet-holdings/",
+      "https://techcrunch.com/tag/ramen-ventures/",
+      "https://techcrunch.com/tag/jonathan-van-ness/",
+      "https://techcrunch.com/tag/bill-staples/",
+      "https://techcrunch.com/tag/happy-returns/"
+    ]
+  },
+  {
+    "page": 1524,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/orbital-imaging/",
+      "https://techcrunch.com/tag/orbital-imagery/",
+      "https://techcrunch.com/tag/alba-orbital/",
+      "https://techcrunch.com/tag/gaingels/",
+      "https://techcrunch.com/tag/venturra-discovery/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/adjacent/",
+      "https://techcrunch.com/tag/portalone/",
+      "https://techcrunch.com/tag/emerging-fund-managers/",
+      "https://techcrunch.com/tag/twinkl-educational-publishing/",
+      "https://techcrunch.com/tag/erase-all-kittens/"
+    ]
+  },
+  {
+    "page": 1525,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/gr4vy/",
+      "https://techcrunch.com/tag/electroencephalography/",
+      "https://techcrunch.com/tag/cognixion/",
+      "https://techcrunch.com/tag/finoa/",
+      "https://techcrunch.com/tag/developer-scholarships/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/uneeq/",
+      "https://techcrunch.com/tag/alforithmic/",
+      "https://techcrunch.com/tag/dell-vmware-spinout/",
+      "https://techcrunch.com/tag/payhawk/",
+      "https://techcrunch.com/tag/accc/"
+    ]
+  },
+  {
+    "page": 1526,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/oxbotica/",
+      "https://techcrunch.com/tag/kayyak-ventures/",
+      "https://techcrunch.com/tag/matterscale-ventures/",
+      "https://techcrunch.com/tag/1doc3/",
+      "https://techcrunch.com/tag/project-veritas/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/career-platform/",
+      "https://techcrunch.com/tag/algebra-ventures/",
+      "https://techcrunch.com/tag/casted/",
+      "https://techcrunch.com/tag/aporia/",
+      "https://techcrunch.com/tag/flight-penguin/"
+    ]
+  },
+  {
+    "page": 1527,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/hv-capital/",
+      "https://techcrunch.com/tag/bob-w/",
+      "https://techcrunch.com/tag/clarence-thomas/",
+      "https://techcrunch.com/tag/national-labor-relations-board/",
+      "https://techcrunch.com/tag/dunross-co/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/james-farrer/",
+      "https://techcrunch.com/tag/tractian/",
+      "https://techcrunch.com/tag/fetcher/",
+      "https://techcrunch.com/tag/preseed-ventures/",
+      "https://techcrunch.com/tag/nordetect/"
+    ]
+  },
+  {
+    "page": 1528,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/future-africa/",
+      "https://techcrunch.com/tag/kepple-africa-ventures/",
+      "https://techcrunch.com/tag/yunfeng-capital/",
+      "https://techcrunch.com/tag/termii/",
+      "https://techcrunch.com/tag/mrbeast/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/andy-bromberg/",
+      "https://techcrunch.com/tag/falcon-house-partners/",
+      "https://techcrunch.com/tag/incubator-program/",
+      "https://techcrunch.com/tag/scrum-ventures/",
+      "https://techcrunch.com/tag/scrum-studio/"
+    ]
+  },
+  {
+    "page": 1529,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/sicepat/",
+      "https://techcrunch.com/tag/vess-capital/",
+      "https://techcrunch.com/tag/insurgrid/",
+      "https://techcrunch.com/tag/hepster/",
+      "https://techcrunch.com/tag/tc-justice/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/2150/",
+      "https://techcrunch.com/tag/churchill-capital-iv-corp/",
+      "https://techcrunch.com/tag/parkway-venture-capital/",
+      "https://techcrunch.com/tag/the-midwest-fund/",
+      "https://techcrunch.com/tag/erudifi/"
+    ]
+  },
+  {
+    "page": 1530,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/january-ai/",
+      "https://techcrunch.com/tag/rows/",
+      "https://techcrunch.com/tag/xplorer-capital/",
+      "https://techcrunch.com/tag/yishai-lerner/",
+      "https://techcrunch.com/tag/saltmine/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/lang-ai/",
+      "https://techcrunch.com/tag/securithings/",
+      "https://techcrunch.com/tag/kb-investment-inc/",
+      "https://techcrunch.com/tag/tomocredit/",
+      "https://techcrunch.com/tag/hartree-partners/"
+    ]
+  },
+  {
+    "page": 1531,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/lengoo/",
+      "https://techcrunch.com/tag/david-energy/",
+      "https://techcrunch.com/tag/shop-pay/",
+      "https://techcrunch.com/tag/nanome/",
+      "https://techcrunch.com/tag/c-zero/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/ec-manufacturing-and-supply-chain/",
+      "https://techcrunch.com/tag/tercera/",
+      "https://techcrunch.com/tag/bnpl/",
+      "https://techcrunch.com/tag/scalapay/",
+      "https://techcrunch.com/tag/shopee/"
+    ]
+  },
+  {
+    "page": 1532,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/cloud-consulting/",
+      "https://techcrunch.com/tag/chris-barbin/",
+      "https://techcrunch.com/tag/berlin-brands-group/",
+      "https://techcrunch.com/tag/bbg/",
+      "https://techcrunch.com/tag/catalyst-fund/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/snkrdunk/",
+      "https://techcrunch.com/tag/yo-kai-express/",
+      "https://techcrunch.com/tag/blockchain-camera/",
+      "https://techcrunch.com/tag/aakash-educational-services/",
+      "https://techcrunch.com/tag/ultrahuman/"
+    ]
+  },
+  {
+    "page": 1533,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/uber-green/",
+      "https://techcrunch.com/tag/brightdrop/",
+      "https://techcrunch.com/tag/poseidon-investment-management/",
+      "https://techcrunch.com/tag/jerel-registre/",
+      "https://techcrunch.com/tag/jedox/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/maple-vc/",
+      "https://techcrunch.com/tag/autoleap/",
+      "https://techcrunch.com/tag/new-aggregator/",
+      "https://techcrunch.com/tag/gawq/",
+      "https://techcrunch.com/tag/hightouch/"
+    ]
+  },
+  {
+    "page": 1534,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/bicycle-health/",
+      "https://techcrunch.com/tag/amazon-climate-pledge-fund/",
+      "https://techcrunch.com/tag/shell-ventures/",
+      "https://techcrunch.com/tag/zeroavia/",
+      "https://techcrunch.com/tag/opensensors/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/shipmonk/",
+      "https://techcrunch.com/tag/kuldeep-singh-rajput/",
+      "https://techcrunch.com/tag/eisai-co/",
+      "https://techcrunch.com/tag/amount/",
+      "https://techcrunch.com/tag/mlcommons/"
+    ]
+  },
+  {
+    "page": 1535,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/emily-hochman/",
+      "https://techcrunch.com/tag/raj-singh/",
+      "https://techcrunch.com/tag/ntreatment/",
+      "https://techcrunch.com/tag/fundr/",
+      "https://techcrunch.com/tag/representation/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/bharti-global/",
+      "https://techcrunch.com/tag/spacefund/",
+      "https://techcrunch.com/tag/lockheed-martin-ventures/",
+      "https://techcrunch.com/tag/virtual-fit/",
+      "https://techcrunch.com/tag/xesto/"
+    ]
+  },
+  {
+    "page": 1536,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/connect-homes/",
+      "https://techcrunch.com/tag/onit/",
+      "https://techcrunch.com/tag/neatsy/",
+      "https://techcrunch.com/tag/iphone-faceid/",
+      "https://techcrunch.com/tag/respond-software/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/bluesky-capital/",
+      "https://techcrunch.com/tag/ushur/",
+      "https://techcrunch.com/tag/bevmo/",
+      "https://techcrunch.com/tag/reposite/",
+      "https://techcrunch.com/tag/xa-network/"
+    ]
+  },
+  {
+    "page": 1537,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/ayar-labs/",
+      "https://techcrunch.com/tag/zhangyue/",
+      "https://techcrunch.com/tag/online-literature/",
+      "https://techcrunch.com/tag/ocusyc/",
+      "https://techcrunch.com/tag/mini-2/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/primarybid/",
+      "https://techcrunch.com/tag/linktree/",
+      "https://techcrunch.com/tag/david-swensen/",
+      "https://techcrunch.com/tag/quibi-shutdown/",
+      "https://techcrunch.com/tag/memix/"
+    ]
+  },
+  {
+    "page": 1538,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/aditya-birla/",
+      "https://techcrunch.com/tag/anton-garcia-abril/",
+      "https://techcrunch.com/tag/israel-ruiz/",
+      "https://techcrunch.com/tag/debora-mesa/",
+      "https://techcrunch.com/tag/christian-springub/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/andreas-nemeth/",
+      "https://techcrunch.com/tag/defy-vc/",
+      "https://techcrunch.com/tag/newton-venture-program/",
+      "https://techcrunch.com/tag/london-business-school/",
+      "https://techcrunch.com/tag/nuvemshop/"
+    ]
+  },
+  {
+    "page": 1539,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/alexa-meyer/",
+      "https://techcrunch.com/tag/emily-anhalt/",
+      "https://techcrunch.com/tag/crosslink-ventures/",
+      "https://techcrunch.com/tag/coa/",
+      "https://techcrunch.com/tag/genemod/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/ea-play/",
+      "https://techcrunch.com/tag/xbox-game-pass-ultimate/",
+      "https://techcrunch.com/tag/sig-global/",
+      "https://techcrunch.com/tag/tanglin-venture-partners/",
+      "https://techcrunch.com/tag/inshorts/"
+    ]
+  },
+  {
+    "page": 1540,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/voice-intelligence/",
+      "https://techcrunch.com/tag/papaya-global/",
+      "https://techcrunch.com/tag/convivialite-ventures/",
+      "https://techcrunch.com/tag/alex-schultz/",
+      "https://techcrunch.com/tag/amazon-explore/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/jpmorgan-chase-co/",
+      "https://techcrunch.com/tag/mollie-breen/",
+      "https://techcrunch.com/tag/urbankisaan/",
+      "https://techcrunch.com/tag/vihari-kanukollu/",
+      "https://techcrunch.com/tag/security-privacy/"
+    ]
+  },
+  {
+    "page": 1541,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/impact-creative-systems/",
+      "https://techcrunch.com/tag/bj-johnson/",
+      "https://techcrunch.com/tag/mikhail-seregine/",
+      "https://techcrunch.com/tag/amir-nathoo/",
+      "https://techcrunch.com/tag/live-tutoring/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/mulan/",
+      "https://techcrunch.com/tag/cindy-bi/",
+      "https://techcrunch.com/tag/mollie/",
+      "https://techcrunch.com/tag/xbox-series-s/",
+      "https://techcrunch.com/tag/code-of-conduct-on-countering-illegal-hate-speech/"
+    ]
+  },
+  {
+    "page": 1542,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/skin-analytics/",
+      "https://techcrunch.com/tag/mailify/",
+      "https://techcrunch.com/tag/sarbacane/",
+      "https://techcrunch.com/tag/do-ventures/",
+      "https://techcrunch.com/tag/saqib-shaikh/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/ksenia-yudina/",
+      "https://techcrunch.com/tag/dynamex/",
+      "https://techcrunch.com/tag/ali-ghodsi/",
+      "https://techcrunch.com/tag/chad-munroe/",
+      "https://techcrunch.com/tag/sami-marttinen/"
+    ]
+  },
+  {
+    "page": 1543,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/daumantas-dvilinskas/",
+      "https://techcrunch.com/tag/scifi-vc/",
+      "https://techcrunch.com/tag/capchase/",
+      "https://techcrunch.com/tag/semalytix/",
+      "https://techcrunch.com/tag/future-group/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/frist-cressey-ventures/",
+      "https://techcrunch.com/tag/darian-shirazi/",
+      "https://techcrunch.com/tag/wetform/",
+      "https://techcrunch.com/tag/neeva/",
+      "https://techcrunch.com/tag/javier-mata/"
+    ]
+  },
+  {
+    "page": 1544,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/vestigo-airspace/",
+      "https://techcrunch.com/tag/humanity-inc/",
+      "https://techcrunch.com/tag/ecobot/",
+      "https://techcrunch.com/tag/if-spv-1st-investment-partnership/",
+      "https://techcrunch.com/tag/shuidihuzhu/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/geoffrey-lucks/",
+      "https://techcrunch.com/tag/venostent/",
+      "https://techcrunch.com/tag/valence-community/",
+      "https://techcrunch.com/tag/android-automotive/",
+      "https://techcrunch.com/tag/sanabil-investments/"
+    ]
+  },
+  {
+    "page": 1545,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/rinkelberg-capital/",
+      "https://techcrunch.com/tag/la-famiglia/",
+      "https://techcrunch.com/tag/glade-brook-capital-partners/",
+      "https://techcrunch.com/tag/industrial-sector/",
+      "https://techcrunch.com/tag/saar-pikar/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/shanku-niyogi/",
+      "https://techcrunch.com/tag/ferry-unardi/",
+      "https://techcrunch.com/tag/shunsuke-aoki/",
+      "https://techcrunch.com/tag/monstercat/",
+      "https://techcrunch.com/tag/brandon-foo/"
+    ]
+  },
+  {
+    "page": 1546,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/tom-davis/",
+      "https://techcrunch.com/tag/kai-stinchcombe/",
+      "https://techcrunch.com/tag/maor-shlomo/",
+      "https://techcrunch.com/tag/ilung-kim/",
+      "https://techcrunch.com/tag/ran-poliakine/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/treasure8/",
+      "https://techcrunch.com/tag/churn-rate/",
+      "https://techcrunch.com/tag/saas-marketing/",
+      "https://techcrunch.com/tag/struck/",
+      "https://techcrunch.com/tag/pratima-arora/"
+    ]
+  },
+  {
+    "page": 1547,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/santi-subotovsky/",
+      "https://techcrunch.com/tag/oneplus-nord/",
+      "https://techcrunch.com/tag/human-needs-economy/",
+      "https://techcrunch.com/tag/kibbo/",
+      "https://techcrunch.com/tag/effx/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/pudu-robotics/",
+      "https://techcrunch.com/tag/bread-and-butter-ventures/",
+      "https://techcrunch.com/tag/jason-geter/",
+      "https://techcrunch.com/tag/heavy-sound-labs/",
+      "https://techcrunch.com/tag/eric-berg/"
+    ]
+  },
+  {
+    "page": 1548,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/fauna/",
+      "https://techcrunch.com/tag/e-bike-electric-bike/",
+      "https://techcrunch.com/tag/eric-tarczynski/",
+      "https://techcrunch.com/tag/sbir/",
+      "https://techcrunch.com/tag/neotribe-ventures/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/june-fund/",
+      "https://techcrunch.com/tag/api-security/",
+      "https://techcrunch.com/tag/byd-semiconductor/",
+      "https://techcrunch.com/tag/api-startups/",
+      "https://techcrunch.com/tag/salt-security/"
+    ]
+  },
+  {
+    "page": 1549,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/climate-tech/",
+      "https://techcrunch.com/tag/esignature/",
+      "https://techcrunch.com/tag/emcloud/",
+      "https://techcrunch.com/tag/commstar-space-communications/",
+      "https://techcrunch.com/tag/zynn/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/jeff-zheng/",
+      "https://techcrunch.com/tag/vaya-africa/",
+      "https://techcrunch.com/tag/link-commerce/",
+      "https://techcrunch.com/tag/tinotenda-mundangepfupfu/",
+      "https://techcrunch.com/tag/cordel-robbin-coker/"
+    ]
+  },
+  {
+    "page": 1550,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/carry1st/",
+      "https://techcrunch.com/tag/vistara-capital-partners/",
+      "https://techcrunch.com/tag/abcellera/",
+      "https://techcrunch.com/tag/globe-living/",
+      "https://techcrunch.com/tag/savant-systems/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/mrna/",
+      "https://techcrunch.com/tag/dispatchtrack/",
+      "https://techcrunch.com/tag/haje-jan-kamps/",
+      "https://techcrunch.com/tag/runik-mehrotra/",
+      "https://techcrunch.com/tag/samir-vasavada/"
+    ]
+  },
+  {
+    "page": 1551,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/shaun-maguire/",
+      "https://techcrunch.com/tag/amazon-kendra/",
+      "https://techcrunch.com/tag/ecl/",
+      "https://techcrunch.com/tag/bradley-stewart/",
+      "https://techcrunch.com/tag/damien-patton/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/ureeka/",
+      "https://techcrunch.com/tag/extra-crunch-live-episode-1/",
+      "https://techcrunch.com/tag/leverice/",
+      "https://techcrunch.com/tag/audio-social-networks/",
+      "https://techcrunch.com/tag/slashtalk/"
+    ]
+  },
+  {
+    "page": 1552,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/bluejeans/",
+      "https://techcrunch.com/tag/rapidled/",
+      "https://techcrunch.com/tag/mendel/",
+      "https://techcrunch.com/tag/simon-balmain/",
+      "https://techcrunch.com/tag/digital-startup-alley/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/facebook-messenger-auto-status/",
+      "https://techcrunch.com/tag/cares-act/",
+      "https://techcrunch.com/tag/startup-battlefield-at-disrupt-sf-2020/",
+      "https://techcrunch.com/tag/tc-disrupt-sf-2020/",
+      "https://techcrunch.com/tag/goibibo/"
+    ]
+  },
+  {
+    "page": 1553,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/ixigo/",
+      "https://techcrunch.com/tag/turbo-systems/",
+      "https://techcrunch.com/tag/jen-grant/",
+      "https://techcrunch.com/tag/elevatebio/",
+      "https://techcrunch.com/tag/olivier-pomel/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/mundi-ventures/",
+      "https://techcrunch.com/tag/dow-jones-industrial-average/",
+      "https://techcrunch.com/tag/xyz-reality/",
+      "https://techcrunch.com/tag/homebrew-ventures/",
+      "https://techcrunch.com/tag/parade-ventures/"
+    ]
+  },
+  {
+    "page": 1554,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/monograph/",
+      "https://techcrunch.com/tag/wellcome/",
+      "https://techcrunch.com/tag/snapboard-io/",
+      "https://techcrunch.com/tag/nextcleaners/",
+      "https://techcrunch.com/tag/tech-valuations/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/robotire/",
+      "https://techcrunch.com/tag/ayenda/",
+      "https://techcrunch.com/tag/vela-partners/",
+      "https://techcrunch.com/tag/protopie/",
+      "https://techcrunch.com/tag/john-whitfield/"
+    ]
+  },
+  {
+    "page": 1555,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/nick-washburn/",
+      "https://techcrunch.com/tag/ben-blume/",
+      "https://techcrunch.com/tag/jeremy-kaufmann/",
+      "https://techcrunch.com/tag/tock/",
+      "https://techcrunch.com/tag/nick-kokonas/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/nike-air-zoom-mercurial/",
+      "https://techcrunch.com/tag/nike-air-zoom-bb/",
+      "https://techcrunch.com/tag/nike-air-zoom-alphafly-next/",
+      "https://techcrunch.com/tag/coronavirus/",
+      "https://techcrunch.com/tag/maurizio-caio/"
+    ]
+  },
+  {
+    "page": 1556,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/rob-salvagno/",
+      "https://techcrunch.com/tag/disrupt-san-francisco-2020/",
+      "https://techcrunch.com/tag/disrupt-sf-2020/",
+      "https://techcrunch.com/tag/geforce-now/",
+      "https://techcrunch.com/tag/loansnap/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/califia-farms/",
+      "https://techcrunch.com/tag/olugbenga-agboola/",
+      "https://techcrunch.com/tag/flashparking/",
+      "https://techcrunch.com/tag/zinier/",
+      "https://techcrunch.com/tag/mojo-vision/"
+    ]
+  },
+  {
+    "page": 1557,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/mtip/",
+      "https://techcrunch.com/tag/special-situations-group/",
+      "https://techcrunch.com/tag/jules-frebault/",
+      "https://techcrunch.com/tag/construct-capital/",
+      "https://techcrunch.com/tag/cryptocurrency-trading/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/terradepth/",
+      "https://techcrunch.com/tag/seagate-technology/",
+      "https://techcrunch.com/tag/instagram-politics/",
+      "https://techcrunch.com/tag/avodocs/",
+      "https://techcrunch.com/tag/rebank/"
+    ]
+  },
+  {
+    "page": 1558,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/exablaze/",
+      "https://techcrunch.com/tag/vertex-growth-fund/",
+      "https://techcrunch.com/tag/sacha-poignonnec/",
+      "https://techcrunch.com/tag/habana-labs/",
+      "https://techcrunch.com/tag/galaxy-s11/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/techcrunch-early-stage/",
+      "https://techcrunch.com/tag/great-north-labs/",
+      "https://techcrunch.com/tag/sofie-quidenus-wahlforss-omnius/",
+      "https://techcrunch.com/tag/votewithme/",
+      "https://techcrunch.com/tag/tuesday-company/"
+    ]
+  },
+  {
+    "page": 1559,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/middleby-corporation/",
+      "https://techcrunch.com/tag/koch-disruptive-technologies/",
+      "https://techcrunch.com/tag/tc-early-stage-sf-2020/",
+      "https://techcrunch.com/tag/amplifi-alien/",
+      "https://techcrunch.com/tag/vouch-insurance/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/harley-davidson-livewire/",
+      "https://techcrunch.com/tag/album-vc/",
+      "https://techcrunch.com/tag/zero-sr-f/",
+      "https://techcrunch.com/tag/stacyc/",
+      "https://techcrunch.com/tag/cirrus-vision-jet/"
+    ]
+  },
+  {
+    "page": 1560,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/jumpshot/",
+      "https://techcrunch.com/tag/anita-flores/",
+      "https://techcrunch.com/tag/karoli-hindriks/",
+      "https://techcrunch.com/tag/holger-seim/",
+      "https://techcrunch.com/tag/accusonus/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/ocean-tech/",
+      "https://techcrunch.com/tag/flowhub/",
+      "https://techcrunch.com/tag/inhome/",
+      "https://techcrunch.com/tag/crewed-spaceflight/",
+      "https://techcrunch.com/tag/lisa-sugar/"
+    ]
+  },
+  {
+    "page": 1561,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/kara-goldin/",
+      "https://techcrunch.com/tag/sara-blakely/",
+      "https://techcrunch.com/tag/pixelbook-go/",
+      "https://techcrunch.com/tag/volvo-xc40/",
+      "https://techcrunch.com/tag/dmitry-shevelenko/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/stockwell/",
+      "https://techcrunch.com/tag/qc-ware/",
+      "https://techcrunch.com/tag/arceo-ai/",
+      "https://techcrunch.com/tag/local-tv/",
+      "https://techcrunch.com/tag/facebook-fact-checking/"
+    ]
+  },
+  {
+    "page": 1562,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/cute-little-fuckers/",
+      "https://techcrunch.com/tag/fidel/",
+      "https://techcrunch.com/tag/breaking-bad/",
+      "https://techcrunch.com/tag/zeev-ventures/",
+      "https://techcrunch.com/tag/digital-experience-platforms/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/riipen/",
+      "https://techcrunch.com/tag/keesing-media-group/",
+      "https://techcrunch.com/tag/lets-do-this/",
+      "https://techcrunch.com/tag/wireless-mouse/",
+      "https://techcrunch.com/tag/fleet-space-technologies/"
+    ]
+  },
+  {
+    "page": 1563,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/jeremy-le-van/",
+      "https://techcrunch.com/tag/elevate-labs/",
+      "https://techcrunch.com/tag/wp-global-partners/",
+      "https://techcrunch.com/tag/liberty-technology-venture/",
+      "https://techcrunch.com/tag/moneta-capital/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/gradjoy/",
+      "https://techcrunch.com/tag/fil-rouge-capital/",
+      "https://techcrunch.com/tag/swan-legend-venture-partners/",
+      "https://techcrunch.com/tag/ups-ventures/",
+      "https://techcrunch.com/tag/international-grand-committee/"
+    ]
+  },
+  {
+    "page": 1564,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/vuori/",
+      "https://techcrunch.com/tag/blair/",
+      "https://techcrunch.com/tag/everhaus/",
+      "https://techcrunch.com/tag/startup-battlefield-at-disrupt-berlin-2019/",
+      "https://techcrunch.com/tag/cal-henderson/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/bluetalon/",
+      "https://techcrunch.com/tag/creatorup/",
+      "https://techcrunch.com/tag/deployless-development/",
+      "https://techcrunch.com/tag/hardware-battlefield-tc-shenzhen/",
+      "https://techcrunch.com/tag/adobe-customer-experience-platform/"
+    ]
+  },
+  {
+    "page": 1565,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/chris-stolte/",
+      "https://techcrunch.com/tag/scott-sandell/",
+      "https://techcrunch.com/tag/watsons/",
+      "https://techcrunch.com/tag/the-great-hack/",
+      "https://techcrunch.com/tag/techcrunch-sessions-enterprise-2019/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/katelyn-oshaughnessy/",
+      "https://techcrunch.com/tag/valor-equity/",
+      "https://techcrunch.com/tag/westcap/",
+      "https://techcrunch.com/tag/nicolas-pritzker/",
+      "https://techcrunch.com/tag/nintendo-switch-lite/"
+    ]
+  },
+  {
+    "page": 1566,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/tickled-media/",
+      "https://techcrunch.com/tag/online-community/",
+      "https://techcrunch.com/tag/theasianparent/",
+      "https://techcrunch.com/tag/entity-list/",
+      "https://techcrunch.com/tag/niyo-solutions/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/interview-transcript/",
+      "https://techcrunch.com/tag/barney-pell/",
+      "https://techcrunch.com/tag/virtual-makeup/",
+      "https://techcrunch.com/tag/ar-makeup/",
+      "https://techcrunch.com/tag/safeai/"
+    ]
+  },
+  {
+    "page": 1567,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/oxford-angel-fund/",
+      "https://techcrunch.com/tag/tenoneten-ventures/",
+      "https://techcrunch.com/tag/pzizz/",
+      "https://techcrunch.com/tag/pear-therapeutics/",
+      "https://techcrunch.com/tag/william-hockey/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/jour/",
+      "https://techcrunch.com/tag/tempus/",
+      "https://techcrunch.com/tag/find-my/",
+      "https://techcrunch.com/tag/spotify-social-listening/",
+      "https://techcrunch.com/tag/happily/"
+    ]
+  },
+  {
+    "page": 1568,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/event-marketing/",
+      "https://techcrunch.com/tag/pre-programmed-modules/",
+      "https://techcrunch.com/tag/tibbits/",
+      "https://techcrunch.com/tag/tibbo/",
+      "https://techcrunch.com/tag/tibbo-technology/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/trucks-vc/",
+      "https://techcrunch.com/tag/statue-of-liberty/",
+      "https://techcrunch.com/tag/spotify-stories/",
+      "https://techcrunch.com/tag/ben-chestnut/",
+      "https://techcrunch.com/tag/locus/"
+    ]
+  },
+  {
+    "page": 1569,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/hotstar/",
+      "https://techcrunch.com/tag/facebook-regulation/",
+      "https://techcrunch.com/tag/long-term-stock-exchange/",
+      "https://techcrunch.com/tag/rankwave/",
+      "https://techcrunch.com/tag/spaceport-america/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/down-to-shop/",
+      "https://techcrunch.com/tag/ted-conference/",
+      "https://techcrunch.com/tag/ted2019/",
+      "https://techcrunch.com/tag/tao-capital-partners/",
+      "https://techcrunch.com/tag/tc-hackathon-at-vivatech-2019/"
+    ]
+  },
+  {
+    "page": 1570,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/pipecandy/",
+      "https://techcrunch.com/tag/book-club/",
+      "https://techcrunch.com/tag/tchap/",
+      "https://techcrunch.com/tag/ivan-poupyrev/",
+      "https://techcrunch.com/tag/squishy-robotics/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/the-we-company/",
+      "https://techcrunch.com/tag/zaver/",
+      "https://techcrunch.com/tag/france-digital-minister/",
+      "https://techcrunch.com/tag/cedric-o/",
+      "https://techcrunch.com/tag/executive-coaching/"
+    ]
+  },
+  {
+    "page": 1571,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/extra-crunch-members/",
+      "https://techcrunch.com/tag/extra-crunch-conference-call/",
+      "https://techcrunch.com/tag/enterprise-blockchain/",
+      "https://techcrunch.com/tag/offchain-labs/",
+      "https://techcrunch.com/tag/fleksyapps/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/workclout/",
+      "https://techcrunch.com/tag/encryption-key-management/",
+      "https://techcrunch.com/tag/doorport/",
+      "https://techcrunch.com/tag/staffology/",
+      "https://techcrunch.com/tag/careertu/"
+    ]
+  },
+  {
+    "page": 1572,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/drivenets/",
+      "https://techcrunch.com/tag/pinpoint/",
+      "https://techcrunch.com/tag/wellington/",
+      "https://techcrunch.com/tag/corporate-housing/",
+      "https://techcrunch.com/tag/kulveer-taggar/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/share-now/",
+      "https://techcrunch.com/tag/free-now/",
+      "https://techcrunch.com/tag/onavo-protect/",
+      "https://techcrunch.com/tag/tal-zvi-nathanel/",
+      "https://techcrunch.com/tag/showfields/"
+    ]
+  },
+  {
+    "page": 1573,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/eddy-travels/",
+      "https://techcrunch.com/tag/spaceil/",
+      "https://techcrunch.com/tag/waitwhat/",
+      "https://techcrunch.com/tag/sunsama/",
+      "https://techcrunch.com/tag/ted-tobiason/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/tony-haile/",
+      "https://techcrunch.com/tag/scroll/",
+      "https://techcrunch.com/tag/dixa/",
+      "https://techcrunch.com/tag/chris-best/",
+      "https://techcrunch.com/tag/monica-andy/"
+    ]
+  },
+  {
+    "page": 1574,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/bundeskartellamt/",
+      "https://techcrunch.com/tag/lilt/",
+      "https://techcrunch.com/tag/sunlot/",
+      "https://techcrunch.com/tag/gox-rising/",
+      "https://techcrunch.com/tag/michael-giannetto/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/unbotify/",
+      "https://techcrunch.com/tag/tidying-up-with-marie-kondo/",
+      "https://techcrunch.com/tag/search-labs/",
+      "https://techcrunch.com/tag/untitled-labs/",
+      "https://techcrunch.com/tag/axa-venture-partners/"
+    ]
+  },
+  {
+    "page": 1575,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/government-shutdown/",
+      "https://techcrunch.com/tag/chronic-pain/",
+      "https://techcrunch.com/tag/kaia-health/",
+      "https://techcrunch.com/tag/on-demand-ride-hailing/",
+      "https://techcrunch.com/tag/taxi-strike/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/star-citizen/",
+      "https://techcrunch.com/tag/cloud-imperium/",
+      "https://techcrunch.com/tag/layer1/",
+      "https://techcrunch.com/tag/cherryhome/",
+      "https://techcrunch.com/tag/us-air-force/"
+    ]
+  },
+  {
+    "page": 1576,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/wireguard/",
+      "https://techcrunch.com/tag/gatwick/",
+      "https://techcrunch.com/tag/james-mattis/",
+      "https://techcrunch.com/tag/2018-year-in-review/",
+      "https://techcrunch.com/tag/antitoxin/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/rlay/",
+      "https://techcrunch.com/tag/youbionic/",
+      "https://techcrunch.com/tag/facebook-local-news/",
+      "https://techcrunch.com/tag/facebook-today-in/",
+      "https://techcrunch.com/tag/polyteia/"
+    ]
+  },
+  {
+    "page": 1577,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/oriente/",
+      "https://techcrunch.com/tag/glacier-deep-archive/",
+      "https://techcrunch.com/tag/steemit/",
+      "https://techcrunch.com/tag/phiar/",
+      "https://techcrunch.com/tag/flaviar/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/nikola-motor/",
+      "https://techcrunch.com/tag/bahnhof/",
+      "https://techcrunch.com/tag/bloqboard/",
+      "https://techcrunch.com/tag/q3-2018/",
+      "https://techcrunch.com/tag/amc-theatres/"
+    ]
+  },
+  {
+    "page": 1578,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/dennis-herrera/",
+      "https://techcrunch.com/tag/chris-folayan/",
+      "https://techcrunch.com/tag/yuval-noah-harari/",
+      "https://techcrunch.com/tag/junk-news/",
+      "https://techcrunch.com/tag/political-disinformation/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/mj-freeway/",
+      "https://techcrunch.com/tag/fresh-off-the-boat/",
+      "https://techcrunch.com/tag/emery-huang/",
+      "https://techcrunch.com/tag/batu-capital/",
+      "https://techcrunch.com/tag/grado-labs/"
+    ]
+  },
+  {
+    "page": 1579,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/spankchain/",
+      "https://techcrunch.com/tag/qiming-venture-partners/",
+      "https://techcrunch.com/tag/tap-to-advance/",
+      "https://techcrunch.com/tag/jamal-khashoggi/",
+      "https://techcrunch.com/tag/denys-zhadanov/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/freetime-for-alexa/",
+      "https://techcrunch.com/tag/amazon-hardware-event-2018/",
+      "https://techcrunch.com/tag/lexi-novitske/",
+      "https://techcrunch.com/tag/omobola-johnson/",
+      "https://techcrunch.com/tag/public-transit/"
+    ]
+  },
+  {
+    "page": 1580,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/vezeeta/",
+      "https://techcrunch.com/tag/fabricio-bloisi/",
+      "https://techcrunch.com/tag/jamie-burke/",
+      "https://techcrunch.com/tag/outlier-ventures/",
+      "https://techcrunch.com/tag/wove/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/robin-julius/",
+      "https://techcrunch.com/tag/cleo-capital/",
+      "https://techcrunch.com/tag/american-depositary-receipts/",
+      "https://techcrunch.com/tag/foodsby/",
+      "https://techcrunch.com/tag/zestmoney/"
+    ]
+  },
+  {
+    "page": 1581,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/forethought/",
+      "https://techcrunch.com/tag/cody-wilson/",
+      "https://techcrunch.com/tag/james-monsees/",
+      "https://techcrunch.com/tag/polte/",
+      "https://techcrunch.com/tag/electrical-grid/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/even-financial/",
+      "https://techcrunch.com/tag/android-pie/",
+      "https://techcrunch.com/tag/publications/",
+      "https://techcrunch.com/tag/transport-layer-security/",
+      "https://techcrunch.com/tag/internet-engineering-task-force/"
+    ]
+  },
+  {
+    "page": 1582,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/lemonbox/",
+      "https://techcrunch.com/tag/nicolas-maduro/",
+      "https://techcrunch.com/tag/tsai-ing-wen/",
+      "https://techcrunch.com/tag/rentlogic/",
+      "https://techcrunch.com/tag/sagewise/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/seaya/",
+      "https://techcrunch.com/tag/cathay/",
+      "https://techcrunch.com/tag/mhs-capital/",
+      "https://techcrunch.com/tag/missions/",
+      "https://techcrunch.com/tag/swim-ai/"
+    ]
+  },
+  {
+    "page": 1583,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/siri-shortcuts/",
+      "https://techcrunch.com/tag/tribune-media/",
+      "https://techcrunch.com/tag/sinclair-broadcast-group/",
+      "https://techcrunch.com/tag/energica-motor-company/",
+      "https://techcrunch.com/tag/sonos-beam/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/startup-battlefield-mena-2018/",
+      "https://techcrunch.com/tag/techcrunch-startup-battlefield-mena-2018/",
+      "https://techcrunch.com/tag/matrix-mill/",
+      "https://techcrunch.com/tag/cerebri/",
+      "https://techcrunch.com/tag/baffin-bay-networks/"
+    ]
+  },
+  {
+    "page": 1584,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/jwst/",
+      "https://techcrunch.com/tag/dc-entertainment/",
+      "https://techcrunch.com/tag/unblockable/",
+      "https://techcrunch.com/tag/instagram-music/",
+      "https://techcrunch.com/tag/u-s-customs-and-border-protection/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/poke-ball-plus/",
+      "https://techcrunch.com/tag/yugabyte/",
+      "https://techcrunch.com/tag/feminine-care/",
+      "https://techcrunch.com/tag/kalo/",
+      "https://techcrunch.com/tag/exotec-solutions/"
+    ]
+  },
+  {
+    "page": 1585,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/exotec/",
+      "https://techcrunch.com/tag/super-mario-party/",
+      "https://techcrunch.com/tag/mapfit/",
+      "https://techcrunch.com/tag/brad-svrluga/",
+      "https://techcrunch.com/tag/ben-sun/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/maze/",
+      "https://techcrunch.com/tag/trade-sanctions/",
+      "https://techcrunch.com/tag/everence/",
+      "https://techcrunch.com/tag/openpath/",
+      "https://techcrunch.com/tag/uizard/"
+    ]
+  },
+  {
+    "page": 1586,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/instagram-time-well-spent/",
+      "https://techcrunch.com/tag/okera/",
+      "https://techcrunch.com/tag/red-hydrogen-one/",
+      "https://techcrunch.com/tag/higher-ground-productions/",
+      "https://techcrunch.com/tag/avocando/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/kubeflow/",
+      "https://techcrunch.com/tag/google-io-2018/",
+      "https://techcrunch.com/tag/martin-winterkorn/",
+      "https://techcrunch.com/tag/pocket-casts/",
+      "https://techcrunch.com/tag/pagseguro/"
+    ]
+  },
+  {
+    "page": 1587,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/pipefy/",
+      "https://techcrunch.com/tag/freeda-media/",
+      "https://techcrunch.com/tag/freeda/",
+      "https://techcrunch.com/tag/instagram-payments/",
+      "https://techcrunch.com/tag/washe/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/fido2/",
+      "https://techcrunch.com/tag/banqu/",
+      "https://techcrunch.com/tag/peter-barrett/",
+      "https://techcrunch.com/tag/tess/",
+      "https://techcrunch.com/tag/disrupt-berlin-18/"
+    ]
+  },
+  {
+    "page": 1588,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/cipher-browser/",
+      "https://techcrunch.com/tag/sword-health/",
+      "https://techcrunch.com/tag/sensu/",
+      "https://techcrunch.com/tag/standard-contractual-clauses/",
+      "https://techcrunch.com/tag/backpage-com/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/legal-software/",
+      "https://techcrunch.com/tag/gcp/",
+      "https://techcrunch.com/tag/fosta/",
+      "https://techcrunch.com/tag/data-moat/",
+      "https://techcrunch.com/tag/ethz/"
+    ]
+  },
+  {
+    "page": 1589,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/drinking-water/",
+      "https://techcrunch.com/tag/water-abundance-xprize/",
+      "https://techcrunch.com/tag/caastle/",
+      "https://techcrunch.com/tag/gwynnie-bee/",
+      "https://techcrunch.com/tag/trade-representative/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/have-i-been-pwned/",
+      "https://techcrunch.com/tag/scopeai/",
+      "https://techcrunch.com/tag/cognitive-services/",
+      "https://techcrunch.com/tag/bug-bounty-programs/",
+      "https://techcrunch.com/tag/bugcrowd/"
+    ]
+  },
+  {
+    "page": 1590,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/sunseap/",
+      "https://techcrunch.com/tag/tencent-music/",
+      "https://techcrunch.com/tag/landlord/",
+      "https://techcrunch.com/tag/edgybees/",
+      "https://techcrunch.com/tag/doogee/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/7wire-ventures/",
+      "https://techcrunch.com/tag/project-trillium/",
+      "https://techcrunch.com/tag/tarjimly/",
+      "https://techcrunch.com/tag/cybex/",
+      "https://techcrunch.com/tag/fandor/"
+    ]
+  },
+  {
+    "page": 1591,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/uncommon-iq/",
+      "https://techcrunch.com/tag/spot-mini/",
+      "https://techcrunch.com/tag/recreational-vehicle/",
+      "https://techcrunch.com/tag/aviva-ventures/",
+      "https://techcrunch.com/tag/nanorobots/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/lexip/",
+      "https://techcrunch.com/tag/inmates/",
+      "https://techcrunch.com/tag/edovo/",
+      "https://techcrunch.com/tag/creative-community/",
+      "https://techcrunch.com/tag/daisie/"
+    ]
+  },
+  {
+    "page": 1592,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/polymail/",
+      "https://techcrunch.com/tag/ios-12/",
+      "https://techcrunch.com/tag/stations/",
+      "https://techcrunch.com/tag/42-people/",
+      "https://techcrunch.com/tag/banning/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/susan-choe/",
+      "https://techcrunch.com/tag/crunchet/",
+      "https://techcrunch.com/tag/nanomachines/",
+      "https://techcrunch.com/tag/vr-comic-book/",
+      "https://techcrunch.com/tag/fable-studio/"
+    ]
+  },
+  {
+    "page": 1593,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/tide-pods/",
+      "https://techcrunch.com/tag/tanda/",
+      "https://techcrunch.com/tag/svds/",
+      "https://techcrunch.com/tag/30-people/",
+      "https://techcrunch.com/tag/automated-decisions/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/companion/",
+      "https://techcrunch.com/tag/hey-google/",
+      "https://techcrunch.com/tag/sony-dog/",
+      "https://techcrunch.com/tag/ai-mechanical-dog/",
+      "https://techcrunch.com/tag/ai-dog/"
+    ]
+  },
+  {
+    "page": 1594,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/realistic-robot-dog/",
+      "https://techcrunch.com/tag/sony-ces/",
+      "https://techcrunch.com/tag/sony-at-ces/",
+      "https://techcrunch.com/tag/sony-president/",
+      "https://techcrunch.com/tag/sony-coo/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/logan-paul/",
+      "https://techcrunch.com/tag/u-s-census/",
+      "https://techcrunch.com/tag/social-analysis/",
+      "https://techcrunch.com/tag/2017-best-nine/",
+      "https://techcrunch.com/tag/hyperscale-data-centers/"
+    ]
+  },
+  {
+    "page": 1595,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/firstnet/",
+      "https://techcrunch.com/tag/slowing/",
+      "https://techcrunch.com/tag/retire/",
+      "https://techcrunch.com/tag/apologize/",
+      "https://techcrunch.com/tag/real-names/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/prose/",
+      "https://techcrunch.com/tag/world-remit/",
+      "https://techcrunch.com/tag/kevin-lo/",
+      "https://techcrunch.com/tag/assembla/",
+      "https://techcrunch.com/tag/glow-in-the-dar/"
+    ]
+  },
+  {
+    "page": 1596,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/instana/",
+      "https://techcrunch.com/tag/landing-ai/",
+      "https://techcrunch.com/tag/girlboss/",
+      "https://techcrunch.com/tag/finiata/",
+      "https://techcrunch.com/tag/personal-stylist/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/afib/",
+      "https://techcrunch.com/tag/ofccp/",
+      "https://techcrunch.com/tag/xc40/",
+      "https://techcrunch.com/tag/aws-2017/",
+      "https://techcrunch.com/tag/blockchain-as-a-service/"
+    ]
+  },
+  {
+    "page": 1597,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/amazone/",
+      "https://techcrunch.com/tag/josh-emig/",
+      "https://techcrunch.com/tag/reels/",
+      "https://techcrunch.com/tag/amazon-freertos/",
+      "https://techcrunch.com/tag/aws-iot-analytics/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/oneplus-5t/",
+      "https://techcrunch.com/tag/5t/",
+      "https://techcrunch.com/tag/mexico-city/",
+      "https://techcrunch.com/tag/unitedmasters/",
+      "https://techcrunch.com/tag/zyl/"
+    ]
+  },
+  {
+    "page": 1598,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/open-r/",
+      "https://techcrunch.com/tag/adeptmind/",
+      "https://techcrunch.com/tag/skinny-bundle/",
+      "https://techcrunch.com/tag/telvision/",
+      "https://techcrunch.com/tag/jean-baptiste-rudelle/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/fidelity-ventures/",
+      "https://techcrunch.com/tag/synopsys/",
+      "https://techcrunch.com/tag/powerwatch/",
+      "https://techcrunch.com/tag/280-million/",
+      "https://techcrunch.com/tag/joe-ricketts/"
+    ]
+  },
+  {
+    "page": 1599,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/gothamist/",
+      "https://techcrunch.com/tag/dnainfo/",
+      "https://techcrunch.com/tag/tosca-musk/",
+      "https://techcrunch.com/tag/passionflix/",
+      "https://techcrunch.com/tag/salesforce-tower/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/s23nyc/",
+      "https://techcrunch.com/tag/kgi/",
+      "https://techcrunch.com/tag/inhumans/",
+      "https://techcrunch.com/tag/ridge-ventures/",
+      "https://techcrunch.com/tag/ben-metcalfe/"
+    ]
+  },
+  {
+    "page": 1600,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/invoke/",
+      "https://techcrunch.com/tag/lockmaker/",
+      "https://techcrunch.com/tag/fb-instant/",
+      "https://techcrunch.com/tag/11-billion/",
+      "https://techcrunch.com/tag/project-sonicscape/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/numberai/",
+      "https://techcrunch.com/tag/boxworks-17/",
+      "https://techcrunch.com/tag/battlefield-africa/",
+      "https://techcrunch.com/tag/agrocenta/",
+      "https://techcrunch.com/tag/syncommerce/"
+    ]
+  },
+  {
+    "page": 1601,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/lori-systems/",
+      "https://techcrunch.com/tag/mioying/",
+      "https://techcrunch.com/tag/miotech/",
+      "https://techcrunch.com/tag/shiftleft/",
+      "https://techcrunch.com/tag/bfafrica2017/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/rpa/",
+      "https://techcrunch.com/tag/connected-security/",
+      "https://techcrunch.com/tag/ring-secure/",
+      "https://techcrunch.com/tag/shoppable-posts/",
+      "https://techcrunch.com/tag/stratollite/"
+    ]
+  },
+  {
+    "page": 1602,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/principles/",
+      "https://techcrunch.com/tag/understanding/",
+      "https://techcrunch.com/tag/expert-systems/",
+      "https://techcrunch.com/tag/bridgewater/",
+      "https://techcrunch.com/tag/ray-dalio/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/seth-demsey-2/",
+      "https://techcrunch.com/tag/seth-demsey/",
+      "https://techcrunch.com/tag/nest-camera-iq/",
+      "https://techcrunch.com/tag/pointy/",
+      "https://techcrunch.com/tag/predictive-logistics/"
+    ]
+  },
+  {
+    "page": 1603,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/clearmetal/",
+      "https://techcrunch.com/tag/lovoo/",
+      "https://techcrunch.com/tag/common-sense/",
+      "https://techcrunch.com/tag/flipping-burger/",
+      "https://techcrunch.com/tag/poshtel/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/prepaid-card/",
+      "https://techcrunch.com/tag/virginia-department-of-elections/",
+      "https://techcrunch.com/tag/curiopets/",
+      "https://techcrunch.com/tag/tod-mckinnon/",
+      "https://techcrunch.com/tag/indriver/"
+    ]
+  },
+  {
+    "page": 1604,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/medolac/",
+      "https://techcrunch.com/tag/iphone-event-2017/",
+      "https://techcrunch.com/tag/annies/",
+      "https://techcrunch.com/tag/avanci/",
+      "https://techcrunch.com/tag/royal-kpn/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/installment-loan/",
+      "https://techcrunch.com/tag/payment-processing/",
+      "https://techcrunch.com/tag/dwelo/",
+      "https://techcrunch.com/tag/nuco/",
+      "https://techcrunch.com/tag/mindshow/"
+    ]
+  },
+  {
+    "page": 1605,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/messaging-platforms/",
+      "https://techcrunch.com/tag/business-accounts/",
+      "https://techcrunch.com/tag/beacon-fund/",
+      "https://techcrunch.com/tag/redesigntech/",
+      "https://techcrunch.com/tag/ifa-2017/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/lend/",
+      "https://techcrunch.com/tag/borrow/",
+      "https://techcrunch.com/tag/available/",
+      "https://techcrunch.com/tag/arbe/",
+      "https://techcrunch.com/tag/apple-ar-kit/"
+    ]
+  },
+  {
+    "page": 1606,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/hate-crime/",
+      "https://techcrunch.com/tag/bechtel/",
+      "https://techcrunch.com/tag/boatsetter/",
+      "https://techcrunch.com/tag/original-tech-2/",
+      "https://techcrunch.com/tag/jason-camm/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/endeavour-peru/",
+      "https://techcrunch.com/tag/mit-regional-entrepreneurship-acceleration-program/",
+      "https://techcrunch.com/tag/innovate-peru/",
+      "https://techcrunch.com/tag/startup-peru/",
+      "https://techcrunch.com/tag/utec-ventures/"
+    ]
+  },
+  {
+    "page": 1607,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/initial-coin-offering/",
+      "https://techcrunch.com/tag/filecoin/",
+      "https://techcrunch.com/tag/amazon-machine-learning/",
+      "https://techcrunch.com/tag/azure-machine-learning/",
+      "https://techcrunch.com/tag/fblearner-flow/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/bunker/",
+      "https://techcrunch.com/tag/swyfft/",
+      "https://techcrunch.com/tag/sure/",
+      "https://techcrunch.com/tag/friend-finder-app/",
+      "https://techcrunch.com/tag/patook/"
+    ]
+  },
+  {
+    "page": 1608,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/ronan-byrne/",
+      "https://techcrunch.com/tag/cycflix/",
+      "https://techcrunch.com/tag/xfinity-instant-tv/",
+      "https://techcrunch.com/tag/xfinity-stream/",
+      "https://techcrunch.com/tag/cdns/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/ironhack/",
+      "https://techcrunch.com/tag/equityzen/",
+      "https://techcrunch.com/tag/product-inspiration/",
+      "https://techcrunch.com/tag/amazon-spark/",
+      "https://techcrunch.com/tag/workflow-automation/"
+    ]
+  },
+  {
+    "page": 1609,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/sizmek/",
+      "https://techcrunch.com/tag/kristo-kaarmann-2/",
+      "https://techcrunch.com/tag/gradient-boosting/",
+      "https://techcrunch.com/tag/network-visibility/",
+      "https://techcrunch.com/tag/corelight/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/drone-registration/",
+      "https://techcrunch.com/tag/urbs-media/",
+      "https://techcrunch.com/tag/the-press-association/",
+      "https://techcrunch.com/tag/cabana/",
+      "https://techcrunch.com/tag/chiffr/"
+    ]
+  },
+  {
+    "page": 1610,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/critical-infrastructure/",
+      "https://techcrunch.com/tag/ugears/",
+      "https://techcrunch.com/tag/time-4-machine/",
+      "https://techcrunch.com/tag/tim-gill/",
+      "https://techcrunch.com/tag/jstar/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/yoropay/",
+      "https://techcrunch.com/tag/kyash/",
+      "https://techcrunch.com/tag/abbyy/",
+      "https://techcrunch.com/tag/university-of-calgary/",
+      "https://techcrunch.com/tag/choice-architecture/"
+    ]
+  },
+  {
+    "page": 1611,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/nudges/",
+      "https://techcrunch.com/tag/post-on-google/",
+      "https://techcrunch.com/tag/youtube-messaging/",
+      "https://techcrunch.com/tag/one-insurance-2/",
+      "https://techcrunch.com/tag/wefox/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/travel-shoes/",
+      "https://techcrunch.com/tag/dreamworld/",
+      "https://techcrunch.com/tag/e3-2017/",
+      "https://techcrunch.com/tag/boston-dynmaics/",
+      "https://techcrunch.com/tag/e-evidence/"
+    ]
+  },
+  {
+    "page": 1612,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/tipping/",
+      "https://techcrunch.com/tag/e32017/",
+      "https://techcrunch.com/tag/charitable-donations/",
+      "https://techcrunch.com/tag/lynching/",
+      "https://techcrunch.com/tag/docs-com/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/essential-home/",
+      "https://techcrunch.com/tag/style-code-live/",
+      "https://techcrunch.com/tag/edtech-startup/",
+      "https://techcrunch.com/tag/netflix-for-books/",
+      "https://techcrunch.com/tag/kindle-for-kids/"
+    ]
+  },
+  {
+    "page": 1613,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/ride-hailing-apps/",
+      "https://techcrunch.com/tag/notebook-9-pro/",
+      "https://techcrunch.com/tag/civil-maps/",
+      "https://techcrunch.com/tag/krypt-co/",
+      "https://techcrunch.com/tag/systems-down/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/chatbase/",
+      "https://techcrunch.com/tag/fire-tv-app/",
+      "https://techcrunch.com/tag/casting/",
+      "https://techcrunch.com/tag/judah-vs-machine/",
+      "https://techcrunch.com/tag/io2017/"
+    ]
+  },
+  {
+    "page": 1614,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/ironnet-cybersecurity/",
+      "https://techcrunch.com/tag/home-office/",
+      "https://techcrunch.com/tag/vega/",
+      "https://techcrunch.com/tag/virtual-assistance/",
+      "https://techcrunch.com/tag/mouse-babies/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/amazon-echo-show/",
+      "https://techcrunch.com/tag/blade-runner-2049/",
+      "https://techcrunch.com/tag/signal-sciences/",
+      "https://techcrunch.com/tag/starleaf/",
+      "https://techcrunch.com/tag/bike-rental/"
+    ]
+  },
+  {
+    "page": 1615,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/media-prima/",
+      "https://techcrunch.com/tag/catcha-group/",
+      "https://techcrunch.com/tag/rev-asia/",
+      "https://techcrunch.com/tag/low-code/",
+      "https://techcrunch.com/tag/podium/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/streetdrone/",
+      "https://techcrunch.com/tag/3d-robotics-inc/",
+      "https://techcrunch.com/tag/car-dealership/",
+      "https://techcrunch.com/tag/cvna/",
+      "https://techcrunch.com/tag/genyo-takeda/"
+    ]
+  },
+  {
+    "page": 1616,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/pirated-videos/",
+      "https://techcrunch.com/tag/netlifx/",
+      "https://techcrunch.com/tag/apple-video/",
+      "https://techcrunch.com/tag/facebook-messenger-lite/",
+      "https://techcrunch.com/tag/arc-hub/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/tumblr-cabana/",
+      "https://techcrunch.com/tag/erdogan/",
+      "https://techcrunch.com/tag/pandora-premium/",
+      "https://techcrunch.com/tag/mars-exploration/",
+      "https://techcrunch.com/tag/carl-sagan/"
+    ]
+  },
+  {
+    "page": 1617,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/space-technology/",
+      "https://techcrunch.com/tag/natalya-bailey/",
+      "https://techcrunch.com/tag/earnings-finance/",
+      "https://techcrunch.com/tag/spotcam/",
+      "https://techcrunch.com/tag/elmodis/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/thinkloot/",
+      "https://techcrunch.com/tag/stan-group/",
+      "https://techcrunch.com/tag/narmi/",
+      "https://techcrunch.com/tag/halion-displays/",
+      "https://techcrunch.com/tag/lean-systems/"
+    ]
+  },
+  {
+    "page": 1618,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/dossier/",
+      "https://techcrunch.com/tag/ppd-28/",
+      "https://techcrunch.com/tag/jonathan-zdziarski/",
+      "https://techcrunch.com/tag/little-flocker/",
+      "https://techcrunch.com/tag/psychological-manipulation/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/matroid/",
+      "https://techcrunch.com/tag/animal-dynamics/",
+      "https://techcrunch.com/tag/insta360/",
+      "https://techcrunch.com/tag/steve-mnuchin/",
+      "https://techcrunch.com/tag/drdoctor/"
+    ]
+  },
+  {
+    "page": 1619,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/big-society-capital/",
+      "https://techcrunch.com/tag/nominet-trust/",
+      "https://techcrunch.com/tag/civic-engagement/",
+      "https://techcrunch.com/tag/town-hall/",
+      "https://techcrunch.com/tag/facebook-location/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/utilis/",
+      "https://techcrunch.com/tag/ih2o-2017/",
+      "https://techcrunch.com/tag/water-conservation/",
+      "https://techcrunch.com/tag/true-co/",
+      "https://techcrunch.com/tag/brian-ruder/"
+    ]
+  },
+  {
+    "page": 1620,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/appodeal/",
+      "https://techcrunch.com/tag/cubspot/",
+      "https://techcrunch.com/tag/social-fabric/",
+      "https://techcrunch.com/tag/reduced-energy-microsystems/",
+      "https://techcrunch.com/tag/marines-united/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/geopost/",
+      "https://techcrunch.com/tag/daftcode-ventures/",
+      "https://techcrunch.com/tag/experior-venture-fund/",
+      "https://techcrunch.com/tag/gj-digital-ventures/",
+      "https://techcrunch.com/tag/augmented-reality-apps/"
+    ]
+  },
+  {
+    "page": 1621,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/tylko/",
+      "https://techcrunch.com/tag/smart-tvs-are-junk/",
+      "https://techcrunch.com/tag/joy-con/",
+      "https://techcrunch.com/tag/vault7/",
+      "https://techcrunch.com/tag/here-buds/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/visual-aid/",
+      "https://techcrunch.com/tag/fly-robotics/",
+      "https://techcrunch.com/tag/amelia-owre/",
+      "https://techcrunch.com/tag/dartdrones/",
+      "https://techcrunch.com/tag/flight-school/"
+    ]
+  },
+  {
+    "page": 1622,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/abby-speicher/",
+      "https://techcrunch.com/tag/show-and-tell/",
+      "https://techcrunch.com/tag/companies-built-on-salesforce/",
+      "https://techcrunch.com/tag/life-sciences-industry/",
+      "https://techcrunch.com/tag/industrial-theft/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/tannen-campbell/",
+      "https://techcrunch.com/tag/fortress-investment-group/",
+      "https://techcrunch.com/tag/anti-abuse/",
+      "https://techcrunch.com/tag/geneva-conventions/",
+      "https://techcrunch.com/tag/carpool-karaeoke/"
+    ]
+  },
+  {
+    "page": 1623,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/anti-semitic/",
+      "https://techcrunch.com/tag/intrahealth/",
+      "https://techcrunch.com/tag/planned-social-concern/",
+      "https://techcrunch.com/tag/overfunding/",
+      "https://techcrunch.com/tag/capital-efficiency/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/uwe-higgin/",
+      "https://techcrunch.com/tag/foia/",
+      "https://techcrunch.com/tag/kwai/",
+      "https://techcrunch.com/tag/industrial-technology/",
+      "https://techcrunch.com/tag/lowes-ventures/"
+    ]
+  },
+  {
+    "page": 1624,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/ric-fulop/",
+      "https://techcrunch.com/tag/central-america/",
+      "https://techcrunch.com/tag/desktop-metal/",
+      "https://techcrunch.com/tag/metal-printing/",
+      "https://techcrunch.com/tag/3-d-printing-metal/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/neural-network-architecture/",
+      "https://techcrunch.com/tag/spacesuit/",
+      "https://techcrunch.com/tag/commercial-crew/",
+      "https://techcrunch.com/tag/food-finding-app/",
+      "https://techcrunch.com/tag/tell/"
+    ]
+  },
+  {
+    "page": 1625,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/rowan-trollope/",
+      "https://techcrunch.com/tag/800-million/",
+      "https://techcrunch.com/tag/acquisiton/",
+      "https://techcrunch.com/tag/deep-water/",
+      "https://techcrunch.com/tag/slang-n-friendz/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/interactive-music-design/",
+      "https://techcrunch.com/tag/virtual-reality-music/",
+      "https://techcrunch.com/tag/audiokinetic-wwise/",
+      "https://techcrunch.com/tag/new-science-ventures/",
+      "https://techcrunch.com/tag/unauthorized/"
+    ]
+  },
+  {
+    "page": 1626,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/chelsea-manning/",
+      "https://techcrunch.com/tag/download-video/",
+      "https://techcrunch.com/tag/freed/",
+      "https://techcrunch.com/tag/drone-flying/",
+      "https://techcrunch.com/tag/ash-rust/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/dessert/",
+      "https://techcrunch.com/tag/frozen-yogurt/",
+      "https://techcrunch.com/tag/jeff-sessions/",
+      "https://techcrunch.com/tag/truenorth/",
+      "https://techcrunch.com/tag/fusionworks/"
+    ]
+  },
+  {
+    "page": 1627,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/rock-solid/",
+      "https://techcrunch.com/tag/urban-transport/",
+      "https://techcrunch.com/tag/events-app/",
+      "https://techcrunch.com/tag/project-valerie/",
+      "https://techcrunch.com/tag/scandit/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/linear-technology/",
+      "https://techcrunch.com/tag/ims-health/",
+      "https://techcrunch.com/tag/stroy-moyd/",
+      "https://techcrunch.com/tag/rideshare-the-love/",
+      "https://techcrunch.com/tag/smartgurlz/"
+    ]
+  },
+  {
+    "page": 1628,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/aptoco/",
+      "https://techcrunch.com/tag/aprontrim/",
+      "https://techcrunch.com/tag/beard/",
+      "https://techcrunch.com/tag/te-papa/",
+      "https://techcrunch.com/tag/contemporary-arts-center-new-orleans/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/johnbiggs/",
+      "https://techcrunch.com/tag/august-capital-party/",
+      "https://techcrunch.com/tag/ask-a-vc/",
+      "https://techcrunch.com/tag/tc-cribs/",
+      "https://techcrunch.com/tag/microsoft-build/"
+    ]
+  },
+  {
+    "page": 1629,
+    "status": "OK",
+    "total_entries": 200,
+    "groups": {
+      "tag": 200
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/why-is-this-news/",
+      "https://techcrunch.com/tag/fly-or-die/",
+      "https://techcrunch.com/tag/gillmor-gang/",
+      "https://techcrunch.com/tag/united-states/",
+      "https://techcrunch.com/tag/cap-sarahbuhr/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/latin-american-angels-society/",
+      "https://techcrunch.com/tag/l16/",
+      "https://techcrunch.com/tag/sous-vide-egg-bites/",
+      "https://techcrunch.com/tag/my-starbucks-barrista/",
+      "https://techcrunch.com/tag/smart-contact-lens/"
+    ]
+  }
+]

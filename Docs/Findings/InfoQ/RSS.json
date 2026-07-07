@@ -1,0 +1,51 @@
+{
+  "homepage": {
+    "url": "https://www.infoq.com/",
+    "status": 405,
+    "final_url": "https://www.infoq.com/",
+    "content_type": "text/html; charset=UTF-8",
+    "body_length": 2103,
+    "alternate_links": [],
+    "canonical": "",
+    "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>Human Verification</title>\n    <style>\n        body {\n            font-family: \"Arial\";\n        }\n    </style>\n    <script type=\"text/javascript\">\n    window.awsWafCookieDomainList = [];\n    window.gokuProps = {\n\"key\":\"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AEf+wurllFiiVW7CxjVjmYCAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghk",
+    "error": "HTTP Error 405: Not Allowed"
+  },
+  "feeds": [
+    {
+      "url": "https://www.infoq.com/feed/",
+      "status": 405,
+      "final_url": "https://www.infoq.com/feed/",
+      "content_type": "text/html; charset=UTF-8",
+      "body_length": 2103,
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>Human Verification</title>\n    <style>\n        body {\n            font-family: \"Arial\";\n        }\n    </style>\n    <script type=\"text/javascript\">\n  ",
+      "error": "HTTP Error 405: Not Allowed"
+    },
+    {
+      "url": "https://www.infoq.com/rss/",
+      "status": 405,
+      "final_url": "https://www.infoq.com/rss/",
+      "content_type": "text/html; charset=UTF-8",
+      "body_length": 2103,
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>Human Verification</title>\n    <style>\n        body {\n            font-family: \"Arial\";\n        }\n    </style>\n    <script type=\"text/javascript\">\n  ",
+      "error": "HTTP Error 405: Not Allowed"
+    },
+    {
+      "url": "https://www.infoq.com/news/rss",
+      "status": 405,
+      "final_url": "https://www.infoq.com/news/rss",
+      "content_type": "text/html; charset=UTF-8",
+      "body_length": 2103,
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>Human Verification</title>\n    <style>\n        body {\n            font-family: \"Arial\";\n        }\n    </style>\n    <script type=\"text/javascript\">\n  ",
+      "error": "HTTP Error 405: Not Allowed"
+    },
+    {
+      "url": "https://www.infoq.com/feed",
+      "status": 405,
+      "final_url": "https://www.infoq.com/feed",
+      "content_type": "text/html; charset=UTF-8",
+      "body_length": 2103,
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>Human Verification</title>\n    <style>\n        body {\n            font-family: \"Arial\";\n        }\n    </style>\n    <script type=\"text/javascript\">\n  ",
+      "error": "HTTP Error 405: Not Allowed"
+    }
+  ]
+}

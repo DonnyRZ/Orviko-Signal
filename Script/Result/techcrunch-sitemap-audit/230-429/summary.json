@@ -1,0 +1,42 @@
+{
+  "range": {
+    "start": 230,
+    "end": 429
+  },
+  "checked_pages": 200,
+  "ok_pages": 200,
+  "non_ok_pages": 0,
+  "first_ok_page": 230,
+  "last_ok_page": 429,
+  "top_group_patterns": [
+    {
+      "pattern": "2022:200",
+      "pages": 60
+    },
+    {
+      "pattern": "2021:200",
+      "pages": 56
+    },
+    {
+      "pattern": "2020:200",
+      "pages": 43
+    },
+    {
+      "pattern": "2023:200",
+      "pages": 38
+    },
+    {
+      "pattern": "2023:197, 2022:3",
+      "pages": 1
+    },
+    {
+      "pattern": "2021:198, 2022:2",
+      "pages": 1
+    },
+    {
+      "pattern": "2021:124, 2020:76",
+      "pages": 1
+    }
+  ],
+  "sample_non_ok_pages": []
+}

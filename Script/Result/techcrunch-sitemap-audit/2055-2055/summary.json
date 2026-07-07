@@ -1,0 +1,18 @@
+{
+  "range": {
+    "start": 2055,
+    "end": 2055
+  },
+  "checked_pages": 1,
+  "ok_pages": 1,
+  "non_ok_pages": 0,
+  "first_ok_page": 2055,
+  "last_ok_page": 2055,
+  "top_group_patterns": [
+    {
+      "pattern": "tag:4",
+      "pages": 1
+    }
+  ],
+  "sample_non_ok_pages": []
+}

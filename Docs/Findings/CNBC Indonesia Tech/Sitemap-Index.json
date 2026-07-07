@@ -1,0 +1,1994 @@
+{
+  "root": {
+    "url": "https://www.cnbcindonesia.com/sitemap.xml",
+    "status": 200,
+    "final_url": "https://www.cnbcindonesia.com/sitemap.xml",
+    "content_type": "text/xml;charset=UTF-8",
+    "body_length": 5363,
+    "body_preview": "<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\t<sitemap>\n\t\t<loc>https://www.cnbcindonesia.com/market/sitemap_news.xml</loc>\n\t\t<lastmod>2026-07-05T20:40:48+07:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.cnbcindonesia.com/market/sitemap_image.xml</loc>\n\t\t<lastmod>2026-07-05T20:40:48+07:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.cnbcindonesia.com/market/sit",
+    "error": "",
+    "root_tag": "sitemapindex",
+    "sitemap_count": 38,
+    "sample_sitemaps": [
+      {
+        "loc": "https://www.cnbcindonesia.com/market/sitemap_news.xml",
+        "lastmod": "2026-07-05T20:40:48+07:00"
+      },
+      {
+        "loc": "https://www.cnbcindonesia.com/market/sitemap_image.xml",
+        "lastmod": "2026-07-05T20:40:48+07:00"
+      },
+      {
+        "loc": "https://www.cnbcindonesia.com/market/sitemap_video.xml",
+        "lastmod": "2026-07-05T20:40:48+07:00"
+      },
+      {
+        "loc": "https://www.cnbcindonesia.com/market/sitemap_web.xml",
+        "lastmod": "2026-07-05T20:40:48+07:00"
+      },
+      {
+        "loc": "https://www.cnbcindonesia.com/news/sitemap_news.xml",
+        "lastmod": "2026-07-05T20:40:48+07:00"
+      },
+      {
+        "loc": "https://www.cnbcindonesia.com/news/sitemap_image.xml",
+        "lastmod": "2026-07-05T20:40:48+07:00"
+      },
+      {
+        "loc": "https://www.cnbcindonesia.com/news/sitemap_video.xml",
+        "lastmod": "2026-07-05T20:40:48+07:00"
+      },
+      {
+        "loc": "https://www.cnbcindonesia.com/news/sitemap_web.xml",
+        "lastmod": "2026-07-05T20:40:48+07:00"
+      },
+      {
+        "loc": "https://www.cnbcindonesia.com/entrepreneur/sitemap_news.xml",
+        "lastmod": "2026-07-05T20:40:48+07:00"
+      },
+      {
+        "loc": "https://www.cnbcindonesia.com/entrepreneur/sitemap_image.xml",
+        "lastmod": "2026-07-05T20:40:48+07:00"
+      }
+    ]
+  },
+  "children": [
+    {
+      "url": "https://www.cnbcindonesia.com/market/sitemap_news.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/market/sitemap_news.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 66691,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/market/20260705160142-17-748163/skandal-besar-presiden-ri-dan-satu-dunia-kena-tipu ]]></loc>\n\t\t<news:news>\n\t\t\t<news:publication>\n\t\t\t\t<news:name>CNBC Indonesia</news:name>\n\t\t\t\t<news:language>id</news:language>\n\t\t\t</news:publi",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260705160142-17-748163/skandal-besar-presiden-ri-dan-satu-dunia-kena-tipu",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260705155139-17-748160/kb-bank-phk-ratusan-karyawan-ojk-buka-suara",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260705152732-17-748159/saldo-minimal-nasabah-prioritas-bank-mandiri-bri-bni-per-juli-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260705133832-17-748147/pria-india-ubah-rp1-juta-jadi-rp104-triliun-ini-rahasianya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260705110945-17-748133/putuskan-berhenti-jadi-polisi-pria-ini-raup-rp216-miliar-berkat-atm",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260705073957-17-748110/terbukti-korupsi-menteri-ri-divonis-mati-dan-hartanya-ludes-disita",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260704180641-17-748056/aturan-baru-berlaku-bank-bank-ini-terancam-setop-operasi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260704182742-17-748059/pakar-ingatkan-jangan-timbun-uang-tunai-cek-aturan-saldo-minimum-bank",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260704165811-17-748050/bni-hadirkan-ragam-promo-rayakan-80-tahun-pengabdian-untuk-negeri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260704135640-17-748033/bisnis-keluarga-trump-raup-rp5-t-dari-timur-tengah-terbanyak-kripto",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/market/sitemap_image.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/market/sitemap_image.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 510333,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/market/20260630122618-18-746806/potret-ihsg-mendadak-ambruk-seluruh-sektor-saham-di-zona-merah ]]></loc>\n\t\t<image:image>\n\t\t\t<image:loc><![CDATA[ https://awsimages.detik.net.id/visual/2026/06/30/layar-menampilkan-pergerakan",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260630122618-18-746806/potret-ihsg-mendadak-ambruk-seluruh-sektor-saham-di-zona-merah",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260623081746-18-744866/foto-foto-penangkapan-buronan-bos-kresna-life-michael-steven",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260622084555-18-744489/purbaya-ngajar-di-kampus-china-bahas-ketahanan-ekonomi-ri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260618225544-18-743885/penampakan-prabowo-kumpulkan-100-direksi-komisaris-bank-bumn-di-istana",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260609103801-18-741292/momen-dasco-pagi-pagi-kumpulkan-bos-himbara-bpjs-tk-dan-taspen",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260608113207-18-740960/anjlok-439-potret-ihsg-merah-di-sesi-i",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260604124026-18-740090/potret-ihsg-jadi-lorong-waktu-sentuh-level-2020-lagi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260603124402-18-739727/rupiah-melemah-potret-penukaran-dolar-di-money-changer",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260529130937-18-738744/penampakan-prabowo-macron-bertemu-bos-bos-perusahaan-ri-dan-prancis",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260523181243-18-737458/seru-ct-bos-bri-bagi-bagi-tips-usaha-di-jogja-finfest-2026",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/market/sitemap_video.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/market/sitemap_video.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 86960,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:video=\"http://www.google.com/schemas/sitemap-video/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/market/20260701091804-19-747051/video-jurus-bisnis-karoseri-ekspansi-ke-luar-negeri-sambut-era-ev ]]></loc>\n\t\t<video:video>\n\t\t\t<video:title><![CDATA[ Video: Jurus Bisnis Karoseri Ekspansi ke Luar Negeri & Sambut Era EV ]]>",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260701091804-19-747051/video-jurus-bisnis-karoseri-ekspansi-ke-luar-negeri-sambut-era-ev",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260703133734-19-747835/video-tantangan-ri-perkuat-ekosistem-ai-untuk-perkuat-daya-saing",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260703150019-19-747873/video-menguat-lebih-dari-2-di-akhir-pekan-ihsg-melaju-ke-5800-an",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260703132950-19-747831/ubs-pangkas-proyeksi-harga-emas-di-2026-jadi-usd-5500-per-troy-ons",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260703114715-19-747795/video-bedah-jurus-bri-dukung-program-pemerintah-transformasi-bisnis",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260703114718-19-747799/video-bri-buyback-saham-rp500-miliar-hery-gunardi-ungkap-alasannya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260703114717-19-747798/video-brivolution-reignite-ekspansi-bri-layani-umkm--nasabah-kaya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260703104707-19-747769/video-hery-gunardi-bicara-daya-tahan-perbankan-mendorong-ekonomi-ri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260703104706-19-747772/video-tebar-kur--brilink-jurus-bri-genjot-ekonomi-hingga-ke-desa",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260703104705-19-747771/video-tulang-punggung-umkm-bri-salurkan-kur-lebih-dari-rp-1500-t",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/market/sitemap_web.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/market/sitemap_web.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 16410,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/market/20260705160142-17-748163/skandal-besar-presiden-ri-dan-satu-dunia-kena-tipu ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/market/20260705155139-17-748160/kb-bank-phk-ratusan-karyawan-ojk-buka-suara ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260705160142-17-748163/skandal-besar-presiden-ri-dan-satu-dunia-kena-tipu",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260705155139-17-748160/kb-bank-phk-ratusan-karyawan-ojk-buka-suara",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260705152732-17-748159/saldo-minimal-nasabah-prioritas-bank-mandiri-bri-bni-per-juli-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260705133832-17-748147/pria-india-ubah-rp1-juta-jadi-rp104-triliun-ini-rahasianya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260705110945-17-748133/putuskan-berhenti-jadi-polisi-pria-ini-raup-rp216-miliar-berkat-atm",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260705073957-17-748110/terbukti-korupsi-menteri-ri-divonis-mati-dan-hartanya-ludes-disita",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260704180641-17-748056/aturan-baru-berlaku-bank-bank-ini-terancam-setop-operasi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260704182742-17-748059/pakar-ingatkan-jangan-timbun-uang-tunai-cek-aturan-saldo-minimum-bank",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260704165811-17-748050/bni-hadirkan-ragam-promo-rayakan-80-tahun-pengabdian-untuk-negeri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/market/20260704135640-17-748033/bisnis-keluarga-trump-raup-rp5-t-dari-timur-tengah-terbanyak-kripto",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/news/sitemap_news.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/news/sitemap_news.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 201177,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/news/20260705165812-7-748165/prosesi-perpisahan-khamenei-dimulai-ribuan-pelayat-penuhi-teheran ]]></loc>\n\t\t<news:news>\n\t\t\t<news:publication>\n\t\t\t\t<news:name>CNBC Indonesia</news:name>\n\t\t\t\t<news:language>id</news:language>\n\t\t\t",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 300,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705165812-7-748165/prosesi-perpisahan-khamenei-dimulai-ribuan-pelayat-penuhi-teheran",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705165712-4-748164/jangan-kelewat-set-gelas-piring-mewah-di-transmart-lagi-diskon",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260630085439-8-746726/video-simak-kebijakan-penjualan-obat-di-minimarket-dari-bpom",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260703165633-8-747922/video-prabowo-pangkas-jumlah-bumn-jadi-250-ri-bakal-nyontek-china",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705151333-4-748156/murah-banget-panci-maxim-maspion-cuma-rp-79-ribu-di-transmart",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705145545-4-748153/pm-singapura-lawrence-wong-temui-prabowo-di-jakarta-besok",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705145913-4-748154/cerita-mata-mata-israel-yang-hampir-jadi-wamen",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705151003-4-748155/murah-meriah-kotak-perkakas-di-transmart-turun-harga-jadi-rp87-ribu",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705144758-4-748152/bukan-el-nino-ancaman-terbesar-sawah-merauke-justru-air-asin",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705105829-4-748130/warga-tetangga-ri-demo-besar-besaran-tolak-bbm-baru-campuran-etanol",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/news/sitemap_image.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/news/sitemap_image.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 450557,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/news/20260705122306-7-748136/potret-250-tahun-as-pertunjukan-850000-kembang-api-warnai-langit ]]></loc>\n\t\t<image:image>\n\t\t\t<image:loc><![CDATA[ https://awsimages.detik.net.id/visual/2026/07/05/usa-250trump-1783228942241.jp",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705122306-7-748136/potret-250-tahun-as-pertunjukan-850000-kembang-api-warnai-langit",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260704191952-7-748071/kebakaran-hutan-hanguskan-2370-hektare-permukiman-ikut-terdampak",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260704202842-7-748084/penampakan-prj-padat-manusia-jastiper-borong-barang-sampai-kewalahan",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260704185709-7-748062/lautan-manusia-ribuan-pengunjung-padat-sesak-di-jakarta-fair-prj-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260703174200-7-747938/usai-beruang-lumpuhkan-kota-jepang-gelar-simulasi-darurat",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260703182639-7-747947/potret-restoran-disulap-jadi-rumah-sakit-dadakan-di-venezuela",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260703160924-7-747897/potret-neraka-bocor-di-prancis-2000-damkar-berjibaku-semalaman",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260703164141-7-747911/mukjizat-detik-detik-korban-gempa-venezuela-ditarik-usai-terkubur-9-m",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260703145328-7-747868/suasana-kesibukan-di-konveksi-seragam-sekolah-numpuk-banjir-orderan",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260703185824-7-747955/penampakan-lamborghini-huracan-di-deret-mobil-tsk-kasus-pt-qss-disita",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/news/sitemap_video.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/news/sitemap_video.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 87546,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:video=\"http://www.google.com/schemas/sitemap-video/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/news/20260630085439-8-746726/video-simak-kebijakan-penjualan-obat-di-minimarket-dari-bpom ]]></loc>\n\t\t<video:video>\n\t\t\t<video:title><![CDATA[ Video: Simak Kebijakan Penjualan Obat di Minimarket Dari BPOM  ]]></video:title>",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260630085439-8-746726/video-simak-kebijakan-penjualan-obat-di-minimarket-dari-bpom",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260703165633-8-747922/video-prabowo-pangkas-jumlah-bumn-jadi-250-ri-bakal-nyontek-china",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260702170110-8-747621/video-bangun-rumah-subsidi-perumnas-amankan-masalah-lahan-pembiayaan",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260701160529-8-747241/video-pengusaha-tagih-janji-pembebasan-bea-impor-bahan-baku-plastik",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260702092734-8-747403/video-1-juta-penambak-sambut-sertifikasi-udang-ri-bebas-cs-137",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260703141217-8-747853/video-perkuat-ekosistem-ketenagakerjaan-lewat-platform-siap-kerja",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260701144017-8-747182/video-menteri-jumhur-ajak-pengusaha--masyarakat-untuk-tobat-ekologis",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260704164952-8-748048/video-cari-tempat-tidur-cek-promo-matras-di-transmart",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260701160528-8-747238/video-karung-plastik-wrapping-impor-merajalela-produsen-lokal-merana",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260701144014-8-747176/video-klh-sanksi-447-pemda-3000-perusahaan-pelanggaran-lingkungan",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/news/sitemap_web.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/news/sitemap_web.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 49526,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/news/20260705165812-7-748165/prosesi-perpisahan-khamenei-dimulai-ribuan-pelayat-penuhi-teheran ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/news/20260705165712-4-748164/jangan-kelewat-set-gelas-piring-mewah-di-transmart-lagi-diskon ]]></loc>\n\t</url>\n\t<url>\n",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 300,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705165812-7-748165/prosesi-perpisahan-khamenei-dimulai-ribuan-pelayat-penuhi-teheran",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705165712-4-748164/jangan-kelewat-set-gelas-piring-mewah-di-transmart-lagi-diskon",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260630085439-8-746726/video-simak-kebijakan-penjualan-obat-di-minimarket-dari-bpom",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260703165633-8-747922/video-prabowo-pangkas-jumlah-bumn-jadi-250-ri-bakal-nyontek-china",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705151333-4-748156/murah-banget-panci-maxim-maspion-cuma-rp-79-ribu-di-transmart",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705145545-4-748153/pm-singapura-lawrence-wong-temui-prabowo-di-jakarta-besok",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705145913-4-748154/cerita-mata-mata-israel-yang-hampir-jadi-wamen",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705151003-4-748155/murah-meriah-kotak-perkakas-di-transmart-turun-harga-jadi-rp87-ribu",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705144758-4-748152/bukan-el-nino-ancaman-terbesar-sawah-merauke-justru-air-asin",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/news/20260705105829-4-748130/warga-tetangga-ri-demo-besar-besaran-tolak-bbm-baru-campuran-etanol",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/entrepreneur/sitemap_news.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/entrepreneur/sitemap_news.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 66517,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/entrepreneur/20260704115310-25-748022/tragis-nasib-anak-afrika-dipajang-jadi-tontonan-di-as-tewas-memilukan ]]></loc>\n\t\t<news:news>\n\t\t\t<news:publication>\n\t\t\t\t<news:name>CNBC Indonesia</news:name>\n\t\t\t\t<news:language>id</news:",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260704115310-25-748022/tragis-nasib-anak-afrika-dipajang-jadi-tontonan-di-as-tewas-memilukan",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260704121258-25-748027/pesawat-diduga-kehabisan-bahan-bakar-pilot-terkenal-hilang-di-pasifik",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260704091829-25-748005/awal-mula-as-dijuluki-negeri-paman-sam-ternyata-dari-nama-orang-ini",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260703100116-25-747742/kemandirian-ekonomi-desa-toyomarto-melalui-teh-daun-kopi-sedesa",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260624112746-25-745306/buah-asli-ri-ini-dijual-lebih-mahal-dari-barang-mewah-di-eropa",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260701095610-25-747064/singapura-berubah-total-gegara-gadis-asal-cimahi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260629094606-25-746425/presiden-ri-tiba-tiba-panggil-menteri-ekonomi-ke-istana-jam-4-pagi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260629101957-25-746431/mal-terbesar-runtuh-gegara-bos-ogah-perbaiki-gedung-502-orang-tewas",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260625130412-25-745658/singapura-bisa-maju-berkat-barang-yang-kini-banyak-dipakai-warga-ri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260623150749-25-745073/pemuda-ri-keliling-dunia-bermodal-rp-50-nasibnya-berakhir-tak-terduga",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/entrepreneur/sitemap_image.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/entrepreneur/sitemap_image.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 395457,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/entrepreneur/20260226165124-26-714300/berkah-ramadan-kampung-nastar-kebanjiran-order-kue-lebaran ]]></loc>\n\t\t<image:image>\n\t\t\t<image:loc><![CDATA[ https://awsimages.detik.net.id/visual/2026/02/26/suasana-kesibukan-para-pek",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260226165124-26-714300/berkah-ramadan-kampung-nastar-kebanjiran-order-kue-lebaran",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20251210195537-26-693030/penampakan-pabrik-rumahan-di-jakarta-goreng-3-kuintal-kerupuk-per-hari",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20251111150043-26-684253/mantap-bupati-lahat-melepas-ekspor-198-ton-kopi-liberika-ke-malaysia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20251018144447-26-677059/wow-lidi-sawit-bisa-disulap-jadi-jadi-produk-bernilai-rp-2-juta",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20251003161803-26-672673/cantik-kekinian-bikin-lapar-mata-rupa-rupa-produk-di-inacraft-2025",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20250916194545-26-667577/baru-24-tahun-gen-z-peternak-kambing-ini-terpilih-jadi-anggota-dewan",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20250916162544-26-667489/kerajinan-mutiara--kain-tenun-sasak-intip-produk-umkm-binaan-lombok",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20250811180037-26-657049/berkah-cuan-hut-ke-80-ri-bisnis-konveksi-rumahan-moncer",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20250716151410-26-649657/melihat-station-f-kampus-wirausaha-terbesar-dunia-di-prancis",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20250615143347-26-641140/rugi-400-juta-pembudidaya-ikan-hias-ekspor-ini-keluhkan-cuaca-ekstrem",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/entrepreneur/sitemap_video.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/entrepreneur/sitemap_video.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 83132,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:video=\"http://www.google.com/schemas/sitemap-video/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/entrepreneur/20240722160435-27-556684/video-lirik-prospek-bisnis-produk-perawatan-rambut-lokal-go-global ]]></loc>\n\t\t<video:video>\n\t\t\t<video:title><![CDATA[ Video: Lirik Prospek Bisnis Produk Perawatan Rambut Lokal Go Glob",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20240722160435-27-556684/video-lirik-prospek-bisnis-produk-perawatan-rambut-lokal-go-global",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20240722155440-27-556683/dolar-perkasa-bisnis-haircare-lokal-berbahan-impor-kena-efeknya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20240718161725-27-555793/skincare-anti-ribet-bagi-gen-z-ceruk-cuan-industri-kecantikan-lokal",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20240717113044-27-555323/video-gak-kalah-saing-fesyen-anak-lokal-sukses-tembus-pasar-global",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20240718161332-27-555787/inovasi-skincare-lokal-sebagai-solusi-merawat-diri-di-tengah-kesibukan",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20240715155018-27-554750/video-ekspansi-bisnis-parfum-lokal-go-global-saat-ekonomi-bergejolak",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20240717112452-27-555319/industri-tekstil-gawat-darurat-bisnis-baju-anak-lokal-terdampak",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20240715153522-27-554743/videodaya-beli-lunglai-bisnis-parfum-lokal-masih-semerbak-wanginya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20240712155423-27-554150/video-jurus-parfum-lokal-raup-semerbak-cuan-bisnis-wangi-wangian",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20240712154128-27-554147/video-daya-beli-warga-ri-turun-bisnis-parfum-ikut-terjun",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/entrepreneur/sitemap_web.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/entrepreneur/sitemap_web.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 17359,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/entrepreneur/20260704115310-25-748022/tragis-nasib-anak-afrika-dipajang-jadi-tontonan-di-as-tewas-memilukan ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/entrepreneur/20260704121258-25-748027/pesawat-diduga-kehabisan-bahan-bakar-pilot-terkenal-hilang-di-pasi",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260704115310-25-748022/tragis-nasib-anak-afrika-dipajang-jadi-tontonan-di-as-tewas-memilukan",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260704121258-25-748027/pesawat-diduga-kehabisan-bahan-bakar-pilot-terkenal-hilang-di-pasifik",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260704091829-25-748005/awal-mula-as-dijuluki-negeri-paman-sam-ternyata-dari-nama-orang-ini",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260703100116-25-747742/kemandirian-ekonomi-desa-toyomarto-melalui-teh-daun-kopi-sedesa",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260624112746-25-745306/buah-asli-ri-ini-dijual-lebih-mahal-dari-barang-mewah-di-eropa",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260701095610-25-747064/singapura-berubah-total-gegara-gadis-asal-cimahi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260629094606-25-746425/presiden-ri-tiba-tiba-panggil-menteri-ekonomi-ke-istana-jam-4-pagi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260629101957-25-746431/mal-terbesar-runtuh-gegara-bos-ogah-perbaiki-gedung-502-orang-tewas",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260625130412-25-745658/singapura-bisa-maju-berkat-barang-yang-kini-banyak-dipakai-warga-ri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/entrepreneur/20260623150749-25-745073/pemuda-ri-keliling-dunia-bermodal-rp-50-nasibnya-berakhir-tak-terduga",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/syariah/sitemap_news.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/syariah/sitemap_news.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 66158,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/syariah/20260617075757-30-743215/detik-detik-penggantian-kiswah-kabah-sambut-1448-hijriah ]]></loc>\n\t\t<news:news>\n\t\t\t<news:publication>\n\t\t\t\t<news:name>CNBC Indonesia</news:name>\n\t\t\t\t<news:language>id</news:language>\n\t\t\t</new",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260617075757-30-743215/detik-detik-penggantian-kiswah-kabah-sambut-1448-hijriah",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260616130536-29-743139/pbnu-tetapkan-1-muharram-1448-h-jatuh-rabu-17-juni-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260615114024-29-742880/ucapan-tahun-baru-islam-2026-untuk-keluarga-kerabat-dan-rekan-kerja",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260615131724-29-742933/doa-akhir-dan-awal-tahun-hijriah-bacaan-lengkap-arab-latin-dan-arti",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260603151029-29-739815/mandi-wajib-pengertian-niat-tata-cara-dan-hal-yang-membatalkannya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260601190920-29-739240/geger-penipuan-travel-umrah-rp1214-miliar-ini-kronologinya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260526211755-31-738266/video-arah-spin-off-daya-tahan-industri-syariah-di-tengah-gejolak",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260529130218-30-738732/penampakan-sapi-prabowo-gibran-disembelih-di-ikn-basuki-ucapkan-ini",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260529143758-29-738782/kesalahan-masak-ini-bisa-bikin-jeroan-sapi-tetap-bau-amis",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260529125405-29-738730/hari-tasyrik-2026-amalan-bacaan-zikir-dan-larangannya",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/syariah/sitemap_image.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/syariah/sitemap_image.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 242640,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/syariah/20260617075757-30-743215/detik-detik-penggantian-kiswah-kabah-sambut-1448-hijriah ]]></loc>\n\t\t<image:image>\n\t\t\t<image:loc><![CDATA[ https://awsimages.detik.net.id/visual/2026/06/17/sejumlah-petugas-mengganti-kiswah",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 54,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260617075757-30-743215/detik-detik-penggantian-kiswah-kabah-sambut-1448-hijriah",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260529130218-30-738732/penampakan-sapi-prabowo-gibran-disembelih-di-ikn-basuki-ucapkan-ini",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260529093945-30-738638/detik-detik-donald-trump-batal-dipotong-dipindah-ke-kebun-binatang",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260526091410-30-738016/puncak-haji-dimulai-jamaah-khusyuk-wukuf-di-arafah",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260520195133-30-736515/penuh-haru-potret-lautan-manusia-padati-kabah-jelang-puncak-haji",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260508173253-30-733565/pedagang-marak-jual-sapi-bima-di-jakarta-harganya-segini",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260423143605-30-729256/penampakan-seriusnya-petugas-suasana-di-dapur-asrama-haji-pondok-gede",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260421152942-30-728537/penampakan-asrama-haji-pondok-gede-kedatangan-393-jamaah-haji-kloter-1",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260415134644-30-726958/mengintip-kamar-jemaah-haji-dan-ruang-makan-di-asrama-haji-pondok-gede",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260306151617-30-716740/industri-kue-kering-rumahan-banjir-pesanan-omzet-harian-tembus-segini",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/syariah/sitemap_video.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/syariah/sitemap_video.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 88892,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:video=\"http://www.google.com/schemas/sitemap-video/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/syariah/20260526211755-31-738266/video-arah-spin-off-daya-tahan-industri-syariah-di-tengah-gejolak ]]></loc>\n\t\t<video:video>\n\t\t\t<video:title><![CDATA[ Video: Arah Spin Off & Daya Tahan Industri Syariah di Tengah Gejolak ]]",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260526211755-31-738266/video-arah-spin-off-daya-tahan-industri-syariah-di-tengah-gejolak",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260526211755-31-738267/video-warga-ri-makin-peduli-bisnis-asuransi-syariah-yakin-melesat",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260430143232-31-731307/video-bank-aladin-syariah-incar-bisnis-industri-halal-sosial-finance",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260513184910-31-734859/video-bank-aladin-syariah-baznas-hadirkan-solusi-kurban-digital",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260430143233-31-731308/video-free-float-di-atas-40-bank-aladin-syariah-percaya-diri-di-bei",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260430143235-31-731304/video-jurus-bank-aladin-syariah-pacu-dpk-hingga-capai-rp-104-triliun",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260312150219-31-718505/video-bersaing-dengan-bank-umum-bank-syariah-modernisasi-sistem",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260309123846-31-717273/bikin-biaya-haji-lebih-hemat-bpkh-investasi-hotel-katering-arab-saudi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260309123845-31-717269/video-investasi-bpkh-kelola-dana-haji-demi-biaya-haji-lebih-murah",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260312150221-31-718504/video-spin-off-uus-dipercepat-bank-umum-syariah-indonesia-kian-ramai",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/syariah/sitemap_web.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/syariah/sitemap_web.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 16898,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/syariah/20260617075757-30-743215/detik-detik-penggantian-kiswah-kabah-sambut-1448-hijriah ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/syariah/20260616130536-29-743139/pbnu-tetapkan-1-muharram-1448-h-jatuh-rabu-17-juni-2026 ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260617075757-30-743215/detik-detik-penggantian-kiswah-kabah-sambut-1448-hijriah",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260616130536-29-743139/pbnu-tetapkan-1-muharram-1448-h-jatuh-rabu-17-juni-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260615114024-29-742880/ucapan-tahun-baru-islam-2026-untuk-keluarga-kerabat-dan-rekan-kerja",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260615131724-29-742933/doa-akhir-dan-awal-tahun-hijriah-bacaan-lengkap-arab-latin-dan-arti",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260603151029-29-739815/mandi-wajib-pengertian-niat-tata-cara-dan-hal-yang-membatalkannya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260601190920-29-739240/geger-penipuan-travel-umrah-rp1214-miliar-ini-kronologinya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260526211755-31-738266/video-arah-spin-off-daya-tahan-industri-syariah-di-tengah-gejolak",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260529130218-30-738732/penampakan-sapi-prabowo-gibran-disembelih-di-ikn-basuki-ucapkan-ini",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260529143758-29-738782/kesalahan-masak-ini-bisa-bikin-jeroan-sapi-tetap-bau-amis",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/syariah/20260529125405-29-738730/hari-tasyrik-2026-amalan-bacaan-zikir-dan-larangannya",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/tech/sitemap_news.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/tech/sitemap_news.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 70559,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/tech/20260705170944-37-748173/profesi-gaji-tinggi-terancam-jadi-pengangguran ]]></loc>\n\t\t<news:news>\n\t\t\t<news:publication>\n\t\t\t\t<news:name>CNBC Indonesia</news:name>\n\t\t\t\t<news:language>id</news:language>\n\t\t\t</news:publication",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260705170944-37-748173/profesi-gaji-tinggi-terancam-jadi-pengangguran",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260705152453-37-748158/jangan-asal-pinjam-kabel-charger-ini-alasannya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260705134408-37-748149/kota-kuno-yang-hilang-ditemukan-ungkap-kisah-peradaban-manusia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260705110409-37-748132/sakit-hati-dipecat-eks-pegawai-nekat-hapus-server-senilai-rp128-m",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260705094804-37-748124/ramai-ramai-negara-terapkan-aturan-ri-dari-amerika-hingga-eropa",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260705073447-37-748099/pengganti-freon-sudah-ditemukan-ac-dan-kulkas-bakal-berubah",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260704192940-37-748079/ahli-ipb-salahkan-lampu-led-kunang-kunang-satu-per-satu-hilang",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260704184311-37-748060/aktor-china-jadi-korban-ai-banting-setir-jualan-sayur-di-pasar",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260704165244-37-748049/fenomena-baru-di-korea-aplikasi-belanja-palsu-jadi-pelarian-gen-z",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260704155037-37-748044/bukan-main-para-raksasa-korea-mau-tebar-duit-rp3661-t-di-lokasi-ini",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/tech/sitemap_image.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/tech/sitemap_image.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 452357,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/tech/20260614181526-38-742716/potret-warga-ri-beli-sim-card-tak-pakai-nik-kk-begini-langkahnya ]]></loc>\n\t\t<image:image>\n\t\t\t<image:loc><![CDATA[ https://awsimages.detik.net.id/visual/2026/07/01/seorang-pengunjung-melakukan",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260614181526-38-742716/potret-warga-ri-beli-sim-card-tak-pakai-nik-kk-begini-langkahnya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260612134330-38-742339/elon-musk-tak-pakai-baju-muncul-di-tengah-new-york-dikutuk-warga",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260610164015-38-741759/haier-luncurkan-haier-refrigerators-horizon-collection-di-jakarta",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260609114118-38-741321/sentuhan-mewah-prada-di-baju-astronaut-nasa-untuk-terbang-ke-bulan",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260528085833-38-738417/90-hari-putus-kontak-iran-akhirnya-buka-kembali-akses-internet",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260525144738-38-737847/tak-mau-kalah-dari-nasa-china-siap-bawa-3-taikonaut-ke-bulan",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260521143905-38-736712/unboxing-macbook-neo-pertama-di-ri-harga-rp-10-juta-dapat-apa-aja",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260514182531-38-734978/china-pamer-robot-iron-man-raksasa-ini-penampakannya-dinaiki-manusia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260514184315-38-734986/potret-ceo-teknologi-raksasa-dunia-ikut-trump-ke-china-ada-apa",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260507123539-38-733070/potret-robot-humanoid-jadi-biksu-buddha-pertama-di-korea-selatan",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/tech/sitemap_video.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/tech/sitemap_video.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 86325,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:video=\"http://www.google.com/schemas/sitemap-video/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/tech/20260702102027-39-747437/video-urgensi-pemanfaatan-teknologi-ai-demi-efisiensi-produktivitas ]]></loc>\n\t\t<video:video>\n\t\t\t<video:title><![CDATA[ Video: Urgensi Pemanfaatan Teknologi AI Demi Efisiensi & Produktivitas ]",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260702102027-39-747437/video-urgensi-pemanfaatan-teknologi-ai-demi-efisiensi-produktivitas",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260630115057-39-746789/video-solusi-hashmicro-bantu-industri-perkuat-manajemen-risiko-era-ai",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260622092903-39-744507/video-cetak-sdm-unggul-komdigi-ajak-kampus-bangun-ai-talent-factory",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260622092910-39-744502/video-perkuat-konektivitas-komdigi-bangun-jaringan-lelang-frekuensi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260623130705-39-745017/tantangan-ri-perkuat-ekonomi-digital-lewat-industri-game-e-sport-sp",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260622092902-39-744505/videokomdigi-dorong-hilirisasi-mineral-kritis-demi-kedaulatan-digital",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260622092901-39-744504/videojurus-komdigi-dorong-kemandirian-teknologi-jamin-keamanan-data",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260622092909-39-744501/video-komdigi-jurus-perkuat-akses-digital--peta-jalan-ai-nasional",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260622092906-39-744508/video-ri-gak-cuma-jadi-pengguna-komdigi-dorong-transfer-teknologi-ai",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260617135456-39-743387/video-keunggulan-ri-bersaing-tarik-investasi-pusat-data-era-ai",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/tech/sitemap_web.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/tech/sitemap_web.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 16586,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/tech/20260705170944-37-748173/profesi-gaji-tinggi-terancam-jadi-pengangguran ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/tech/20260705152453-37-748158/jangan-asal-pinjam-kabel-charger-ini-alasannya ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbc",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260705170944-37-748173/profesi-gaji-tinggi-terancam-jadi-pengangguran",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260705152453-37-748158/jangan-asal-pinjam-kabel-charger-ini-alasannya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260705134408-37-748149/kota-kuno-yang-hilang-ditemukan-ungkap-kisah-peradaban-manusia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260705110409-37-748132/sakit-hati-dipecat-eks-pegawai-nekat-hapus-server-senilai-rp128-m",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260705094804-37-748124/ramai-ramai-negara-terapkan-aturan-ri-dari-amerika-hingga-eropa",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260705073447-37-748099/pengganti-freon-sudah-ditemukan-ac-dan-kulkas-bakal-berubah",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260704192940-37-748079/ahli-ipb-salahkan-lampu-led-kunang-kunang-satu-per-satu-hilang",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260704184311-37-748060/aktor-china-jadi-korban-ai-banting-setir-jualan-sayur-di-pasar",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260704165244-37-748049/fenomena-baru-di-korea-aplikasi-belanja-palsu-jadi-pelarian-gen-z",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/tech/20260704155037-37-748044/bukan-main-para-raksasa-korea-mau-tebar-duit-rp3661-t-di-lokasi-ini",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/lifestyle/sitemap_news.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/lifestyle/sitemap_news.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 67603,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/lifestyle/20260705185614-33-748184/studi-ilmiah-soal-kecerdasaan-anak-turun-dari-ibu-atau-ayah ]]></loc>\n\t\t<news:news>\n\t\t\t<news:publication>\n\t\t\t\t<news:name>CNBC Indonesia</news:name>\n\t\t\t\t<news:language>id</news:language>\n\t\t\t",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705185614-33-748184/studi-ilmiah-soal-kecerdasaan-anak-turun-dari-ibu-atau-ayah",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705184201-33-748179/psikolog-ungkap-kesalahan-orang-tua-yang-bikin-anak-susah-diatur",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705155624-33-748161/jangan-salahkan-nasi-ternyata-ini-penyebab-utama-perut-buncit",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705151601-33-748157/daftar-pemain-bola-terkaya-di-piala-dunia-2026-nomor-1-bukan-messi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705135243-33-748151/5-makanan-minuman-yang-diam-diam-bisa-bikin-kolesterol-naik",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705130242-33-748144/bri-hadirkan-promo-kemudahan-transaksi-bri-di-prambanan-jazz-festival",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705115528-33-748135/salmon-minggir-ikan-asal-ri-ini-punya-omega-3-tertinggi-di-dunia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705105920-33-748131/7-waktu-terbaik-minum-air-kelapa-supaya-manfaatnya-maksimal",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705094041-33-748123/berlaku-juli-5-operasi-ini-tak-ditanggung-bpjs-kesehatan",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705081625-34-748113/detik-detik-maroko-tumbangkan-kanada-3-0-tantang-prancis-di-8-besar",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/lifestyle/sitemap_image.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/lifestyle/sitemap_image.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 496326,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/lifestyle/20260705081625-34-748113/detik-detik-maroko-tumbangkan-kanada-3-0-tantang-prancis-di-8-besar ]]></loc>\n\t\t<image:image>\n\t\t\t<image:loc><![CDATA[ https://awsimages.detik.net.id/visual/2026/07/05/soccer-worldcup-can-",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705081625-34-748113/detik-detik-maroko-tumbangkan-kanada-3-0-tantang-prancis-di-8-besar",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705071958-34-748100/potret-prancis-susah-payah-kalahkan-paraguay-1-0-mbappe-cs-ke-8-besar",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260704114219-34-748010/potret-keramaian-madison-square-garden-saat-pernikahan-taylor-swift",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260703102625-34-747750/momen-susah-payah-messi-cs-kalahkan-tanjung-verde",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260703083110-34-747710/cristiano-ronaldo-cetak-gol-portugal-sikat-krosia-lolos-ke-16-besar",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260703070237-34-747686/hajar-austria-3-0-spanyol-tembus-babak-16-besar-piala-dunia-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260702121846-34-747473/jakarta-x-beauty-datang-lagi-pengunjung-antre-serbu-diskon",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260702094612-34-747420/detik-detik-10-pemain-as-hajar-bosnia-herzegovina-2-0",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260702090512-34-747389/comeback-gila-belgia-hajar-senegal-3-2-setelah-tertinggal-0-2",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260702080454-34-747365/harry-kane-the-hurricane-gacor-borong-2-gol-inggris-tembus-16-besar",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/lifestyle/sitemap_video.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/lifestyle/sitemap_video.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 87954,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:video=\"http://www.google.com/schemas/sitemap-video/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/lifestyle/20260703132813-35-747827/pernikahan-taylor-swift-travis-kelce-terbesar-dalam-10-tahun-terakhir ]]></loc>\n\t\t<video:video>\n\t\t\t<video:title><![CDATA[ Pernikahan Taylor Swift-Travis Kelce, Terbesar Dalam 10 Tahun Ter",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260703132813-35-747827/pernikahan-taylor-swift-travis-kelce-terbesar-dalam-10-tahun-terakhir",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260701132651-35-747145/timnas-iran-gagal-di-piala-dunia-kepala-keamanan-as-berjoget-ria",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260701132649-35-747144/timnas-gagal-di-piala-dunia-presiden-korsel-lee-jae-myung-kecewa",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260626160258-35-746036/video-layanan-premium-klinik-estetik-hadapi-persaingan-tren-beauty",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260626130938-35-745967/video-gak-cuma-untuk-berobat-kini-bisnis-klinik-gigi-makin-cemerlang",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260619125453-35-744050/intip-gemasnya-rio-bayi-panda-pertama-ri-hasil-diplomasi-panda-china",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260618131448-35-743716/video-cuan-bisnis-apparel-olahraga-saat-warga-ri-doyan-lari-main-bola",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260612121125-35-742300/video-meksiko-taklukkan-afrika-selatan-2-0-di-piala-dunia-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260601124746-35-739142/juarai-liga-champions-psg-rayakan-kemenangan-bersama-presiden-macron",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260525100300-35-737741/video-persib-raih-juara-liga-indonesia-ke-3-kalinya-secara-beruntun",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/lifestyle/sitemap_web.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/lifestyle/sitemap_web.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 17097,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/lifestyle/20260705185614-33-748184/studi-ilmiah-soal-kecerdasaan-anak-turun-dari-ibu-atau-ayah ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/lifestyle/20260705184201-33-748179/psikolog-ungkap-kesalahan-orang-tua-yang-bikin-anak-susah-diatur ]]></loc>\n\t</url>",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705185614-33-748184/studi-ilmiah-soal-kecerdasaan-anak-turun-dari-ibu-atau-ayah",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705184201-33-748179/psikolog-ungkap-kesalahan-orang-tua-yang-bikin-anak-susah-diatur",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705155624-33-748161/jangan-salahkan-nasi-ternyata-ini-penyebab-utama-perut-buncit",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705151601-33-748157/daftar-pemain-bola-terkaya-di-piala-dunia-2026-nomor-1-bukan-messi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705135243-33-748151/5-makanan-minuman-yang-diam-diam-bisa-bikin-kolesterol-naik",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705130242-33-748144/bri-hadirkan-promo-kemudahan-transaksi-bri-di-prambanan-jazz-festival",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705115528-33-748135/salmon-minggir-ikan-asal-ri-ini-punya-omega-3-tertinggi-di-dunia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705105920-33-748131/7-waktu-terbaik-minum-air-kelapa-supaya-manfaatnya-maksimal",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705094041-33-748123/berlaku-juli-5-operasi-ini-tak-ditanggung-bpjs-kesehatan",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/lifestyle/20260705081625-34-748113/detik-detik-maroko-tumbangkan-kanada-3-0-tantang-prancis-di-8-besar",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/opini/sitemap_news.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/opini/sitemap_news.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 68031,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/opini/20260705184226-14-748180/dedolarisasi-dan-relevansi-bank-bulion-bagi-indonesia ]]></loc>\n\t\t<news:news>\n\t\t\t<news:publication>\n\t\t\t\t<news:name>CNBC Indonesia</news:name>\n\t\t\t\t<news:language>id</news:language>\n\t\t\t</news:pub",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260705184226-14-748180/dedolarisasi-dan-relevansi-bank-bulion-bagi-indonesia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260705183655-14-748178/gaji-dosen-rp26-juta-benarkah-persoalannya-sesederhana-itu",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260705182848-14-748177/universitas-mandiri-mahasiswa-terlindungi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260705182042-14-748176/konsolidasi-iran-pasca-khamenei-dan-negara-keamanan-revolusioner",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260703132201-14-747819/titik-balik-presiden-lula",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260703112111-14-747781/pemerintah-tidak-boleh-hanya-mengandalkan-beauty",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260703101650-14-747748/memantik-kesadaran-berorganisasi-secara-kontekstual",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260702165600-14-747615/ketahanan-listrik-sebagai-pertahanan-semesta-energi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260701172243-14-747276/quesnay-turgot-dan-napoleon",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260701171402-14-747268/era-ai-saatnya-ruang-belajar-berubah-menjadi-ruang-kerja",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/opini/sitemap_web.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/opini/sitemap_web.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 15917,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/opini/20260705184226-14-748180/dedolarisasi-dan-relevansi-bank-bulion-bagi-indonesia ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/opini/20260705183655-14-748178/gaji-dosen-rp26-juta-benarkah-persoalannya-sesederhana-itu ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CD",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260705184226-14-748180/dedolarisasi-dan-relevansi-bank-bulion-bagi-indonesia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260705183655-14-748178/gaji-dosen-rp26-juta-benarkah-persoalannya-sesederhana-itu",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260705182848-14-748177/universitas-mandiri-mahasiswa-terlindungi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260705182042-14-748176/konsolidasi-iran-pasca-khamenei-dan-negara-keamanan-revolusioner",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260703132201-14-747819/titik-balik-presiden-lula",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260703112111-14-747781/pemerintah-tidak-boleh-hanya-mengandalkan-beauty",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260703101650-14-747748/memantik-kesadaran-berorganisasi-secara-kontekstual",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260702165600-14-747615/ketahanan-listrik-sebagai-pertahanan-semesta-energi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260701172243-14-747276/quesnay-turgot-dan-napoleon",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/opini/20260701171402-14-747268/era-ai-saatnya-ruang-belajar-berubah-menjadi-ruang-kerja",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/mymoney/sitemap_news.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/mymoney/sitemap_news.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 63533,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/mymoney/20260703151421-74-747882/video-warga-ri-melek-investasi-cicil-emas-tabungan-emas-kian-laris ]]></loc>\n\t\t<news:news>\n\t\t\t<news:publication>\n\t\t\t\t<news:name>CNBC Indonesia</news:name>\n\t\t\t\t<news:language>id</news:language",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260703151421-74-747882/video-warga-ri-melek-investasi-cicil-emas-tabungan-emas-kian-laris",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702155358-74-747571/video-jurus-leasing-tekan-kredit-bermasalah-era-suku-bunga-tinggi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702145206-74-747551/video-dpr-jawab-keraguan-investor-untuk-berinvestasi-ke-indonesia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702145203-74-747540/video-manufaktur-lesu-dpr-dorong-kepercayaan-investor-asing-masuk-ri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260701135656-74-747155/video-relaksasi-premi-dukungan-lps-ke-bank-terdampak-banjir-sumatra",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260703151310-74-747881/video-pegadaian-andalkan-bisnis-emas-gadai-era-suku-bunga-tinggi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260703134429-72-747851/cara-membuat-surat-perjanjian-utang-piutang-yang-sah-beserta-contohnya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702145204-74-747550/video-dpr-ungkap-daya-tarik-pfii-yang-siap-bersaing-dengan-dubai",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702155359-74-747572/video-bos-leasing-ungkap-efek-harga-bbm-naik--daya-beli-turun",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702145207-74-747538/video-dpr-respons-kenaikan-inflasi-kontraksi-pmi--defisit-dagang-ri",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/mymoney/sitemap_image.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/mymoney/sitemap_image.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 73841,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/mymoney/20241206155843-73-593982/harga-emas-logam-mulia-turun-potret-antusias-warga-beli-emas-antam ]]></loc>\n\t\t<image:image>\n\t\t\t<image:loc><![CDATA[ https://awsimages.detik.net.id/visual/2024/12/06/animo-warga-menginvesta",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 17,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20241206155843-73-593982/harga-emas-logam-mulia-turun-potret-antusias-warga-beli-emas-antam",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20231125164458-73-492020/intip-keseruan-kelas-cuan-kupas-tuntas-tips-trading-forex",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20230630191120-73-450305/sah-instrumen-investasi-ori023-layak-dibeli-semua-kalangan",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20230612112834-73-445088/investasiku-dukung-pelatihan-master-cuan-saham-di-tangerang",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20230504173357-73-434528/pecah-rekor-harga-emas-mencapai-tertinggi-sepanjang-masa",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20230223175521-73-416473/begini-potret-kemeriahan-allo-invest-goes-to-campus-di-uki",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20221205170823-73-393932/geliat-pegadaian-saat-harga-emas-bertahan-rp-1-juta-per-gram",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20221202171010-73-393344/bunda-kabar-gembira-nih-harga-emas-antam-nyaris-rp-1-juta",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20190628161329-73-81446/mengintip-keseruan-seminar-allo-invest-di-telkom-university",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20221128140824-73-391817/bem-ui-berkolaborasi-dengan-investasiku-dan-allo-bank",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/mymoney/sitemap_video.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/mymoney/sitemap_video.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 88700,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:video=\"http://www.google.com/schemas/sitemap-video/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/mymoney/20260703151421-74-747882/video-warga-ri-melek-investasi-cicil-emas-tabungan-emas-kian-laris ]]></loc>\n\t\t<video:video>\n\t\t\t<video:title><![CDATA[ Video: Warga RI Melek Investasi, Cicil Emas & Tabungan Emas Kian Laris",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260703151421-74-747882/video-warga-ri-melek-investasi-cicil-emas-tabungan-emas-kian-laris",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702155358-74-747571/video-jurus-leasing-tekan-kredit-bermasalah-era-suku-bunga-tinggi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702145206-74-747551/video-dpr-jawab-keraguan-investor-untuk-berinvestasi-ke-indonesia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702145203-74-747540/video-manufaktur-lesu-dpr-dorong-kepercayaan-investor-asing-masuk-ri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260701135656-74-747155/video-relaksasi-premi-dukungan-lps-ke-bank-terdampak-banjir-sumatra",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260703151310-74-747881/video-pegadaian-andalkan-bisnis-emas-gadai-era-suku-bunga-tinggi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702145204-74-747550/video-dpr-ungkap-daya-tarik-pfii-yang-siap-bersaing-dengan-dubai",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702155359-74-747572/video-bos-leasing-ungkap-efek-harga-bbm-naik--daya-beli-turun",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702145207-74-747538/video-dpr-respons-kenaikan-inflasi-kontraksi-pmi--defisit-dagang-ri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260701135658-74-747162/video-lps-perbankan-sehat-masyarakat-jangan-khawatir-nabung-di-bank",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/mymoney/sitemap_web.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/mymoney/sitemap_web.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 16965,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/mymoney/20260703151421-74-747882/video-warga-ri-melek-investasi-cicil-emas-tabungan-emas-kian-laris ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/mymoney/20260702155358-74-747571/video-jurus-leasing-tekan-kredit-bermasalah-era-suku-bunga-tinggi ]]></loc>\n\t</",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260703151421-74-747882/video-warga-ri-melek-investasi-cicil-emas-tabungan-emas-kian-laris",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702155358-74-747571/video-jurus-leasing-tekan-kredit-bermasalah-era-suku-bunga-tinggi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702145206-74-747551/video-dpr-jawab-keraguan-investor-untuk-berinvestasi-ke-indonesia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702145203-74-747540/video-manufaktur-lesu-dpr-dorong-kepercayaan-investor-asing-masuk-ri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260701135656-74-747155/video-relaksasi-premi-dukungan-lps-ke-bank-terdampak-banjir-sumatra",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260703151310-74-747881/video-pegadaian-andalkan-bisnis-emas-gadai-era-suku-bunga-tinggi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260703134429-72-747851/cara-membuat-surat-perjanjian-utang-piutang-yang-sah-beserta-contohnya",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702145204-74-747550/video-dpr-ungkap-daya-tarik-pfii-yang-siap-bersaing-dengan-dubai",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702155359-74-747572/video-bos-leasing-ungkap-efek-harga-bbm-naik--daya-beli-turun",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/mymoney/20260702145207-74-747538/video-dpr-respons-kenaikan-inflasi-kontraksi-pmi--defisit-dagang-ri",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/cuap-cuap-cuan/sitemap_news.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/cuap-cuap-cuan/sitemap_news.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 60680,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/cuap-cuap-cuan/20260702131513-110-747500/piala-dar-der-dor-dunia ]]></loc>\n\t\t<news:news>\n\t\t\t<news:publication>\n\t\t\t\t<news:name>CNBC Indonesia</news:name>\n\t\t\t\t<news:language>id</news:language>\n\t\t\t</news:publication>\n\t\t\t<news:p",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260702131513-110-747500/piala-dar-der-dor-dunia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260612104531-89-742259/financial-survival-for-young-generation",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611182832-89-742131/new-wealth-era-market-algorithm-and-money--financial-festival-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611182435-89-742130/glow-up-finansial-mulai-dari-emas--financial-festival-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611182029-89-742128/level-up-finansial-dan-investasi-bareng-livin-by-mandiri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611181531-89-742127/muda-kaya-raya-tua-sejahtera--financial-festival-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611181039-89-742126/entrepreneur-talks-with-chairul-tanjung-hery-gunardi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611180548-89-742122/creative-preneurship-mengelola-finansial-di-balik-industri-kreatif",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611175903-89-742112/kalau-punya-rp10-100-jutahari-ini-akan-ditaruh-di-mana-ft-michael-yeo",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260609164754-110-741472/diam-diam-blora-jadi-kekuatan-pangan-baru-indonesia",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/cuap-cuap-cuan/sitemap_image.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/cuap-cuap-cuan/sitemap_image.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 134,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\" >\n</urlset>\n",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 0,
+      "sample_urls": []
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/cuap-cuap-cuan/sitemap_video.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/cuap-cuap-cuan/sitemap_video.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 84142,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:video=\"http://www.google.com/schemas/sitemap-video/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/cuap-cuap-cuan/20260702131513-110-747500/piala-dar-der-dor-dunia ]]></loc>\n\t\t<video:video>\n\t\t\t<video:title><![CDATA[ Piala \"Dar Der Dor\" Dunia ]]></video:title>\n\t\t\t<video:description><![CDATA[ Piala Dunia seharusnya menjad",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260702131513-110-747500/piala-dar-der-dor-dunia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260612104531-89-742259/financial-survival-for-young-generation",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611182832-89-742131/new-wealth-era-market-algorithm-and-money--financial-festival-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611182435-89-742130/glow-up-finansial-mulai-dari-emas--financial-festival-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611182029-89-742128/level-up-finansial-dan-investasi-bareng-livin-by-mandiri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611181531-89-742127/muda-kaya-raya-tua-sejahtera--financial-festival-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611181039-89-742126/entrepreneur-talks-with-chairul-tanjung-hery-gunardi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611180548-89-742122/creative-preneurship-mengelola-finansial-di-balik-industri-kreatif",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611175903-89-742112/kalau-punya-rp10-100-jutahari-ini-akan-ditaruh-di-mana-ft-michael-yeo",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260609164754-110-741472/diam-diam-blora-jadi-kekuatan-pangan-baru-indonesia",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/cuap-cuap-cuan/sitemap_web.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/cuap-cuap-cuan/sitemap_web.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 17190,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/cuap-cuap-cuan/20260702131513-110-747500/piala-dar-der-dor-dunia ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/cuap-cuap-cuan/20260612104531-89-742259/financial-survival-for-young-generation ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260702131513-110-747500/piala-dar-der-dor-dunia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260612104531-89-742259/financial-survival-for-young-generation",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611182832-89-742131/new-wealth-era-market-algorithm-and-money--financial-festival-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611182435-89-742130/glow-up-finansial-mulai-dari-emas--financial-festival-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611182029-89-742128/level-up-finansial-dan-investasi-bareng-livin-by-mandiri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611181531-89-742127/muda-kaya-raya-tua-sejahtera--financial-festival-2026",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611181039-89-742126/entrepreneur-talks-with-chairul-tanjung-hery-gunardi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611180548-89-742122/creative-preneurship-mengelola-finansial-di-balik-industri-kreatif",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260611175903-89-742112/kalau-punya-rp10-100-jutahari-ini-akan-ditaruh-di-mana-ft-michael-yeo",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/cuap-cuap-cuan/20260609164754-110-741472/diam-diam-blora-jadi-kekuatan-pangan-baru-indonesia",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/research/sitemap_news.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/research/sitemap_news.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 70732,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/research/20260705102739-128-748126/agenda-penting-pekan-depan-sinyal-the-fed-hingga-inflasi-china ]]></loc>\n\t\t<news:news>\n\t\t\t<news:publication>\n\t\t\t\t<news:name>CNBC Indonesia</news:name>\n\t\t\t\t<news:language>id</news:language>\n",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705102739-128-748126/agenda-penting-pekan-depan-sinyal-the-fed-hingga-inflasi-china",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705103843-128-748128/piala-dunia-2026-bikin-bursa-prediksi-pecah-rekor",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705073201-128-748111/panas-dingin-hubungan-ri-as-dari-era-voc-obama-hingga-perang-dagang",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705100220-128-748125/china-ubah-peta-perdagangan-minyak-dunia-timur-tengah-tetap-jadi-raja",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705082746-128-748121/harga-cpo-tertekan-permintaan-india-kebijakan-besar-ri-jadi-peopang",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260704083001-128-748006/bermula-dari-sebatang-pohon-ini-kisah-gila-wall-street-kuasai-dunia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705064914-128-748095/mengapa-ayatollah-ali-khamenei-baru-dimakamkan-setelah-4-bulan-wafat",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705072344-128-748098/harga-emas-pegadaian-galeri-24-ubs-antam-hari-ini-ada-yang-naik",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705064259-128-748093/diam-diam-perak-kembali-bersinar-sudah-siap-gaspol-harga-lagi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260704112916-128-748009/as-berusia-250-tahun-kenapa-dolar-masih-jadi-mata-uang-terkuat-dunia",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/research/sitemap_image.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/research/sitemap_image.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 7235,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/research/20230405104746-129-427501/aksi-pemda-mandiri-sampoerna-umkm-lewat-digitalisasi-di-lps ]]></loc>\n\t\t<image:image>\n\t\t\t<image:loc><![CDATA[ https://awsimages.detik.net.id/visual/2025/08/07/presiden-direktur-hm-sampoer",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 1,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20230405104746-129-427501/aksi-pemda-mandiri-sampoerna-umkm-lewat-digitalisasi-di-lps",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/research/sitemap_video.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/research/sitemap_video.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 15324,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:video=\"http://www.google.com/schemas/sitemap-video/1.1\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/research/20231110134800-130-488060/prabowo-hilirisasi-mutlak-tidak-bisa-ditawar ]]></loc>\n\t\t<video:video>\n\t\t\t<video:title><![CDATA[ Prabowo: Hilirisasi Mutlak, Tidak Bisa Ditawar! ]]></video:title>\n\t\t\t<video:description><!",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 18,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20231110134800-130-488060/prabowo-hilirisasi-mutlak-tidak-bisa-ditawar",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20231110134228-130-488057/prabowo-sindir-rasio-pajak-ri-kalah-dengan-kamboha-vietnam",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20231110132019-130-488050/prabowo-janji-ri-bisa-swasembada-pangan-dalam-3-tahun",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20231110134530-130-488058/prabowo-janji-bantu-warga-miskin-dari-makan-siang-dana-desa",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20231110135021-130-488063/prabowo-janjikan-makan-siang-angkutan-sampai-sekolah-gratis",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20231109204701-130-487879/ganjar-tiga-kelompok-ini-wajib-dilindungi-negara",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20231109172309-130-487800/ini-rencana-ganjar-mengembangkan-digitalisasi-ri",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20231109203813-130-487870/mimpi-ganjar-jika-jadi-presiden-umkm-jadi-pemasok-pemerintah",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20231109180621-130-487809/ganjar-andalkan-3-komoditas-ini-untuk-ri-jika-jadi-presiden",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20231109175631-130-487803/ri-harus-siapkan-rp-1300-t-untuk-energi-masa-depan",
+          "lastmod": ""
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/research/sitemap_web.xml",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/research/sitemap_web.xml",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 17078,
+      "body_preview": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" >\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/research/20260705102739-128-748126/agenda-penting-pekan-depan-sinyal-the-fed-hingga-inflasi-china ]]></loc>\n\t</url>\n\t<url>\n\t\t<loc><![CDATA[ https://www.cnbcindonesia.com/research/20260705103843-128-748128/piala-dunia-2026-bikin-bursa-prediksi-pecah-rekor ]]></loc>\n\t</url>\n\t<url>\n\t\t<l",
+      "error": "",
+      "root_tag": "urlset",
+      "url_count": 100,
+      "sample_urls": [
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705102739-128-748126/agenda-penting-pekan-depan-sinyal-the-fed-hingga-inflasi-china",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705103843-128-748128/piala-dunia-2026-bikin-bursa-prediksi-pecah-rekor",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705073201-128-748111/panas-dingin-hubungan-ri-as-dari-era-voc-obama-hingga-perang-dagang",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705100220-128-748125/china-ubah-peta-perdagangan-minyak-dunia-timur-tengah-tetap-jadi-raja",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705082746-128-748121/harga-cpo-tertekan-permintaan-india-kebijakan-besar-ri-jadi-peopang",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260704083001-128-748006/bermula-dari-sebatang-pohon-ini-kisah-gila-wall-street-kuasai-dunia",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705064914-128-748095/mengapa-ayatollah-ali-khamenei-baru-dimakamkan-setelah-4-bulan-wafat",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705072344-128-748098/harga-emas-pegadaian-galeri-24-ubs-antam-hari-ini-ada-yang-naik",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260705064259-128-748093/diam-diam-perak-kembali-bersinar-sudah-siap-gaspol-harga-lagi",
+          "lastmod": ""
+        },
+        {
+          "loc": "https://www.cnbcindonesia.com/research/20260704112916-128-748009/as-berusia-250-tahun-kenapa-dolar-masih-jadi-mata-uang-terkuat-dunia",
+          "lastmod": ""
+        }
+      ]
+    }
+  ]
+}

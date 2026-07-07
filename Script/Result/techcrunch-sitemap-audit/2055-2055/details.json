@@ -1,0 +1,22 @@
+[
+  {
+    "page": 2055,
+    "status": "OK",
+    "total_entries": 4,
+    "groups": {
+      "tag": 4
+    },
+    "first_samples": [
+      "https://techcrunch.com/tag/real-world/",
+      "https://techcrunch.com/tag/testing/",
+      "https://techcrunch.com/tag/test/",
+      "https://techcrunch.com/tag/technology/"
+    ],
+    "last_samples": [
+      "https://techcrunch.com/tag/real-world/",
+      "https://techcrunch.com/tag/testing/",
+      "https://techcrunch.com/tag/test/",
+      "https://techcrunch.com/tag/technology/"
+    ]
+  }
+]

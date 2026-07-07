@@ -1,0 +1,939 @@
+{
+  "summary": {
+    "audited_articles": 18,
+    "field_consistency": {
+      "canonical_url": {
+        "present_count": 18,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "title_tag": {
+        "present_count": 18,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "og_title": {
+        "present_count": 18,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "twitter_title": {
+        "present_count": 18,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "meta_description": {
+        "present_count": 18,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "published_at_meta": {
+        "present_count": 18,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "json_ld_present": {
+        "present_count": 18,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "news_article_json_ld": {
+        "present_count": 18,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "og_image": {
+        "present_count": 18,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "article_paragraphs_in_initial_html": {
+        "present_count": 18,
+        "missing_count": 0,
+        "all_present": true
+      }
+    }
+  },
+  "details": [
+    {
+      "index": 1,
+      "sitemap_title": "NASA launched an emergency mission to stop the Swift Observatory from crashing to Earth",
+      "sitemap_published_at": "2026-07-04T19:06:27+00:00",
+      "url": "https://www.theverge.com/science/961459/nasa-emergency-save-swift-observatory-katalyst-space-technologies",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/science/961459/nasa-emergency-save-swift-observatory-katalyst-space-technologies",
+        "title_tag": "NASA launched an emergency mission to stop the Swift Observatory from crashing to Earth | The Verge",
+        "og_title": "NASA launched an emergency mission to stop the Swift Observatory from crashing to Earth",
+        "twitter_title": "NASA launched an emergency mission to stop the Swift Observatory from crashing to Earth",
+        "meta_description": "The joint mission by NASA and Katalyst Space Technologies to save the Swift Observatory came together in just nine months.",
+        "published_at_meta": "2026-07-04T19:06:27+00:00",
+        "published_at_json_ld": "2026-07-04T19:06:27+00:00",
+        "headline_json_ld": "NASA launched an emergency mission to stop the Swift Observatory from crashing to Earth",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Testing-Link-Vibration-tests-2_4000x2600.jpg?quality=90&strip=all&crop=0%2C10.723216378839%2C100%2C78.553567242322&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Testing-Link-Vibration-tests-2_4000x2600.jpg?quality=90&strip=all&crop=0,10.723216378839,100,78.553567242322', 'height': '2105', 'width': '4021'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 25,
+        "article_paragraph_count_html_meaningful": 15,
+        "article_paragraph_count_json_ld_raw": 3,
+        "article_paragraph_count_json_ld_meaningful": 3,
+        "article_paragraph_count_raw": 3,
+        "article_paragraph_count_meaningful": 3,
+        "article_paragraph_samples": [
+          "The Swift Observatory was launched in 2004, but recent solar storms have pushed its orbit lower, and it’s in danger of burning up in Earth’s atmosphere as soon as this year. To try and stave off its demise, NASA has enlisted Katalyst Space Technologies. The company’s Link spacecraft launched Friday with the goal of intercepting Swift, which has no propulsion system, and boosting its orbit back to its original position. Right now, Swift is circling at an altitude of 224 miles, and Link is aiming to raise that by about 150 miles.",
+          "Using a three-armed spacecraft to lift a satellite 150 miles higher into orbit is challenging enough, but the speed with which Katalyst pulled the mission together makes it even more impressive. NASA required the company to rush the job because Swift would be too low to save by October. $30 million and nine months later, help is on the way for the $500 million Swift.",
+          "The Neil Gehrels Swift Observatory primarily studies gamma-ray bursts, which have been crucial to understanding the early days of the universe."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 2,
+      "sitemap_title": "White House deletes thousands of web pages about energy conservation as heatwave slams US",
+      "sitemap_published_at": "2026-07-04T16:19:06+00:00",
+      "url": "https://www.theverge.com/policy/961449/white-house-mamdani-heatwave-deletion",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/policy/961449/white-house-mamdani-heatwave-deletion",
+        "title_tag": "White House deletes thousands of web pages about energy conservation as heatwave slams US | The Verge",
+        "og_title": "White House deletes thousands of web pages about energy conservation as heatwave slams US",
+        "twitter_title": "White House deletes thousands of web pages about energy conservation as heatwave slams US",
+        "meta_description": "The White House deleted thousands of pages about energy conservation after Mamdani requested that NYers set their thermostats to 78 degrees.",
+        "published_at_meta": "2026-07-04T16:19:06+00:00",
+        "published_at_json_ld": "2026-07-04T16:19:06+00:00",
+        "headline_json_ld": "White House deletes thousands of web pages about energy conservation as heatwave slams US",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25739860/1998630585.jpg?quality=90&strip=all&crop=0%2C21.573074875549%2C100.51963048499%2C78.946585612932&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25739860/1998630585.jpg?quality=90&strip=all&crop=0,21.573074875549,100.51963048499,78.946585612932', 'height': '4557', 'width': '8705'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 30,
+        "article_paragraph_count_html_meaningful": 19,
+        "article_paragraph_count_json_ld_raw": 6,
+        "article_paragraph_count_json_ld_meaningful": 6,
+        "article_paragraph_count_raw": 6,
+        "article_paragraph_count_meaningful": 6,
+        "article_paragraph_samples": [
+          "The US Department of Energy reportedly deleted about 6,000 pages related to energy conservation as a historic heatwave tears across the country.",
+          "The deletion was suspiciously timed, following Republican outrage over Mayor Zohran Mamdani asking New Yorkers to help reduce strain on the grid by setting their AC to 78 degrees. Republicans like Ted Cruz (who has famously fled severe weather in his home state), Nikki Haley, and Representative Nancy Mace (South Carolina) quickly pounced, framing the request as socialism and an act of war on women in menopause (the Republican Party is notoriously concerned about women’s health).",
+          "Of course, this is pretty standard advice during a heatwave. It was the official stance of the Department of Energy that Americans should set their thermostats between 75 and 78 degrees, and Republican governors in deep red states like Texas have issued the same advice in the past — including current governor Greg Abbott."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 3,
+      "sitemap_title": "Matic’s robot vacuum is getting a $250 price hike in September",
+      "sitemap_published_at": "2026-07-04T16:00:00+00:00",
+      "url": "https://www.theverge.com/gadgets/960753/matic-robot-vacuum-mop-price-increase-cost-buy",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/gadgets/960753/matic-robot-vacuum-mop-price-increase-cost-buy",
+        "title_tag": "Matic’s robot vacuum is getting a $250 price hike in September | The Verge",
+        "og_title": "Matic’s robot vacuum is getting a $250 price hike in September",
+        "twitter_title": "Matic’s robot vacuum is getting a $250 price hike in September",
+        "meta_description": "The Matic will increase to $1,495 on September 9th. Until then, you can pay $250 less on our favorite robot vacuum and get a year supply of replacement bags.",
+        "published_at_meta": "2026-07-04T16:00:00+00:00",
+        "published_at_json_ld": "2026-07-04T16:00:00+00:00",
+        "headline_json_ld": "Matic’s robot vacuum is getting a $250 price hike in September",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/258028_Matic_Robot_Vacuum_JTuohy_0009.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/258028_Matic_Robot_Vacuum_JTuohy_0009.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613', 'height': '1413', 'width': '2700'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 32,
+        "article_paragraph_count_html_meaningful": 20,
+        "article_paragraph_count_json_ld_raw": 6,
+        "article_paragraph_count_json_ld_meaningful": 4,
+        "article_paragraph_count_raw": 6,
+        "article_paragraph_count_meaningful": 4,
+        "article_paragraph_samples": [
+          "The Matic is our favorite robot vacuum by a pretty comfortable margin. If you’ve been thinking about buying one, you may want to plan on doing it sooner than later. The company will raise its price by $250 on September 9th, going from $1,245 to $1,495. Matic told The Verge that the new price reflects its rising costs for memory and other components for the vacuum, which it says are now tenfold.",
+          "Those who buy one directly from the company will get a year’s worth of replacement bags worth $96 at no extra cost. Each refill contains 12 bags, and they ship for free. Additionally, Matic has increased their return policy from 60 days to six months.",
+          "Our reviewer Jennifer Pattison Tuohy praised the Matic’s “human-like navigation,” noting in her review that it got stuck only twice during six months of use. In her cluttered (Jen’s words, not mine), three-story home with pets, thick rugs, and high transitions, it handled difficult layouts with ease while delivering powerful suction and a great self-cleaning roller mop. It’ll continue vacuuming even if its water tank runs dry, and it’s quiet enough to let it run without becoming a distraction if you work from home."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 4,
+      "sitemap_title": "Flatbush Zombies’ Erick the Architect misses his BlackBerry keyboard",
+      "sitemap_published_at": "2026-07-04T15:00:00+00:00",
+      "url": "https://www.theverge.com/entertainment/960958/flatbush-zombies-erick-the-architect-interview",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/entertainment/960958/flatbush-zombies-erick-the-architect-interview",
+        "title_tag": "Flatbush Zombies’ Erick the Architect misses his BlackBerry keyboard | The Verge",
+        "og_title": "Flatbush Zombies’ Erick the Architect misses his BlackBerry keyboard",
+        "twitter_title": "Flatbush Zombies’ Erick the Architect misses his BlackBerry keyboard",
+        "meta_description": "The Flatbush Zombies’ Erick the Architect made a surprise appearance rapping about iPhone apps at WWDC, but he still longs for his BlackBerry keyboard.",
+        "published_at_meta": "2026-07-04T15:00:00+00:00",
+        "published_at_json_ld": "2026-07-04T15:00:00+00:00",
+        "headline_json_ld": "Flatbush Zombies’ Erick the Architect misses his BlackBerry keyboard",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Erick_Press_Photos4063.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C78.534031413613&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Erick_Press_Photos4063.jpeg?quality=90&strip=all&crop=0,0,100,78.534031413613', 'height': '4975', 'width': '9504'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 77,
+        "article_paragraph_count_html_meaningful": 47,
+        "article_paragraph_count_json_ld_raw": 46,
+        "article_paragraph_count_json_ld_meaningful": 30,
+        "article_paragraph_count_raw": 46,
+        "article_paragraph_count_meaningful": 30,
+        "article_paragraph_samples": [
+          "Erick the Architect is a founding member of, and the primary producer for, the legendary Flatbush Zombies. He’s toured the world, performed on Kimmel and Fallon, played Coachella, and collaborated with everyone from Joey Bada$$ and the Rza to James Blake and hardcore punk band Trash Talk. But perhaps the most unexpected collab was with Apple, when Erick popped up following Tim Cook’s final WWDC presentation to rap about apps. That was just a precursor to him dropping his new disco and reggae-tinged single, “No Doubt (I’m In Love).”",
+          "The new track, produced by Yeti Beats and Federico Vindver, is definitely a shift in tone from the darker, grittier, more boom-bap-grounded sounds Erick is known for. But that’s part of what makes it so compelling. Erick is still looking to experiment and expand his palette this deep into his career. That sense of adventure doesn’t stop him from getting a bit nostalgic for physical phone keyboards and the GameCube, though. It also turns out that Erick was one of just a handful of unfortunate souls who spent their hard-earned money on the Nokia N-Gage.",
+          "What is the first app you install on a new phone or computer?"
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 5,
+      "sitemap_title": "Hey number pad lovers, this is a keyboard we can finally agree on",
+      "sitemap_published_at": "2026-07-04T14:00:00+00:00",
+      "url": "https://www.theverge.com/tech/960837/epomaker-rt98-mechanical-keyboard-modular-numpad-review",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/960837/epomaker-rt98-mechanical-keyboard-modular-numpad-review",
+        "title_tag": "Hey number pad lovers, this is a keyboard we can finally agree on | The Verge",
+        "og_title": "Hey number pad lovers, this is a keyboard we can finally agree on",
+        "twitter_title": "Hey number pad lovers, this is a keyboard we can finally agree on",
+        "meta_description": "Epomaker RT98 review: a gasket mounted mechanical keyboard with retro stylings, nice typing feel, creamy sound, and a number pad you can move to either side.",
+        "published_at_meta": "2026-07-04T14:00:00+00:00",
+        "published_at_json_ld": "2026-07-04T14:00:00+00:00",
+        "headline_json_ld": "Hey number pad lovers, this is a keyboard we can finally agree on",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268621_Epomaker_RT98_mechanical_keyboard_review_ADiBenedetto_0049.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268621_Epomaker_RT98_mechanical_keyboard_review_ADiBenedetto_0049.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613', 'height': '1068', 'width': '2040'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 43,
+        "article_paragraph_count_html_meaningful": 31,
+        "article_paragraph_count_json_ld_raw": 69,
+        "article_paragraph_count_json_ld_meaningful": 15,
+        "article_paragraph_count_raw": 69,
+        "article_paragraph_count_meaningful": 15,
+        "article_paragraph_samples": [
+          "I know a vocal group of people who swear by the number pad on their keyboard. And yet, for years I haven’t cared about using one — until I put my hands on the Epomaker RT98. It’s a mechanical keyboard with a charming retro aesthetic, a fun CRT-like screen, VIA compatibility, a nice typing feel, and most importantly, a modular number pad that can be moved to either side. It’s a clever compromise in a budget friendly-ish board, allowing you to further customize your setup without losing the functionality of the coveted “tenkey.”",
+          "But like many mechanical keyboards out there, it’s got some unique quirks and tradeoffs.",
+          "The RT98 is Epomaker’s most recently crowdfunded mechanical keyboard, costing $119 for a prebuilt model configured with either the brand’s own Creamy Jade linear switches or Sea Salt Silent V2 linears. You can also choose to have your number pad on the right or the left when it ships to you, but being modular, this is something you can change on your own."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 6,
+      "sitemap_title": "The square-ish phone that I wanted to love",
+      "sitemap_published_at": "2026-07-04T13:00:00+00:00",
+      "url": "https://www.theverge.com/tech/960509/ikko-mindone-pro-hands-on",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/960509/ikko-mindone-pro-hands-on",
+        "title_tag": "The square-ish phone that I wanted to love | The Verge",
+        "og_title": "The square-ish phone that I wanted to love",
+        "twitter_title": "The square-ish phone that I wanted to love",
+        "meta_description": "The Ikko MindOne Pro is a unique concept for a small phone, but it’s let down by poor battery and camera performance.",
+        "published_at_meta": "2026-07-04T13:00:00+00:00",
+        "published_at_json_ld": "2026-07-04T13:00:00+00:00",
+        "headline_json_ld": "The square-ish phone that I wanted to love",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268620_ikko_MindOne_Pro_AJohnson_0003.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268620_ikko_MindOne_Pro_AJohnson_0003.jpg?quality=90&strip=all&crop=0,10.723165084465,100,78.55366983107', 'height': '1047', 'width': '2000'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 46,
+        "article_paragraph_count_html_meaningful": 31,
+        "article_paragraph_count_json_ld_raw": 26,
+        "article_paragraph_count_json_ld_meaningful": 17,
+        "article_paragraph_count_raw": 26,
+        "article_paragraph_count_meaningful": 17,
+        "article_paragraph_samples": [
+          "The Ikko MindOne Pro is delightfully small.",
+          "I keep calling it a square phone, which isn’t quite right; the screen is square, but the phone itself is slightly rectangular. The camera flips up so you can use it for selfies — you can even open it partway to use as a stand or a kind of PopSocket. There’s a Clicks-style keyboard accessory that also adds a magnetic ring and a headphone jack. I tried so hard to like it, but this phone is a miss no matter how you look at it.",
+          "I used it like a normal phone. I downloaded a minimalist launcher and tried using it as kind of a dumb phone. I put the keyboard case on. I took the keyboard case off. Nothing feels quite right."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 7,
+      "sitemap_title": "The fanfiction community is at war with AI — and itself",
+      "sitemap_published_at": "2026-07-04T12:00:00+00:00",
+      "url": "https://www.theverge.com/tech/960854/ai-fanfiction-ao3-claude-detector",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/960854/ai-fanfiction-ao3-claude-detector",
+        "title_tag": "The fanfiction community is at war with AI — and itself | The Verge",
+        "og_title": "The fanfiction community is at war with AI — and itself",
+        "twitter_title": "The fanfiction community is at war with AI — and itself",
+        "meta_description": "A new fanworks movement has kicked off, with the aim to root out authors using generative AI.",
+        "published_at_meta": "2026-07-04T12:00:00+00:00",
+        "published_at_json_ld": "2026-07-04T12:00:00+00:00",
+        "headline_json_ld": "The fanfiction community is at war with AI — and itself",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/AI_Hands_A_Bernis_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/AI_Hands_A_Bernis_02.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613', 'height': '1068', 'width': '2040'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 56,
+        "article_paragraph_count_html_meaningful": 37,
+        "article_paragraph_count_json_ld_raw": 16,
+        "article_paragraph_count_json_ld_meaningful": 16,
+        "article_paragraph_count_raw": 16,
+        "article_paragraph_count_meaningful": 16,
+        "article_paragraph_samples": [
+          "Over the past week, a new fanworks movement has kicked off, with the aim to root out authors using generative AI. But the detection methods being implemented are questionable, and any fanfic writer could be caught in the crossfire.",
+          "Broad distaste around the use of Claude, ChatGPT, and other AI tools has long been a thing in creative communities, including the world of fanfiction. Readers and writers have passed around tips for spotting supposedly AI-generated works, citing anything from em dashes to the broad concept of purple prose. But on June 29th, an anonymous X account called @heatedrivalryai promised a seemingly more reliable solution. It posted a skin — similar to an extension — for the popular fanfic repository Archive of Our Own (AO3) that would purportedly identify coding artifacts left behind by Anthropic’s Claude bot.",
+          "“When a Claude-generated response is pasted directly into AO3 from Claude, the text is wrapped by a Claude-injected code ‘font-claude-response-body,’” said the @heatedrivalryai account. “Its presence indicates the use of Claude definitively.” When a user visits a page (like a work of fanfic) with this code, the skin turns the entire background red."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 8,
+      "sitemap_title": "Qi fan fan",
+      "sitemap_published_at": "2026-07-04T07:00:00+00:00",
+      "url": "https://www.theverge.com/tech/961332/qi-active-cooling-really-works",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/961332/qi-active-cooling-really-works",
+        "title_tag": "Qi fan fan | The Verge",
+        "og_title": "Qi fan fan",
+        "twitter_title": "Qi fan fan",
+        "meta_description": "Active cooling really works as demonstrated on a Kuxiu D5  Qi2.2 charging dock. Useful at Qi 25W, it’ll likely be required for QI 50W.",
+        "published_at_meta": "2026-07-04T07:00:00+00:00",
+        "published_at_json_ld": "2026-07-04T07:00:00+00:00",
+        "headline_json_ld": "Qi fan fan",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/IMG20260703155425.jpeg?quality=90&strip=all&crop=0%2C28.891819371728%2C100%2C69.808027923211&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/IMG20260703155425.jpeg?quality=90&strip=all&crop=0,28.891819371728,100,69.808027923211', 'height': '2144', 'width': '4096'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 46,
+        "article_paragraph_count_html_meaningful": 31,
+        "article_paragraph_count_json_ld_raw": 26,
+        "article_paragraph_count_json_ld_meaningful": 13,
+        "article_paragraph_count_raw": 26,
+        "article_paragraph_count_meaningful": 13,
+        "article_paragraph_samples": [
+          "Despite my initial skepticism, I’m now sold on wireless Qi chargers that add integrated fans to keep your phone cool while charging. I figured they’d be too loud, or too weak, or too gimmicky, but I’m a convert after spending a week with the new $59.99 Kuxiu D5 Qi2.2 charging dock. Its active cooling system has kept my phone from heating up, unlike every other Qi charger I’ve tried. Good thing, given my own history with an overheating phone.",
+          "Last year I fried the logic board on my titanium iPhone 15 Pro. I was on a sweltering train and trying to edit a 4K video on my phone, which was charging from a magnetically attached Qi power bank. Oof, my iPhone is getting really hot, I thought, just as the screen went forever blank. The repair bill was €660.33 (over $750), for which I paid nothing because it was just inside the two-year warranty. Apple’s “genius” wouldn’t say if the phone overheated, but I’m not keen to tempt fate twice.",
+          "Heat is the enemy of batteries. High temperatures accelerate the chemical degradation of lithium-ion cells, permanently reducing how much charge they can hold over time. The electromagnetic induction employed by Qi chargers is inherently inefficient, producing far more heat than transferring electricity through a cable plugged into your phone. That heat can cause phones to throttle the wireless charging speed in order to protect the battery."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 9,
+      "sitemap_title": "Amazon updated 2023’s Fire HD 10 tablet with 4GB of RAM",
+      "sitemap_published_at": "2026-07-03T17:33:55+00:00",
+      "url": "https://www.theverge.com/tech/961387/amazon-2023-fire-hd-10-tablet-4gb-update",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/961387/amazon-2023-fire-hd-10-tablet-4gb-update",
+        "title_tag": "Amazon updated 2023’s Fire HD 10 tablet with 4GB of RAM | The Verge",
+        "og_title": "Amazon updated 2023’s Fire HD 10 tablet with 4GB of RAM",
+        "twitter_title": "Amazon updated 2023’s Fire HD 10 tablet with 4GB of RAM",
+        "meta_description": "The 32GB model is now available with a bump from 3GB to 4GB of RAM with a small price increase.",
+        "published_at_meta": "2026-07-03T17:33:55+00:00",
+        "published_at_json_ld": "2026-07-03T17:33:55+00:00",
+        "headline_json_ld": "Amazon updated 2023’s Fire HD 10 tablet with 4GB of RAM",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/amazonfirehd.jpg?quality=90&strip=all&crop=0%2C10.704591657108%2C100%2C78.590816685784&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/amazonfirehd.jpg?quality=90&strip=all&crop=0,10.704591657108,100,78.590816685784', 'height': '724', 'width': '1384'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 28,
+        "article_paragraph_count_html_meaningful": 17,
+        "article_paragraph_count_json_ld_raw": 3,
+        "article_paragraph_count_json_ld_meaningful": 3,
+        "article_paragraph_count_raw": 3,
+        "article_paragraph_count_meaningful": 3,
+        "article_paragraph_samples": [
+          "The Fire HD 8 that launched in 2024 was the last new addition to Amazon’s budget-minded tablet lineup, but the company has quietly updated the Fire HD 10 that debuted the year before. In 2023 it was offered with multiple storage configurations that each came with 3GB of RAM, but the 32GB version now ships with 4GB of RAM, and a small price bump from $139.99 to $154.99.",
+          "The Fire HD 10 with 64GB of storage still only comes with 3GB of RAM and the other specs for both tablets remain the same, including a 10.1-inch, 1,920 x 1,200 display, a 2GHz eight-core processor, a 13-hour battery, and expandable storage through a microSD card. The refreshed version is also only available for purchase with lock screen ads, but those can be removed after the fact by paying a one-time fee. If you’ve been eyeing this tablet but don’t want to pay a $15 premium for it, Amazon still sells the original 3GB/32GB model for $139.99, but stock may sell out.",
+          "Amazon hasn’t divulged the reason for the update, but the RAM crisis caused by a boom in data center construction for AI is affecting the availability of memory chips. Valve’s Steam Machine uses a single 16GB stick of RAM instead of the pair of 8GB sticks that was originally announced as an option. As AFTVnews points out, Amazon could also be having trouble sourcing the hardware these tablets originally used."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 10,
+      "sitemap_title": "While you’re watching the World Cup, the feds may be watching you",
+      "sitemap_published_at": "2026-07-03T15:00:00+00:00",
+      "url": "https://www.theverge.com/policy/961004/world-cup-america-250-surveillance-drones-cameras",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/policy/961004/world-cup-america-250-surveillance-drones-cameras",
+        "title_tag": "While you’re watching the World Cup, the feds may be watching you | The Verge",
+        "og_title": "While you’re watching the World Cup, the feds may be watching you",
+        "twitter_title": "While you’re watching the World Cup, the feds may be watching you",
+        "meta_description": "In the run-up to the World Cup and America250, local and federal law enforcement agencies are stocking up on drones and AI-equipped cameras.",
+        "published_at_meta": "2026-07-03T15:00:00+00:00",
+        "published_at_json_ld": "2026-07-03T15:00:00+00:00",
+        "headline_json_ld": "While you’re watching the World Cup, the feds may be watching you",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS525_MASS_SURVEILLANCE6.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS525_MASS_SURVEILLANCE6.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613', 'height': '1068', 'width': '2040'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 57,
+        "article_paragraph_count_html_meaningful": 42,
+        "article_paragraph_count_json_ld_raw": 24,
+        "article_paragraph_count_json_ld_meaningful": 24,
+        "article_paragraph_count_raw": 24,
+        "article_paragraph_count_meaningful": 24,
+        "article_paragraph_samples": [
+          "It’s a big year for America. It’s the semiquincentennial, otherwise known as America250, and the United States is cohosting the World Cup. But spectators at these events — and the millions of people who live in the cities hosting them — may not realize that they, too, are being watched.",
+          "From Kansas City to New York, the US cities hosting the World Cup have been ramping up their surveillance capabilities in the months leading up to the tournament. Security measures are at an all-time high in Washington, DC, which isn’t hosting the World Cup, but is home to a series of spectacles this summer. The Fourth of July festivities in the nation’s capital will have an unprecedented level of surveillance. Law enforcement agencies say they can’t take any risks during these once-in-a-lifetime events — but privacy advocates warn that some of this surveillance won’t be limited to this summer’s celebrations.",
+          "Both the Fourth of July fireworks on the National Mall and the July 19th World Cup final in New Jersey have been designated National Special Security Events (NSSE) by the Department of Homeland Security, the most stringent security designation the agency gives. This isn’t unusual for major sporting events — the Super Bowl is always given an NSSE designation — but it’s a first for the Fourth of July. The UFC fight at the White House in June was also an NSSE, as was the official UFC watch party on the Ellipse."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 11,
+      "sitemap_title": "This slim camera has a transparent LCD screen for a viewfinder",
+      "sitemap_published_at": "2026-07-03T14:51:38+00:00",
+      "url": "https://www.theverge.com/tech/961362/godox-c100-digital-camera-transparent-lcd-screen",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/961362/godox-c100-digital-camera-transparent-lcd-screen",
+        "title_tag": "This slim camera has a transparent LCD screen for a viewfinder | The Verge",
+        "og_title": "This slim camera has a transparent LCD screen for a viewfinder",
+        "twitter_title": "This slim camera has a transparent LCD screen for a viewfinder",
+        "meta_description": "﻿The Godox C100 skips a color preview screen for a multi-function viewfinder that can double as a light meter.",
+        "published_at_meta": "2026-07-03T14:51:38+00:00",
+        "published_at_json_ld": "2026-07-03T14:51:38+00:00",
+        "headline_json_ld": "This slim camera has a transparent LCD screen for a viewfinder",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/godox1.jpg?quality=90&strip=all&crop=0%2C10.742615643625%2C100%2C78.514768712751&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/godox1.jpg?quality=90&strip=all&crop=0,10.742615643625,100,78.514768712751', 'height': '1067', 'width': '2038'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 27,
+        "article_paragraph_count_html_meaningful": 16,
+        "article_paragraph_count_json_ld_raw": 5,
+        "article_paragraph_count_json_ld_meaningful": 5,
+        "article_paragraph_count_raw": 5,
+        "article_paragraph_count_meaningful": 5,
+        "article_paragraph_samples": [
+          "Despite the fact that smartphones have become impressively capable shooters, standalone point-and-shoot cameras are enjoying a renaissance. The tiny Kodak Charmera is still wildly popular, while influencers are scrambling to find aging Canon cameras on eBay. Godox, a company best known for its photography lighting products, is the latest to join the simple camera craze, but its new C100 stands out from the crowd by skipping a color preview screen for a transparent LCD that doubles as an optical viewfinder.",
+          "Although the C100 product page on Godox’s website is thin on technical details, including its sensor resolution and video capabilities, it shows off the camera’s viewfinder, which can display information like battery life and shooting settings. The device can even function as a light meter, measuring the brightness of what you’re framing and suggesting exposure settings that can be used on another camera.",
+          "[Image: The C100 can double as a light meter providing exposure settings you can dial into another camera. https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/godox2.jpg?quality=90&strip=all]"
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 12,
+      "sitemap_title": "I finally got my Trump phone",
+      "sitemap_published_at": "2026-07-03T14:41:11+00:00",
+      "url": "https://www.theverge.com/tech/961297/trump-mobile-t1-phone-first-impressions",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/961297/trump-mobile-t1-phone-first-impressions",
+        "title_tag": "I finally got my Trump phone | The Verge",
+        "og_title": "I finally got my Trump phone",
+        "twitter_title": "I finally got my Trump phone",
+        "meta_description": "It’s gold, tacky, and had a tiny scratch straight out of the box.",
+        "published_at_meta": "2026-07-03T14:41:11+00:00",
+        "published_at_json_ld": "2026-07-03T14:41:11+00:00",
+        "headline_json_ld": "I finally got my Trump phone",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/trump-mobile-t1-phone-first-impressions-09.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/trump-mobile-t1-phone-first-impressions-09.jpg?quality=90&strip=all&crop=0,10.741906587151,100,78.516186825698', 'height': '1151', 'width': '2200'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 41,
+        "article_paragraph_count_html_meaningful": 26,
+        "article_paragraph_count_json_ld_raw": 17,
+        "article_paragraph_count_json_ld_meaningful": 9,
+        "article_paragraph_count_raw": 17,
+        "article_paragraph_count_meaningful": 9,
+        "article_paragraph_samples": [
+          "Where’s the Trump phone? We’re going to keep talking about it every week. One year on, our phones have finally arrived.",
+          "12 months, 16 days, 21 hours, and 54 minutes after I first heard about Trump Mobile’s T1 Phone 8002 (gold version), I’m finally holding one in my own hands.",
+          "That’s right, The Verge’s Trump phones have arrived. And yes, I do mean phones – we have three of them: We ordered two, paid for two, and received three, all of which were sent to the wrong address. You can’t beat service like that."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 13,
+      "sitemap_title": "Hydration isn’t complicated: Just drink water",
+      "sitemap_published_at": "2026-07-03T14:00:00+00:00",
+      "url": "https://www.theverge.com/column/960832/optimizer-hydration-electrolytes-health-heat-wave",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/column/960832/optimizer-hydration-electrolytes-health-heat-wave",
+        "title_tag": "Hydration isn’t complicated: Just drink water | The Verge",
+        "og_title": "Hydration isn’t complicated: Just drink water",
+        "twitter_title": "Hydration isn’t complicated: Just drink water",
+        "meta_description": "In this week’s Optimizer, we look at hydration myths perpetuated by the wellness wild west — and why plain water is good enough in most cases.",
+        "published_at_meta": "2026-07-03T14:00:00+00:00",
+        "published_at_json_ld": "2026-07-03T14:00:00+00:00",
+        "headline_json_ld": "Hydration isn’t complicated: Just drink water",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/gettyimages-2283910763.jpg?quality=90&strip=all&crop=0%2C10.133864505888%2C100%2C79.732270988223&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/gettyimages-2283910763.jpg?quality=90&strip=all&crop=0,10.133864505888,100,79.732270988223', 'height': '2961', 'width': '5656'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 42,
+        "article_paragraph_count_html_meaningful": 31,
+        "article_paragraph_count_json_ld_raw": 20,
+        "article_paragraph_count_json_ld_meaningful": 20,
+        "article_paragraph_count_raw": 20,
+        "article_paragraph_count_meaningful": 20,
+        "article_paragraph_samples": [
+          "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they’re going to change your life. Opt in for Optimizer here.",
+          "Europe is melting, the eastern US is currently trapped in a “heat dome,” the Midwest has the corn sweats to look forward to, and if you’ve never felt the oppressive, sticky misery of monsoon season in Asia — consider yourself blessed. But as folks duke it out on social media about who has it hotter (and whether air conditioning is ethical), it’s time to address a nonnegotiable truth of surviving summer: hydration.",
+          "Surely, staying hydrated isn’t a controversial topic. Something as simple as drinking water can’t possibly be twisted by the wellness wild west. But alas, a recent TikTok search proved me wrong. “Sometimes water alone just isn’t enough,” an influencer named Grace, a “holistic nutritionist,” says in a partnership video with Liquid IV. She mixes a packet in, stirring with an aesthetic glass straw while spitting general truths about why electrolytes are important. “It’s about what your body does with the water that matters.”"
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 14,
+      "sitemap_title": "Anthropic wants to develop its own drugs",
+      "sitemap_published_at": "2026-07-03T13:56:52+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/961311/anthropic-claude-science-ai-drug-development",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/961311/anthropic-claude-science-ai-drug-development",
+        "title_tag": "Anthropic wants to develop its own drugs | The Verge",
+        "og_title": "Anthropic wants to develop its own drugs",
+        "twitter_title": "Anthropic wants to develop its own drugs",
+        "meta_description": "The AI drug boom has a long way to go before reaching patients.",
+        "published_at_meta": "2026-07-03T13:56:52+00:00",
+        "published_at_json_ld": "2026-07-03T13:56:52+00:00",
+        "headline_json_ld": "Anthropic wants to develop its own drugs",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/STKB364_CLAUDE_2_A_3800fc-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/STKB364_CLAUDE_2_A_3800fc-1.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613', 'height': '1068', 'width': '2040'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 39,
+        "article_paragraph_count_html_meaningful": 27,
+        "article_paragraph_count_json_ld_raw": 10,
+        "article_paragraph_count_json_ld_meaningful": 10,
+        "article_paragraph_count_raw": 10,
+        "article_paragraph_count_meaningful": 10,
+        "article_paragraph_samples": [
+          "At the event “The Briefing: AI for Science” earlier this week, Anthropic announced Claude Science, a new “AI workbench for scientists” that pulls fragmented tools and datasets into one environment, and generates figures and visuals. Anthropic, already dominating the industry with its popular coding tools and powerful AI models, framed the launch around what it says is AI’s potential to “dramatically accelerate the pace of scientific discovery and the development of healthcare interventions,” and touted a long list of biotech and pharma customers already using Claude.",
+          "Anthropic also went a step further, saying it would develop drugs of its own. Head of life sciences Eric Kauderer-Abrams said the company will focus on discovering treatments for “neglected” diseases.",
+          "AI companies have been eager to court science and pharma customers — OpenAI, Amazon, Google, and others have their own life sciences tools and platforms. But Anthropic’s planned move is one of the most direct public attempts by a major frontier AI company to actually develop drugs itself. It puts it in the unusual position of selling software to other, potentially competing drugmakers. Anthropic joins a broader race that includes AI-first drug companies like Insilico, Google DeepMind spinout Isomorphic Labs, biotech startups, and Big Pharma companies building or buying AI tools of their own."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 15,
+      "sitemap_title": "Jon Prosser responds to Apple lawsuit by blaming the other guy",
+      "sitemap_published_at": "2026-07-03T13:12:35+00:00",
+      "url": "https://www.theverge.com/tech/961285/jon-prosser-apple-lawsuit-response-ios-leak",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/961285/jon-prosser-apple-lawsuit-response-ios-leak",
+        "title_tag": "Jon Prosser responds to Apple lawsuit by blaming the other guy | The Verge",
+        "og_title": "Jon Prosser responds to Apple lawsuit by blaming the other guy",
+        "twitter_title": "Jon Prosser responds to Apple lawsuit by blaming the other guy",
+        "meta_description": "YouTuber Jon Prosser has finally filed a formal response to Apple’s lawsuit made against him and another defendant over allegedly stealing iOS secrets.",
+        "published_at_meta": "2026-07-03T13:12:35+00:00",
+        "published_at_json_ld": "2026-07-03T13:12:35+00:00",
+        "headline_json_ld": "Jon Prosser responds to Apple lawsuit by blaming the other guy",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/videoframe_44382.png?quality=90&strip=all&crop=2.25%2C0%2C95.5%2C100&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/videoframe_44382.png?quality=90&strip=all&crop=2.25,0,95.5,100', 'height': '1280', 'width': '2444'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 28,
+        "article_paragraph_count_html_meaningful": 18,
+        "article_paragraph_count_json_ld_raw": 16,
+        "article_paragraph_count_json_ld_meaningful": 16,
+        "article_paragraph_count_raw": 16,
+        "article_paragraph_count_meaningful": 16,
+        "article_paragraph_samples": [
+          "YouTuber Jon Prosser has finally filed a formal response to Apple’s lawsuit made against him and another defendant over allegedly stealing iOS secrets. In his response, Prosser denied that he “planned or participated in any conspiracy or coordinated scheme” for the “purpose of injuring Apple.” However, Prosser admitted to recording a FaceTime call showing unreleased iOS software and sharing revenue from his YouTube videos about the leaks with the person who showed him the information. Prosser also argued that the other defendant “is completely responsible” for the alleged disclosure of trade secrets.",
+          "Last July, Apple claimed in its lawsuit that Prosser and Michael Ramacciotti had a “coordinated scheme to break into an Apple development iPhone, steal Apple’s trade secrets, and profit from the theft.” Ramacciotti, Apple alleged, showed Prosser information about iOS from a development iPhone belonging to an Apple employee, Ethan Lipnik, in a FaceTime call. Over the course of a few months in 2025, Prosser hosted three videos on his Front Page Tech YouTube channel detailing an unannounced iOS 19 with elements resembling the Liquid Glass interface that Apple would go on to demonstrate at WWDC as part of its renamed iOS 26 operating system.",
+          "I’ve pulled out some notable pieces from Prosser’s response."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 16,
+      "sitemap_title": "The Verge’s annual summer ‘in’ and ‘out’ list",
+      "sitemap_published_at": "2026-07-03T13:00:00+00:00",
+      "url": "https://www.theverge.com/entertainment/960665/the-verge-2026-summer-in-out-list",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/entertainment/960665/the-verge-2026-summer-in-out-list",
+        "title_tag": "The Verge’s annual summer ‘in’ and ‘out’ list | The Verge",
+        "og_title": "The Verge’s summer “in” and “out” list",
+        "twitter_title": "The Verge’s summer “in” and “out” list",
+        "meta_description": "Each summer, The Verge puts together an “in” and “out” list, taking stock of all the many trends to make a call on what’s hot and what’s not.",
+        "published_at_meta": "2026-07-03T13:00:00+00:00",
+        "published_at_json_ld": "2026-07-03T13:00:00+00:00",
+        "headline_json_ld": "The Verge’s annual summer ‘in’ and ‘out’ list",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268616_THE_VERGE_SUMMER_IN___OUT_LIST_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268616_THE_VERGE_SUMMER_IN___OUT_LIST_CVirginia.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613', 'height': '1068', 'width': '2040'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 39,
+        "article_paragraph_count_html_meaningful": 21,
+        "article_paragraph_count_json_ld_raw": 12,
+        "article_paragraph_count_json_ld_meaningful": 1,
+        "article_paragraph_count_raw": 12,
+        "article_paragraph_count_meaningful": 1,
+        "article_paragraph_samples": [
+          "In the AI slop-loaded, algorithm-powered modern reality, trends come and go — and the tech industry is no different. For the last few years, The Verge staff has compiled a selection of things that are IN for summer and OUT for summer — and each time there are some strong feelings. (Here are the last two years’ predictions.) Let’s do it again!"
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 17,
+      "sitemap_title": "Apple TV is hitting its stride",
+      "sitemap_published_at": "2026-07-03T12:00:00+00:00",
+      "url": "https://www.theverge.com/entertainment/960985/apple-tv-hits-2026",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/entertainment/960985/apple-tv-hits-2026",
+        "title_tag": "Apple TV is hitting its stride | The Verge",
+        "og_title": "Apple TV is hitting its stride",
+        "twitter_title": "Apple TV is hitting its stride",
+        "meta_description": "With shows like Widow’s Bay, Silo, Cape Fear, and Maximum Pleasure Guaranteed, Apple TV is having a very strong year for streaming television.",
+        "published_at_meta": "2026-07-03T12:00:00+00:00",
+        "published_at_json_ld": "2026-07-03T12:00:00+00:00",
+        "headline_json_ld": "Apple TV is hitting its stride",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Maximum_Pleasure_Guaranteed_Photo_010904.jpg?quality=90&strip=all&crop=0%2C1.5782465272524%2C100%2C96.843506945495&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Maximum_Pleasure_Guaranteed_Photo_010904.jpg?quality=90&strip=all&crop=0,1.5782465272524,100,96.843506945495', 'height': '2010', 'width': '3840'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 37,
+        "article_paragraph_count_html_meaningful": 23,
+        "article_paragraph_count_json_ld_raw": 8,
+        "article_paragraph_count_json_ld_meaningful": 7,
+        "article_paragraph_count_raw": 8,
+        "article_paragraph_count_meaningful": 7,
+        "article_paragraph_samples": [
+          "Since its inception, Apple TV, née Apple TV Plus, has built a reputation on quality over quantity. It has far fewer shows and movies than the likes of Netflix or Disney Plus, but generally speaking, the projects it does put out are quite good. It’s a strategy that has brought comparisons to the HBO of old, and 2026 has featured a particularly strong mix of new hits and returning favorites. It took a few years, but Apple TV seems to be finally hitting its stride.",
+          "In terms of brand-new series, this year’s offerings have been fairly spread out across genres. Leading the way has been the delightful Widow’s Bay, which skillfully manages the difficult task of being scary and hilarious at the same time. Joining it have been Margo’s Got Money Troubles and Maximum Pleasure Guaranteed, which explore stories about single mothers and sex workers from very different perspectives, and a splashy and frequently unhinged remake of Cape Fear led by stars like Amy Adams, Javier Bardem, and Juliette Lewis.",
+          "That’s a pretty solid lineup on its own. But what has really helped flesh out Apple TV’s offerings is that those shows are coming out alongside the continuation of existing properties, many of which have been chugging along for several years. The last few weeks have included new seasons of the sci-fi detective series Sugar, the postapocalyptic thriller Silo, and Star City, a spinoff of the long-running alternate history series For All Mankind."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 18,
+      "sitemap_title": "A behind-the-scenes look at Midjourney’s medical scanner leaves many questions unanswered",
+      "sitemap_published_at": "2026-07-03T11:49:10+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/961265/midjourney-medical-ultrasound-scanner-behind-the-scenes-video",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/961265/midjourney-medical-ultrasound-scanner-behind-the-scenes-video",
+        "title_tag": "A behind-the-scenes look at Midjourney’s medical scanner leaves many questions unanswered | The Verge",
+        "og_title": "A behind-the-scenes look at Midjourney’s medical scanner leaves many questions unanswered",
+        "twitter_title": "A behind-the-scenes look at Midjourney’s medical scanner leaves many questions unanswered",
+        "meta_description": "A new video shows off Midjourney’s hardware, but offers little evidence to support the company’s ambition to transform medicine.",
+        "published_at_meta": "2026-07-03T11:49:10+00:00",
+        "published_at_json_ld": "2026-07-03T11:49:10+00:00",
+        "headline_json_ld": "A behind-the-scenes look at Midjourney’s medical scanner leaves many questions unanswered",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ultrasound_phantom_segmentation-b254a71d083eb5c9.png?quality=90&strip=all&crop=28.441715022566,0,70.316569954868,100",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ultrasound_phantom_segmentation-b254a71d083eb5c9.png?quality=90&strip=all&crop=28.441715022566,0,70.316569954868,100', 'height': '571', 'width': '1090'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 29,
+        "article_paragraph_count_html_meaningful": 18,
+        "article_paragraph_count_json_ld_raw": 5,
+        "article_paragraph_count_json_ld_meaningful": 5,
+        "article_paragraph_count_raw": 5,
+        "article_paragraph_count_meaningful": 5,
+        "article_paragraph_samples": [
+          "Midjourney has shown more of its futuristic medical scanner. It still hasn’t shown much proof it works.",
+          "The AI startup, best known for generating images, released a behind-the-scenes video of its dunk-tank ultrasound scanner, which it plans to deploy in spas and hopes will transform medicine with cheap, detailed, radiation-free imaging. The nearly 20-minute tour comes from tech YouTuber Marcin Plaza, who also happens to be an engineer at the company.",
+          "Plaza frankly describes the scanner as scores of ultrasound probes “hacked apart and slapped on a glorified hot tub with an elevator in it,” connected to off-the-shelf computers and Raspberry Pis. The video shows more of the hardware and the team building it, but largely glosses over the physics and imaging questions experts raised when Midjourney first announced the project."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    }
+  ]
+}

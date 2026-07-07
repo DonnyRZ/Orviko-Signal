@@ -1,0 +1,549 @@
+{
+  "summary": {
+    "audited_articles": 10,
+    "field_consistency": {
+      "canonical_url": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "title_tag": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "og_title": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "twitter_title": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "meta_description": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "published_at_meta": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "json_ld_present": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "news_article_json_ld": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "og_image": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "article_paragraphs_in_initial_html": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      }
+    }
+  },
+  "details": [
+    {
+      "index": 1,
+      "feed_title": "NASA launched an emergency mission to stop the Swift Observatory from crashing to Earth",
+      "feed_updated": "2026-07-04T15:06:27-04:00",
+      "url": "https://www.theverge.com/science/961459/nasa-emergency-save-swift-observatory-katalyst-space-technologies",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/science/961459/nasa-emergency-save-swift-observatory-katalyst-space-technologies",
+        "title_tag": "NASA launched an emergency mission to stop the Swift Observatory from crashing to Earth | The Verge",
+        "og_title": "NASA launched an emergency mission to stop the Swift Observatory from crashing to Earth",
+        "twitter_title": "NASA launched an emergency mission to stop the Swift Observatory from crashing to Earth",
+        "meta_description": "The joint mission by NASA and Katalyst Space Technologies to save the Swift Observatory came together in just nine months.",
+        "published_at_meta": "2026-07-04T19:06:27+00:00",
+        "published_at_json_ld": "2026-07-04T19:06:27+00:00",
+        "headline_json_ld": "NASA launched an emergency mission to stop the Swift Observatory from crashing to Earth",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Testing-Link-Vibration-tests-2_4000x2600.jpg?quality=90&strip=all&crop=0%2C10.723216378839%2C100%2C78.553567242322&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Testing-Link-Vibration-tests-2_4000x2600.jpg?quality=90&strip=all&crop=0,10.723216378839,100,78.553567242322', 'height': '2105', 'width': '4021'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 25,
+        "article_paragraph_count_html_meaningful": 15,
+        "article_paragraph_count_json_ld_raw": 3,
+        "article_paragraph_count_json_ld_meaningful": 3,
+        "article_paragraph_count_raw": 3,
+        "article_paragraph_count_meaningful": 3,
+        "article_paragraph_samples": [
+          "The Swift Observatory was launched in 2004, but recent solar storms have pushed its orbit lower, and it’s in danger of burning up in Earth’s atmosphere as soon as this year. To try and stave off its demise, NASA has enlisted Katalyst Space Technologies. The company’s Link spacecraft launched Friday with the goal of intercepting Swift, which has no propulsion system, and boosting its orbit back to its original position. Right now, Swift is circling at an altitude of 224 miles, and Link is aiming to raise that by about 150 miles.",
+          "Using a three-armed spacecraft to lift a satellite 150 miles higher into orbit is challenging enough, but the speed with which Katalyst pulled the mission together makes it even more impressive. NASA required the company to rush the job because Swift would be too low to save by October. $30 million and nine months later, help is on the way for the $500 million Swift.",
+          "The Neil Gehrels Swift Observatory primarily studies gamma-ray bursts, which have been crucial to understanding the early days of the universe."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 2,
+      "feed_title": "White House deletes thousands of web pages about energy conservation as heatwave slams US",
+      "feed_updated": "2026-07-04T13:15:24-04:00",
+      "url": "https://www.theverge.com/policy/961449/white-house-mamdani-heatwave-deletion",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/policy/961449/white-house-mamdani-heatwave-deletion",
+        "title_tag": "White House deletes thousands of web pages about energy conservation as heatwave slams US | The Verge",
+        "og_title": "White House deletes thousands of web pages about energy conservation as heatwave slams US",
+        "twitter_title": "White House deletes thousands of web pages about energy conservation as heatwave slams US",
+        "meta_description": "The White House deleted thousands of pages about energy conservation after Mamdani requested that NYers set their thermostats to 78 degrees.",
+        "published_at_meta": "2026-07-04T16:19:06+00:00",
+        "published_at_json_ld": "2026-07-04T16:19:06+00:00",
+        "headline_json_ld": "White House deletes thousands of web pages about energy conservation as heatwave slams US",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25739860/1998630585.jpg?quality=90&strip=all&crop=0%2C21.573074875549%2C100.51963048499%2C78.946585612932&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25739860/1998630585.jpg?quality=90&strip=all&crop=0,21.573074875549,100.51963048499,78.946585612932', 'height': '4557', 'width': '8705'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 30,
+        "article_paragraph_count_html_meaningful": 19,
+        "article_paragraph_count_json_ld_raw": 6,
+        "article_paragraph_count_json_ld_meaningful": 6,
+        "article_paragraph_count_raw": 6,
+        "article_paragraph_count_meaningful": 6,
+        "article_paragraph_samples": [
+          "The US Department of Energy reportedly deleted about 6,000 pages related to energy conservation as a historic heatwave tears across the country.",
+          "The deletion was suspiciously timed, following Republican outrage over Mayor Zohran Mamdani asking New Yorkers to help reduce strain on the grid by setting their AC to 78 degrees. Republicans like Ted Cruz (who has famously fled severe weather in his home state), Nikki Haley, and Representative Nancy Mace (South Carolina) quickly pounced, framing the request as socialism and an act of war on women in menopause (the Republican Party is notoriously concerned about women’s health).",
+          "Of course, this is pretty standard advice during a heatwave. It was the official stance of the Department of Energy that Americans should set their thermostats between 75 and 78 degrees, and Republican governors in deep red states like Texas have issued the same advice in the past — including current governor Greg Abbott."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 3,
+      "feed_title": "Matic’s robot vacuum is getting a $250 price hike in September",
+      "feed_updated": "2026-07-02T15:53:56-04:00",
+      "url": "https://www.theverge.com/gadgets/960753/matic-robot-vacuum-mop-price-increase-cost-buy",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/gadgets/960753/matic-robot-vacuum-mop-price-increase-cost-buy",
+        "title_tag": "Matic’s robot vacuum is getting a $250 price hike in September | The Verge",
+        "og_title": "Matic’s robot vacuum is getting a $250 price hike in September",
+        "twitter_title": "Matic’s robot vacuum is getting a $250 price hike in September",
+        "meta_description": "The Matic will increase to $1,495 on September 9th. Until then, you can pay $250 less on our favorite robot vacuum and get a year supply of replacement bags.",
+        "published_at_meta": "2026-07-04T16:00:00+00:00",
+        "published_at_json_ld": "2026-07-04T16:00:00+00:00",
+        "headline_json_ld": "Matic’s robot vacuum is getting a $250 price hike in September",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/258028_Matic_Robot_Vacuum_JTuohy_0009.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/258028_Matic_Robot_Vacuum_JTuohy_0009.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613', 'height': '1413', 'width': '2700'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 32,
+        "article_paragraph_count_html_meaningful": 20,
+        "article_paragraph_count_json_ld_raw": 6,
+        "article_paragraph_count_json_ld_meaningful": 4,
+        "article_paragraph_count_raw": 6,
+        "article_paragraph_count_meaningful": 4,
+        "article_paragraph_samples": [
+          "The Matic is our favorite robot vacuum by a pretty comfortable margin. If you’ve been thinking about buying one, you may want to plan on doing it sooner than later. The company will raise its price by $250 on September 9th, going from $1,245 to $1,495. Matic told The Verge that the new price reflects its rising costs for memory and other components for the vacuum, which it says are now tenfold.",
+          "Those who buy one directly from the company will get a year’s worth of replacement bags worth $96 at no extra cost. Each refill contains 12 bags, and they ship for free. Additionally, Matic has increased their return policy from 60 days to six months.",
+          "Our reviewer Jennifer Pattison Tuohy praised the Matic’s “human-like navigation,” noting in her review that it got stuck only twice during six months of use. In her cluttered (Jen’s words, not mine), three-story home with pets, thick rugs, and high transitions, it handled difficult layouts with ease while delivering powerful suction and a great self-cleaning roller mop. It’ll continue vacuuming even if its water tank runs dry, and it’s quiet enough to let it run without becoming a distraction if you work from home."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 4,
+      "feed_title": "Flatbush Zombies’ Erick the Architect misses his BlackBerry keyboard",
+      "feed_updated": "2026-07-02T15:41:08-04:00",
+      "url": "https://www.theverge.com/entertainment/960958/flatbush-zombies-erick-the-architect-interview",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/entertainment/960958/flatbush-zombies-erick-the-architect-interview",
+        "title_tag": "Flatbush Zombies’ Erick the Architect misses his BlackBerry keyboard | The Verge",
+        "og_title": "Flatbush Zombies’ Erick the Architect misses his BlackBerry keyboard",
+        "twitter_title": "Flatbush Zombies’ Erick the Architect misses his BlackBerry keyboard",
+        "meta_description": "The Flatbush Zombies’ Erick the Architect made a surprise appearance rapping about iPhone apps at WWDC, but he still longs for his BlackBerry keyboard.",
+        "published_at_meta": "2026-07-04T15:00:00+00:00",
+        "published_at_json_ld": "2026-07-04T15:00:00+00:00",
+        "headline_json_ld": "Flatbush Zombies’ Erick the Architect misses his BlackBerry keyboard",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Erick_Press_Photos4063.jpeg?quality=90&strip=all&crop=0%2C0%2C100%2C78.534031413613&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Erick_Press_Photos4063.jpeg?quality=90&strip=all&crop=0,0,100,78.534031413613', 'height': '4975', 'width': '9504'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 77,
+        "article_paragraph_count_html_meaningful": 47,
+        "article_paragraph_count_json_ld_raw": 46,
+        "article_paragraph_count_json_ld_meaningful": 30,
+        "article_paragraph_count_raw": 46,
+        "article_paragraph_count_meaningful": 30,
+        "article_paragraph_samples": [
+          "Erick the Architect is a founding member of, and the primary producer for, the legendary Flatbush Zombies. He’s toured the world, performed on Kimmel and Fallon, played Coachella, and collaborated with everyone from Joey Bada$$ and the Rza to James Blake and hardcore punk band Trash Talk. But perhaps the most unexpected collab was with Apple, when Erick popped up following Tim Cook’s final WWDC presentation to rap about apps. That was just a precursor to him dropping his new disco and reggae-tinged single, “No Doubt (I’m In Love).”",
+          "The new track, produced by Yeti Beats and Federico Vindver, is definitely a shift in tone from the darker, grittier, more boom-bap-grounded sounds Erick is known for. But that’s part of what makes it so compelling. Erick is still looking to experiment and expand his palette this deep into his career. That sense of adventure doesn’t stop him from getting a bit nostalgic for physical phone keyboards and the GameCube, though. It also turns out that Erick was one of just a handful of unfortunate souls who spent their hard-earned money on the Nokia N-Gage.",
+          "What is the first app you install on a new phone or computer?"
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 5,
+      "feed_title": "Hey number pad lovers, this is a keyboard we can finally agree on",
+      "feed_updated": "2026-07-02T22:10:29-04:00",
+      "url": "https://www.theverge.com/tech/960837/epomaker-rt98-mechanical-keyboard-modular-numpad-review",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/960837/epomaker-rt98-mechanical-keyboard-modular-numpad-review",
+        "title_tag": "Hey number pad lovers, this is a keyboard we can finally agree on | The Verge",
+        "og_title": "Hey number pad lovers, this is a keyboard we can finally agree on",
+        "twitter_title": "Hey number pad lovers, this is a keyboard we can finally agree on",
+        "meta_description": "Epomaker RT98 review: a gasket mounted mechanical keyboard with retro stylings, nice typing feel, creamy sound, and a number pad you can move to either side.",
+        "published_at_meta": "2026-07-04T14:00:00+00:00",
+        "published_at_json_ld": "2026-07-04T14:00:00+00:00",
+        "headline_json_ld": "Hey number pad lovers, this is a keyboard we can finally agree on",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268621_Epomaker_RT98_mechanical_keyboard_review_ADiBenedetto_0049.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268621_Epomaker_RT98_mechanical_keyboard_review_ADiBenedetto_0049.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613', 'height': '1068', 'width': '2040'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 43,
+        "article_paragraph_count_html_meaningful": 31,
+        "article_paragraph_count_json_ld_raw": 69,
+        "article_paragraph_count_json_ld_meaningful": 15,
+        "article_paragraph_count_raw": 69,
+        "article_paragraph_count_meaningful": 15,
+        "article_paragraph_samples": [
+          "I know a vocal group of people who swear by the number pad on their keyboard. And yet, for years I haven’t cared about using one — until I put my hands on the Epomaker RT98. It’s a mechanical keyboard with a charming retro aesthetic, a fun CRT-like screen, VIA compatibility, a nice typing feel, and most importantly, a modular number pad that can be moved to either side. It’s a clever compromise in a budget friendly-ish board, allowing you to further customize your setup without losing the functionality of the coveted “tenkey.”",
+          "But like many mechanical keyboards out there, it’s got some unique quirks and tradeoffs.",
+          "The RT98 is Epomaker’s most recently crowdfunded mechanical keyboard, costing $119 for a prebuilt model configured with either the brand’s own Creamy Jade linear switches or Sea Salt Silent V2 linears. You can also choose to have your number pad on the right or the left when it ships to you, but being modular, this is something you can change on your own."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 3,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 6,
+      "feed_title": "The square-ish phone that I wanted to love",
+      "feed_updated": "2026-07-02T17:00:17-04:00",
+      "url": "https://www.theverge.com/tech/960509/ikko-mindone-pro-hands-on",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/960509/ikko-mindone-pro-hands-on",
+        "title_tag": "The square-ish phone that I wanted to love | The Verge",
+        "og_title": "The square-ish phone that I wanted to love",
+        "twitter_title": "The square-ish phone that I wanted to love",
+        "meta_description": "The Ikko MindOne Pro is a unique concept for a small phone, but it’s let down by poor battery and camera performance.",
+        "published_at_meta": "2026-07-04T13:00:00+00:00",
+        "published_at_json_ld": "2026-07-04T13:00:00+00:00",
+        "headline_json_ld": "The square-ish phone that I wanted to love",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268620_ikko_MindOne_Pro_AJohnson_0003.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268620_ikko_MindOne_Pro_AJohnson_0003.jpg?quality=90&strip=all&crop=0,10.723165084465,100,78.55366983107', 'height': '1047', 'width': '2000'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 46,
+        "article_paragraph_count_html_meaningful": 31,
+        "article_paragraph_count_json_ld_raw": 26,
+        "article_paragraph_count_json_ld_meaningful": 17,
+        "article_paragraph_count_raw": 26,
+        "article_paragraph_count_meaningful": 17,
+        "article_paragraph_samples": [
+          "The Ikko MindOne Pro is delightfully small.",
+          "I keep calling it a square phone, which isn’t quite right; the screen is square, but the phone itself is slightly rectangular. The camera flips up so you can use it for selfies — you can even open it partway to use as a stand or a kind of PopSocket. There’s a Clicks-style keyboard accessory that also adds a magnetic ring and a headphone jack. I tried so hard to like it, but this phone is a miss no matter how you look at it.",
+          "I used it like a normal phone. I downloaded a minimalist launcher and tried using it as kind of a dumb phone. I put the keyboard case on. I took the keyboard case off. Nothing feels quite right."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 7,
+      "feed_title": "The fanfiction community is at war with AI — and itself",
+      "feed_updated": "2026-07-03T04:42:57-04:00",
+      "url": "https://www.theverge.com/tech/960854/ai-fanfiction-ao3-claude-detector",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/960854/ai-fanfiction-ao3-claude-detector",
+        "title_tag": "The fanfiction community is at war with AI — and itself | The Verge",
+        "og_title": "The fanfiction community is at war with AI — and itself",
+        "twitter_title": "The fanfiction community is at war with AI — and itself",
+        "meta_description": "A new fanworks movement has kicked off, with the aim to root out authors using generative AI.",
+        "published_at_meta": "2026-07-04T12:00:00+00:00",
+        "published_at_json_ld": "2026-07-04T12:00:00+00:00",
+        "headline_json_ld": "The fanfiction community is at war with AI — and itself",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/AI_Hands_A_Bernis_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/AI_Hands_A_Bernis_02.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613', 'height': '1068', 'width': '2040'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 56,
+        "article_paragraph_count_html_meaningful": 37,
+        "article_paragraph_count_json_ld_raw": 16,
+        "article_paragraph_count_json_ld_meaningful": 16,
+        "article_paragraph_count_raw": 16,
+        "article_paragraph_count_meaningful": 16,
+        "article_paragraph_samples": [
+          "Over the past week, a new fanworks movement has kicked off, with the aim to root out authors using generative AI. But the detection methods being implemented are questionable, and any fanfic writer could be caught in the crossfire.",
+          "Broad distaste around the use of Claude, ChatGPT, and other AI tools has long been a thing in creative communities, including the world of fanfiction. Readers and writers have passed around tips for spotting supposedly AI-generated works, citing anything from em dashes to the broad concept of purple prose. But on June 29th, an anonymous X account called @heatedrivalryai promised a seemingly more reliable solution. It posted a skin — similar to an extension — for the popular fanfic repository Archive of Our Own (AO3) that would purportedly identify coding artifacts left behind by Anthropic’s Claude bot.",
+          "“When a Claude-generated response is pasted directly into AO3 from Claude, the text is wrapped by a Claude-injected code ‘font-claude-response-body,’” said the @heatedrivalryai account. “Its presence indicates the use of Claude definitively.” When a user visits a page (like a work of fanfic) with this code, the skin turns the entire background red."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 8,
+      "feed_title": "Qi fan fan",
+      "feed_updated": "2026-07-04T05:30:57-04:00",
+      "url": "https://www.theverge.com/tech/961332/qi-active-cooling-really-works",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/961332/qi-active-cooling-really-works",
+        "title_tag": "Qi fan fan | The Verge",
+        "og_title": "Qi fan fan",
+        "twitter_title": "Qi fan fan",
+        "meta_description": "Active cooling really works as demonstrated on a Kuxiu D5  Qi2.2 charging dock. Useful at Qi 25W, it’ll likely be required for QI 50W.",
+        "published_at_meta": "2026-07-04T07:00:00+00:00",
+        "published_at_json_ld": "2026-07-04T07:00:00+00:00",
+        "headline_json_ld": "Qi fan fan",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/IMG20260703155425.jpeg?quality=90&strip=all&crop=0%2C28.891819371728%2C100%2C69.808027923211&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/IMG20260703155425.jpeg?quality=90&strip=all&crop=0,28.891819371728,100,69.808027923211', 'height': '2144', 'width': '4096'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 46,
+        "article_paragraph_count_html_meaningful": 31,
+        "article_paragraph_count_json_ld_raw": 26,
+        "article_paragraph_count_json_ld_meaningful": 13,
+        "article_paragraph_count_raw": 26,
+        "article_paragraph_count_meaningful": 13,
+        "article_paragraph_samples": [
+          "Despite my initial skepticism, I’m now sold on wireless Qi chargers that add integrated fans to keep your phone cool while charging. I figured they’d be too loud, or too weak, or too gimmicky, but I’m a convert after spending a week with the new $59.99 Kuxiu D5 Qi2.2 charging dock. Its active cooling system has kept my phone from heating up, unlike every other Qi charger I’ve tried. Good thing, given my own history with an overheating phone.",
+          "Last year I fried the logic board on my titanium iPhone 15 Pro. I was on a sweltering train and trying to edit a 4K video on my phone, which was charging from a magnetically attached Qi power bank. Oof, my iPhone is getting really hot, I thought, just as the screen went forever blank. The repair bill was €660.33 (over $750), for which I paid nothing because it was just inside the two-year warranty. Apple’s “genius” wouldn’t say if the phone overheated, but I’m not keen to tempt fate twice.",
+          "Heat is the enemy of batteries. High temperatures accelerate the chemical degradation of lithium-ion cells, permanently reducing how much charge they can hold over time. The electromagnetic induction employed by Qi chargers is inherently inefficient, producing far more heat than transferring electricity through a cable plugged into your phone. That heat can cause phones to throttle the wireless charging speed in order to protect the battery."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 9,
+      "feed_title": "Amazon updated 2023’s Fire HD 10 tablet with 4GB of RAM",
+      "feed_updated": "2026-07-03T13:43:08-04:00",
+      "url": "https://www.theverge.com/tech/961387/amazon-2023-fire-hd-10-tablet-4gb-update",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/tech/961387/amazon-2023-fire-hd-10-tablet-4gb-update",
+        "title_tag": "Amazon updated 2023’s Fire HD 10 tablet with 4GB of RAM | The Verge",
+        "og_title": "Amazon updated 2023’s Fire HD 10 tablet with 4GB of RAM",
+        "twitter_title": "Amazon updated 2023’s Fire HD 10 tablet with 4GB of RAM",
+        "meta_description": "The 32GB model is now available with a bump from 3GB to 4GB of RAM with a small price increase.",
+        "published_at_meta": "2026-07-03T17:33:55+00:00",
+        "published_at_json_ld": "2026-07-03T17:33:55+00:00",
+        "headline_json_ld": "Amazon updated 2023’s Fire HD 10 tablet with 4GB of RAM",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/amazonfirehd.jpg?quality=90&strip=all&crop=0%2C10.704591657108%2C100%2C78.590816685784&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/amazonfirehd.jpg?quality=90&strip=all&crop=0,10.704591657108,100,78.590816685784', 'height': '724', 'width': '1384'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 28,
+        "article_paragraph_count_html_meaningful": 17,
+        "article_paragraph_count_json_ld_raw": 3,
+        "article_paragraph_count_json_ld_meaningful": 3,
+        "article_paragraph_count_raw": 3,
+        "article_paragraph_count_meaningful": 3,
+        "article_paragraph_samples": [
+          "The Fire HD 8 that launched in 2024 was the last new addition to Amazon’s budget-minded tablet lineup, but the company has quietly updated the Fire HD 10 that debuted the year before. In 2023 it was offered with multiple storage configurations that each came with 3GB of RAM, but the 32GB version now ships with 4GB of RAM, and a small price bump from $139.99 to $154.99.",
+          "The Fire HD 10 with 64GB of storage still only comes with 3GB of RAM and the other specs for both tablets remain the same, including a 10.1-inch, 1,920 x 1,200 display, a 2GHz eight-core processor, a 13-hour battery, and expandable storage through a microSD card. The refreshed version is also only available for purchase with lock screen ads, but those can be removed after the fact by paying a one-time fee. If you’ve been eyeing this tablet but don’t want to pay a $15 premium for it, Amazon still sells the original 3GB/32GB model for $139.99, but stock may sell out.",
+          "Amazon hasn’t divulged the reason for the update, but the RAM crisis caused by a boom in data center construction for AI is affecting the availability of memory chips. Valve’s Steam Machine uses a single 16GB stick of RAM instead of the pair of 8GB sticks that was originally announced as an option. As AFTVnews points out, Amazon could also be having trouble sourcing the hardware these tablets originally used."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 10,
+      "feed_title": "While you’re watching the World Cup, the feds may be watching you",
+      "feed_updated": "2026-07-03T09:37:46-04:00",
+      "url": "https://www.theverge.com/policy/961004/world-cup-america-250-surveillance-drones-cameras",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": true,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.theverge.com/policy/961004/world-cup-america-250-surveillance-drones-cameras",
+        "title_tag": "While you’re watching the World Cup, the feds may be watching you | The Verge",
+        "og_title": "While you’re watching the World Cup, the feds may be watching you",
+        "twitter_title": "While you’re watching the World Cup, the feds may be watching you",
+        "meta_description": "In the run-up to the World Cup and America250, local and federal law enforcement agencies are stocking up on drones and AI-equipped cameras.",
+        "published_at_meta": "2026-07-03T15:00:00+00:00",
+        "published_at_json_ld": "2026-07-03T15:00:00+00:00",
+        "headline_json_ld": "While you’re watching the World Cup, the feds may be watching you",
+        "image_og": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS525_MASS_SURVEILLANCE6.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "image_json_ld": "{'@type': 'ImageObject', 'url': 'https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS525_MASS_SURVEILLANCE6.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613', 'height': '1068', 'width': '2040'}",
+        "article_body_json_ld_present": true,
+        "article_paragraph_source": "json_ld_articleBody",
+        "article_paragraph_count_html_raw": 57,
+        "article_paragraph_count_html_meaningful": 42,
+        "article_paragraph_count_json_ld_raw": 24,
+        "article_paragraph_count_json_ld_meaningful": 24,
+        "article_paragraph_count_raw": 24,
+        "article_paragraph_count_meaningful": 24,
+        "article_paragraph_samples": [
+          "It’s a big year for America. It’s the semiquincentennial, otherwise known as America250, and the United States is cohosting the World Cup. But spectators at these events — and the millions of people who live in the cities hosting them — may not realize that they, too, are being watched.",
+          "From Kansas City to New York, the US cities hosting the World Cup have been ramping up their surveillance capabilities in the months leading up to the tournament. Security measures are at an all-time high in Washington, DC, which isn’t hosting the World Cup, but is home to a series of spectacles this summer. The Fourth of July festivities in the nation’s capital will have an unprecedented level of surveillance. Law enforcement agencies say they can’t take any risks during these once-in-a-lifetime events — but privacy advocates warn that some of this surveillance won’t be limited to this summer’s celebrations.",
+          "Both the Fourth of July fireworks on the National Mall and the July 19th World Cup final in New Jersey have been designated National Special Security Events (NSSE) by the Department of Homeland Security, the most stringent security designation the agency gives. This isn’t unusual for major sporting events — the Super Bowl is always given an NSSE designation — but it’s a first for the Fourth of July. The UFC fight at the White House in June was also an NSSE, as was the official UFC watch party on the Ellipse."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 2,
+        "news_article_json_ld_count": 1
+      }
+    }
+  ]
+}

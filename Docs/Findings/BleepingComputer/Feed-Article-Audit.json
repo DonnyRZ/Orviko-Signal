@@ -1,0 +1,489 @@
+{
+  "summary": {
+    "audited_articles": 10,
+    "field_consistency": {
+      "canonical_url": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "title_tag": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "og_title": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "twitter_title": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "meta_description": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "published_at_meta": {
+        "present_count": 0,
+        "missing_count": 10,
+        "all_present": false
+      },
+      "json_ld_present": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "news_article_json_ld": {
+        "present_count": 9,
+        "missing_count": 1,
+        "all_present": false
+      },
+      "og_image": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      },
+      "article_paragraphs_in_initial_html": {
+        "present_count": 10,
+        "missing_count": 0,
+        "all_present": true
+      }
+    }
+  },
+  "details": [
+    {
+      "index": 1,
+      "feed_title": "JadePuffer ransomware used AI agent to automate entire attack",
+      "feed_pub_date": "Sat, 04 Jul 2026 10:16:38 -0400",
+      "url": "https://www.bleepingcomputer.com/news/security/jadepuffer-ransomware-used-ai-agent-to-automate-entire-attack/",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.bleepingcomputer.com/news/security/jadepuffer-ransomware-used-ai-agent-to-automate-entire-attack/",
+        "title_tag": "JadePuffer ransomware used AI agent to automate entire attack",
+        "og_title": "JadePuffer ransomware used AI agent to automate entire attack",
+        "twitter_title": "JadePuffer ransomware used AI agent to automate entire attack",
+        "meta_description": "Researchers identified what they believe is the first documented case of a ransomware operation, JadePuffer, conducted entirely by a large language model (LLM) agent.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-04T10:16:38-04:00",
+        "headline_json_ld": "JadePuffer ransomware used AI agent to automate entire attack",
+        "image_og": "https://www.bleepstatic.com/content/hl-images/2026/07/02/pufferfish.jpg",
+        "image_json_ld": "https://www.bleepstatic.com/content/hl-images/2026/07/02/pufferfish.jpg",
+        "article_paragraph_count_raw": 26,
+        "article_paragraph_count_meaningful": 26,
+        "article_paragraph_samples": [
+          "Researchers identified what they believe is the first documented case of a ransomware operation, JadePuffer, conducted entirely by a large language model (LLM) agent.",
+          "According to cloud security company Sysdig, JadePuffer used an autonomous AI agent for reconnaissance on the target, to steal credentials, move laterally, establish persistence, escalate privileges, and to encrypt data.",
+          "The researchers say that the AI agent adapted to failures during the intrusion, much like a human operator would handle obstacles."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 1,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 2,
+      "feed_title": "NetNut proxy network disrupted, 2 million infected devices cut off",
+      "feed_pub_date": "Fri, 03 Jul 2026 13:50:04 -0400",
+      "url": "https://www.bleepingcomputer.com/news/security/netnut-proxy-network-disrupted-2-million-infected-devices-cut-off/",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.bleepingcomputer.com/news/security/netnut-proxy-network-disrupted-2-million-infected-devices-cut-off/",
+        "title_tag": "NetNut proxy network disrupted, 2 million infected devices cut off",
+        "og_title": "NetNut proxy network disrupted, 2 million infected devices cut off",
+        "twitter_title": "NetNut proxy network disrupted, 2 million infected devices cut off",
+        "meta_description": "A joint operation involving Google has disrupted NetNut, a residential proxy network that gave access to millions of compromised Android devices, including smart TVs and streaming boxes.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-03T13:50:04-04:00",
+        "headline_json_ld": "NetNut proxy network disrupted, 2 million infected devices cut off",
+        "image_og": "https://www.bleepstatic.com/content/hl-images/2022/05/09/world-internet-network.jpg",
+        "image_json_ld": "https://www.bleepstatic.com/content/hl-images/2022/05/09/world-internet-network.jpg",
+        "article_paragraph_count_raw": 27,
+        "article_paragraph_count_meaningful": 27,
+        "article_paragraph_samples": [
+          "A joint operation involving Google has disrupted NetNut, a residential proxy network that gave access to millions of compromised Android devices, including smart TVs and streaming boxes.",
+          "Also known as Popa, the NetNut botnet allowed cybercriminals and espionage groups to hide behind legitimate home internet addresses when launching attacks.",
+          "According to the Google Threat Intelligence Group (GTIG), the residential proxy botnet is estimated to comprise at least two million compromised devices."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 1,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 3,
+      "feed_title": "ARToken PhaaS exposes EvilTokens' Microsoft 365 phishing toolkit",
+      "feed_pub_date": "Fri, 03 Jul 2026 10:12:22 -0400",
+      "url": "https://www.bleepingcomputer.com/news/security/artoken-phaas-exposes-eviltokens-microsoft-365-phishing-toolkit/",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.bleepingcomputer.com/news/security/artoken-phaas-exposes-eviltokens-microsoft-365-phishing-toolkit/",
+        "title_tag": "ARToken PhaaS exposes EvilTokens' Microsoft 365 phishing toolkit",
+        "og_title": "ARToken PhaaS exposes EvilTokens' Microsoft 365 phishing toolkit",
+        "twitter_title": "ARToken PhaaS exposes EvilTokens' Microsoft 365 phishing toolkit",
+        "meta_description": "A new phishing-as-a-service (PhaaS) platform dubbed",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-03T10:12:22-04:00",
+        "headline_json_ld": "ARToken PhaaS exposes EvilTokens&#039; Microsoft 365 phishing toolkit",
+        "image_og": "https://www.bleepstatic.com/content/hl-images/2026/05/15/MS365.jpg",
+        "image_json_ld": "https://www.bleepstatic.com/content/hl-images/2026/05/15/MS365.jpg",
+        "article_paragraph_count_raw": 33,
+        "article_paragraph_count_meaningful": 33,
+        "article_paragraph_samples": [
+          "A new phishing-as-a-service (PhaaS) platform dubbed \"ARToken\" appears to operate as an affiliate of the EvilTokens phishing platform, giving researchers a glimpse into an extensive toolkit designed to compromise Microsoft 365.",
+          "Cisco Talos researchers discovered the platform while investigating phishing infrastructure used in an incident response engagement and identified a React-based management panel called \"ARToken Panel\" that exposed more than 80 API endpoints.",
+          "Reverse engineering the client-side JavaScript code revealed previously undocumented capabilities that extend well beyond what you would normally find in a phishing platform."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 1,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 4,
+      "feed_title": "Claude Fable 5 isn’t permanently leaving subscriptions, Anthropic says",
+      "feed_pub_date": "Thu, 02 Jul 2026 21:37:09 -0400",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/claude-fable-5-isnt-permanently-leaving-subscriptions-anthropic-says/",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.bleepingcomputer.com/news/artificial-intelligence/claude-fable-5-isnt-permanently-leaving-subscriptions-anthropic-says/",
+        "title_tag": "Claude Fable 5 isn’t permanently leaving subscriptions, Anthropic says",
+        "og_title": "Claude Fable 5 isn’t permanently leaving subscriptions, Anthropic says",
+        "twitter_title": "Claude Fable 5 isn’t permanently leaving subscriptions, Anthropic says",
+        "meta_description": "Anthropic says Claude Fable 5 won't be accessible via Claude subscriptions after July 7, but it's not a permanent change, and the company expects the model to return outside the usage-based plan soon.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-02T21:37:09-04:00",
+        "headline_json_ld": "Claude Fable 5 isn&rsquo;t permanently leaving subscriptions, Anthropic says",
+        "image_og": "https://www.bleepstatic.com/content/hl-images/2026/05/07/Claude_AI.png",
+        "image_json_ld": "https://www.bleepstatic.com/content/hl-images/2026/05/07/Claude_AI.png",
+        "article_paragraph_count_raw": 20,
+        "article_paragraph_count_meaningful": 20,
+        "article_paragraph_samples": [
+          "Anthropic says Claude Fable 5 won't be accessible via Claude subscriptions after July 7, but it's not a permanent change, and the company expects the model to return outside the usage-based plan soon.",
+          "Fable 5 was recently restored after the US government lifted export controls on Anthropic's most powerful models, Fable 5 and Mythos 5.",
+          "As part of the redeployment, Anthropic said Fable 5 would be available globally on Claude.ai, Claude Code, Claude Cowork, and the Claude Platform."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 1,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 5,
+      "feed_title": "Claude Fable relaunch disappoints users with nerfed performance",
+      "feed_pub_date": "Thu, 02 Jul 2026 20:48:30 -0400",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/claude-fable-relaunch-disappoints-users-with-nerfed-performance/",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.bleepingcomputer.com/news/artificial-intelligence/claude-fable-relaunch-disappoints-users-with-nerfed-performance/",
+        "title_tag": "Claude Fable relaunch disappoints users with nerfed performance",
+        "og_title": "Claude Fable relaunch disappoints users with nerfed performance",
+        "twitter_title": "Claude Fable relaunch disappoints users with nerfed performance",
+        "meta_description": "Claude Fable, the company's most powerful model, is now available to all users, but early impressions are disappointing, as it appears to be nowhere near the original release.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-02T20:48:30-04:00",
+        "headline_json_ld": "Claude Fable relaunch disappoints users with nerfed performance",
+        "image_og": "https://www.bleepstatic.com/content/hl-images/2026/02/13/Claude_chats.jpg",
+        "image_json_ld": "https://www.bleepstatic.com/content/hl-images/2026/02/13/Claude_chats.jpg",
+        "article_paragraph_count_raw": 23,
+        "article_paragraph_count_meaningful": 23,
+        "article_paragraph_samples": [
+          "Claude Fable, the company's most powerful model, is now available to all users, but early impressions are disappointing, as it appears to be nowhere near the original release.",
+          "When the Department of Commerce announced that it was lifting the ban on Claude Fable , I was holding my breath and counting seconds for the model to show up on Claude Code. I had also loaded up my usage-based credit wallet, just in case the model debuted as strictly usage-based.",
+          "To our surprise, Claude Fable shipped for everyone, including those with a $100 Max subscription, but there are multiple restrictions."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 1,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 6,
+      "feed_title": "Google loses final appeal to overturn €4.1 billion EU fine",
+      "feed_pub_date": "Thu, 02 Jul 2026 11:18:51 -0400",
+      "url": "https://www.bleepingcomputer.com/news/legal/google-loses-final-appeal-to-overturn-41-billion-eu-fine/",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.bleepingcomputer.com/news/legal/google-loses-final-appeal-to-overturn-41-billion-eu-fine/",
+        "title_tag": "Google loses final appeal to overturn €4.1 billion EU fine",
+        "og_title": "Google loses final appeal to overturn €4.1 billion EU fine",
+        "twitter_title": "Google loses final appeal to overturn €4.1 billion EU fine",
+        "meta_description": "Court of Justice of the European Union (CJEU) has dismissed Google's final appeal against a €4.1 billion ($4.7 billion) antitrust fine over the company's use of Android to promote its Chrome browser and search service.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-02T11:18:51-04:00",
+        "headline_json_ld": "Google loses final appeal to overturn &euro;4.1 billion EU fine",
+        "image_og": "https://www.bleepstatic.com/content/hl-images/2026/03/06/Europe.jpg",
+        "image_json_ld": "https://www.bleepstatic.com/content/hl-images/2026/03/06/Europe.jpg",
+        "article_paragraph_count_raw": 19,
+        "article_paragraph_count_meaningful": 19,
+        "article_paragraph_samples": [
+          "Court of Justice of the European Union (CJEU) has dismissed Google's final appeal against a €4.1 billion ($4.7 billion) antitrust fine over the company's use of Android to promote its Chrome browser and search service.",
+          "This is the conclusion of a European Commission decision in 2018 that Google abused its dominant market position by using Android agreements to promote its products.",
+          "Back then, the Commission highlighted the following practices that were deemed illegal:"
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 1,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 7,
+      "feed_title": "ConsentFix and ClickFix: How Microsoft 365 Accounts are Hijacked in 3 Seconds",
+      "feed_pub_date": "Thu, 02 Jul 2026 10:00:10 -0400",
+      "url": "https://www.bleepingcomputer.com/news/security/consentfix-and-clickfix-how-microsoft-365-accounts-are-hijacked-in-3-seconds/",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": false,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.bleepingcomputer.com/news/security/consentfix-and-clickfix-how-microsoft-365-accounts-are-hijacked-in-3-seconds/",
+        "title_tag": "ConsentFix and ClickFix: How Microsoft 365 Accounts are Hijacked in 3 Seconds",
+        "og_title": "ConsentFix and ClickFix: How Microsoft 365 Accounts are Hijacked in 3 Seconds",
+        "twitter_title": "ConsentFix and ClickFix: How Microsoft 365 Accounts are Hijacked in 3 Seconds",
+        "meta_description": "ConsentFix and ClickFix attacks steal Microsoft 365 tokens in seconds using fake prompts and OAuth flows. Learn how these MFA bypass tactics work and how to defend against them.",
+        "published_at_meta": "",
+        "published_at_json_ld": "",
+        "headline_json_ld": "",
+        "image_og": "https://www.bleepstatic.com/content/posts/2026/06/30/clickfix-header-s.jpg",
+        "image_json_ld": "",
+        "article_paragraph_count_raw": 26,
+        "article_paragraph_count_meaningful": 24,
+        "article_paragraph_samples": [
+          "It can start with something as mundane as dragging a link into your browser. Three seconds later, a threat actor has the tokens needed to take over your Microsoft 365 account, and you never did anything that traditional security awareness training would flag. You just followed what looked like a normal set of instructions.",
+          "That's the defining characteristic of modern cybercrime: it doesn't force its way in. It steps quietly into the middle of an everyday workflow and turns a routine action into the moment everything goes wrong.",
+          "These attacks work because of habits we've all built up online. Clicking through CAPTCHAs, accepting cookie prompts, pressing a key combination to move a process along. That trained reflexiveness is exactly what attackers are counting on."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 1,
+        "news_article_json_ld_count": 0
+      }
+    },
+    {
+      "index": 8,
+      "feed_title": "Microsoft fixes bug that removed Copilot buttons in Outlook",
+      "feed_pub_date": "Thu, 02 Jul 2026 08:15:47 -0400",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-bug-that-removed-copilot-button-in-outlook/",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-bug-that-removed-copilot-button-in-outlook/",
+        "title_tag": "Microsoft fixes bug that removed Copilot buttons in Outlook",
+        "og_title": "Microsoft fixes bug that removed Copilot buttons in Outlook",
+        "twitter_title": "Microsoft fixes bug that removed Copilot buttons in Outlook",
+        "meta_description": "Microsoft has fixed a known issue causing the Copilot Chat or Copilot buttons in Classic Outlook to disappear for Windows users with the Copilot Chat (Basic) license.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-02T08:15:47-04:00",
+        "headline_json_ld": "Microsoft fixes bug that removed Copilot buttons in Outlook",
+        "image_og": "https://www.bleepstatic.com/content/hl-images/2026/04/27/Outlook.jpg",
+        "image_json_ld": "https://www.bleepstatic.com/content/hl-images/2026/04/27/Outlook.jpg",
+        "article_paragraph_count_raw": 17,
+        "article_paragraph_count_meaningful": 17,
+        "article_paragraph_samples": [
+          "Microsoft has fixed a known issue causing the Copilot Chat or Copilot buttons in Classic Outlook to disappear for Windows users with the Copilot Chat (Basic) license.",
+          "As the company explains in a recent support document , affected users may no longer see Copilot buttons on the side navigation and above the ribbon.",
+          "Those affected may also experience one or more of the following issues:"
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 1,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 9,
+      "feed_title": "Cisco finally confirms attackers exploiting Unified CM flaw",
+      "feed_pub_date": "Thu, 02 Jul 2026 07:35:25 -0400",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-finally-confirms-attackers-exploiting-unified-cm-flaw/",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.bleepingcomputer.com/news/security/cisco-finally-confirms-attackers-exploiting-unified-cm-flaw/",
+        "title_tag": "Cisco finally confirms attackers exploiting Unified CM flaw",
+        "og_title": "Cisco finally confirms attackers exploiting Unified CM flaw",
+        "twitter_title": "Cisco finally confirms attackers exploiting Unified CM flaw",
+        "meta_description": "Cisco confirmed that attackers are now exploiting a Unified Communications Manager (Unified CM) vulnerability patched in early June.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-02T07:35:25-04:00",
+        "headline_json_ld": "Cisco finally confirms attackers exploiting Unified CM flaw",
+        "image_og": "https://www.bleepstatic.com/content/hl-images/2026/07/02/Cisco.jpg",
+        "image_json_ld": "https://www.bleepstatic.com/content/hl-images/2026/07/02/Cisco.jpg",
+        "article_paragraph_count_raw": 21,
+        "article_paragraph_count_meaningful": 21,
+        "article_paragraph_samples": [
+          "Cisco confirmed that attackers are now exploiting a Unified Communications Manager (Unified CM) vulnerability patched in early June.",
+          "Unified CM (formerly known as Cisco CallManager) is the central control system for Cisco IP telephony systems, handling call routing, device management, and telephony features.",
+          "Threat actors without privileges can exploit the vulnerability ( CVE-2026-20230 ) remotely in low-complexity server-side request forgery (SSRF) attacks by sending a crafted HTTP request."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 1,
+        "news_article_json_ld_count": 1
+      }
+    },
+    {
+      "index": 10,
+      "feed_title": "CISA: Microsoft SharePoint RCE flaw now actively exploited",
+      "feed_pub_date": "Thu, 02 Jul 2026 06:52:43 -0400",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-microsoft-sharepoint-rce-flaw-now-actively-exploited/",
+      "field_availability": {
+        "canonical_url": true,
+        "title_tag": true,
+        "og_title": true,
+        "twitter_title": true,
+        "meta_description": true,
+        "published_at_meta": false,
+        "json_ld_present": true,
+        "news_article_json_ld": true,
+        "og_image": true,
+        "article_paragraphs_in_initial_html": true
+      },
+      "extracted_values": {
+        "canonical_url": "https://www.bleepingcomputer.com/news/security/cisa-microsoft-sharepoint-rce-flaw-now-actively-exploited/",
+        "title_tag": "CISA: Microsoft SharePoint RCE flaw now actively exploited",
+        "og_title": "CISA: Microsoft SharePoint RCE flaw now actively exploited",
+        "twitter_title": "CISA: Microsoft SharePoint RCE flaw now actively exploited",
+        "meta_description": "CISA warned on Wednesday that attackers have begun exploiting a high-severity Microsoft SharePoint remote code execution vulnerability patched in May.",
+        "published_at_meta": "",
+        "published_at_json_ld": "2026-07-02T06:52:43-04:00",
+        "headline_json_ld": "CISA: Microsoft SharePoint RCE flaw now actively exploited",
+        "image_og": "https://www.bleepstatic.com/content/hl-images/2026/03/19/Microsoft-Sharepoint.jpg",
+        "image_json_ld": "https://www.bleepstatic.com/content/hl-images/2026/03/19/Microsoft-Sharepoint.jpg",
+        "article_paragraph_count_raw": 18,
+        "article_paragraph_count_meaningful": 18,
+        "article_paragraph_samples": [
+          "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) warned on Wednesday that attackers have begun exploiting a high-severity Microsoft SharePoint remote code execution vulnerability.",
+          "Tracked as CVE-2026-45659 , this security flaw stems from a deserialization of untrusted data weakness, and it allows attackers with low privileges to execute arbitrary code on unpatched SharePoint servers in low-complexity attacks that don't require user interaction.",
+          "\"Any authenticated attacker could trigger this vulnerability. It does not require admin or other elevated privileges. In a network-based attack, an authenticated attacker, who has a minimum of Site Member permissions (PR:L), could execute code remotely on the SharePoint Server,\" Microsoft explains ."
+        ]
+      },
+      "page_characteristics": {
+        "content_in_initial_html": true,
+        "needs_javascript_for_basic_article_text": false,
+        "json_ld_block_count": 1,
+        "news_article_json_ld_count": 1
+      }
+    }
+  ]
+}

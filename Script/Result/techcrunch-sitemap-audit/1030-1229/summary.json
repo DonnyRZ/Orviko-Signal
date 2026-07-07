@@ -1,0 +1,34 @@
+{
+  "range": {
+    "start": 1030,
+    "end": 1229
+  },
+  "checked_pages": 200,
+  "ok_pages": 200,
+  "non_ok_pages": 0,
+  "first_ok_page": 1030,
+  "last_ok_page": 1229,
+  "top_group_patterns": [
+    {
+      "pattern": "2010:200",
+      "pages": 99
+    },
+    {
+      "pattern": "2009:200",
+      "pages": 80
+    },
+    {
+      "pattern": "2011:200",
+      "pages": 19
+    },
+    {
+      "pattern": "2010:164, 2011:36",
+      "pages": 1
+    },
+    {
+      "pattern": "2010:168, 2009:32",
+      "pages": 1
+    }
+  ],
+  "sample_non_ok_pages": []
+}

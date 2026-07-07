@@ -1,0 +1,60 @@
+{
+  "homepage": {
+    "url": "https://www.bleepingcomputer.com/",
+    "status": 200,
+    "final_url": "https://www.bleepingcomputer.com/",
+    "content_type": "text/html; charset=UTF-8",
+    "body_length": 114678,
+    "alternate_links": [
+      {
+        "rel": "alternate",
+        "title": "Bleeping Computer's News",
+        "href": "https://www.bleepingcomputer.com/feed/",
+        "type": "application/rss+xml"
+      }
+    ],
+    "canonical": "https://www.bleepingcomputer.com/"
+  },
+  "feeds": [
+    {
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/feed/",
+      "content_type": "text/xml; charset=utf-8",
+      "root_tag": "rss",
+      "item_count_visible": 15,
+      "sample_titles": [
+        "JadePuffer ransomware used AI agent to automate entire attack",
+        "NetNut proxy network disrupted, 2 million infected devices cut off",
+        "ARToken PhaaS exposes EvilTokens' Microsoft 365 phishing toolkit",
+        "Claude Fable 5 isn’t permanently leaving subscriptions, Anthropic says",
+        "Claude Fable relaunch disappoints users with nerfed performance"
+      ]
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/rss.xml",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/feed",
+      "status": 200,
+      "final_url": "https://www.bleepingcomputer.com/feed/",
+      "content_type": "text/xml; charset=utf-8",
+      "root_tag": "rss",
+      "item_count_visible": 15,
+      "sample_titles": [
+        "JadePuffer ransomware used AI agent to automate entire attack",
+        "NetNut proxy network disrupted, 2 million infected devices cut off",
+        "ARToken PhaaS exposes EvilTokens' Microsoft 365 phishing toolkit",
+        "Claude Fable 5 isn’t permanently leaving subscriptions, Anthropic says",
+        "Claude Fable relaunch disappoints users with nerfed performance"
+      ]
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/feed.xml",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "homepage": {
+    "url": "https://www.cnbcindonesia.com/",
+    "status": 200,
+    "final_url": "https://www.cnbcindonesia.com/",
+    "content_type": "text/html; charset=UTF-8",
+    "body_length": 239879,
+    "title": "CNBC Indonesia - Berita Ekonomi & Bisnis Terkini Hari Ini",
+    "canonical": "https://www.cnbcindonesia.com",
+    "alternate_links": [],
+    "tech_links": [
+      "https://www.cnbcindonesia.com/tech",
+      "https://www.cnbcindonesia.com/tech/20260705152453-37-748158/jangan-asal-pinjam-kabel-charger-ini-alasannya",
+      "https://www.cnbcindonesia.com/tech/20260705170944-37-748173/profesi-gaji-tinggi-terancam-jadi-pengangguran"
+    ],
+    "body_preview": "<!DOCTYPE html>\n<html lang=\"id\" class=\"scroll-smooth\" data-critters-container>\n\n    <head>\n    <link rel=\"preconnect\" href=\"https://analytics.google.com\">\n    <link href=\"https://analytics.google.com\" rel=\"dns-prefetch\">\n\n    <link rel=\"preconnect\" href=\"https://www.google-analytics.com\">\n    <link href=\"https://www.google-analytics.com\" rel=\"dns-prefetch\">\n\n    <link rel=\"preconnect\" href=\"https://www.googletagmanager.com\">\n    <link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">\n\n    <link rel=\"preconnect\" href=\"https://cdn.cnbcindonesia.com\">\n    <link rel=\"preconnect\" href=\"https://cdn.cnbcindonesia.com\" crossorigin>\n\n    <link href=\"https://www.cnbcindonesia.com\" rel=\"dns-prefetch\">\n        <link href=\"https://cdn.cnbcindonesia.com\" rel=\"dns-prefetch\">\n        <link href=",
+    "error": ""
+  },
+  "feeds": [
+    {
+      "url": "https://www.cnbcindonesia.com/rss",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/rss",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 115232,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" xmlns:media=\"http://search.yahoo.com/mrss/\">\n\t<channel>\n\t\t<lastBuildDate>Sun, 05 Jul 2026 20:42:17 +0700</lastBuildDate>\n\t\t<title>CNBC Indonesia - Berita Ekonomi dan Bisnis Terkini Hari Ini</title>\n\t\t<description>CNBC Indonesia menyajikan berita terkini, riset, dan analisis mendalam seputar ekonomi, bisnis, pasar modal, bank, investasi, tech,",
+      "error": "",
+      "root_tag": "rss",
+      "item_count_visible": 100,
+      "sample_items": [
+        {
+          "title": "Prosesi Perpisahan Khamenei Dimulai, Ribuan Pelayat penuhi Teheran",
+          "link": "https://www.cnbcindonesia.com/news/20260705165812-7-748165/prosesi-perpisahan-khamenei-dimulai-ribuan-pelayat-penuhi-teheran",
+          "pubDate": "Sun, 05 Jul 2026 20:30:13 +0700"
+        },
+        {
+          "title": "Profesi Gaji Tinggi Terancam Jadi Pengangguran",
+          "link": "https://www.cnbcindonesia.com/tech/20260705170944-37-748173/profesi-gaji-tinggi-terancam-jadi-pengangguran",
+          "pubDate": "Sun, 05 Jul 2026 20:15:44 +0700"
+        },
+        {
+          "title": "Agenda Penting Pekan Depan: Sinyal The Fed hingga Inflasi China",
+          "link": "https://www.cnbcindonesia.com/research/20260705102739-128-748126/agenda-penting-pekan-depan-sinyal-the-fed-hingga-inflasi-china",
+          "pubDate": "Sun, 05 Jul 2026 20:00:03 +0700"
+        },
+        {
+          "title": "Studi Ilmiah Soal Kecerdasaan Anak Turun dari Ibu atau Ayah",
+          "link": "https://www.cnbcindonesia.com/lifestyle/20260705185614-33-748184/studi-ilmiah-soal-kecerdasaan-anak-turun-dari-ibu-atau-ayah",
+          "pubDate": "Sun, 05 Jul 2026 19:37:14 +0700"
+        },
+        {
+          "title": "Jangan Kelewat! Set Gelas dan Piring Mewah di Transmart Lagi Diskon",
+          "link": "https://www.cnbcindonesia.com/news/20260705165712-4-748164/jangan-kelewat-set-gelas-piring-mewah-di-transmart-lagi-diskon",
+          "pubDate": "Sun, 05 Jul 2026 19:15:12 +0700"
+        },
+        {
+          "title": "Skandal Besar! Presiden RI dan Satu Dunia Kena Tipu",
+          "link": "https://www.cnbcindonesia.com/market/20260705160142-17-748163/skandal-besar-presiden-ri-dan-satu-dunia-kena-tipu",
+          "pubDate": "Sun, 05 Jul 2026 19:00:42 +0700"
+        },
+        {
+          "title": "Dedolarisasi dan Relevansi Bank Bulion bagi Indonesia",
+          "link": "https://www.cnbcindonesia.com/opini/20260705184226-14-748180/dedolarisasi-dan-relevansi-bank-bulion-bagi-indonesia",
+          "pubDate": "Sun, 05 Jul 2026 18:52:26 +0700"
+        },
+        {
+          "title": "Psikolog Ungkap Kesalahan Orang Tua yang Bikin Anak Susah Diatur",
+          "link": "https://www.cnbcindonesia.com/lifestyle/20260705184201-33-748179/psikolog-ungkap-kesalahan-orang-tua-yang-bikin-anak-susah-diatur",
+          "pubDate": "Sun, 05 Jul 2026 18:52:01 +0700"
+        },
+        {
+          "title": "Gaji Dosen Rp2,6 Juta: Benarkah Persoalannya Sesederhana Itu?",
+          "link": "https://www.cnbcindonesia.com/opini/20260705183655-14-748178/gaji-dosen-rp26-juta-benarkah-persoalannya-sesederhana-itu",
+          "pubDate": "Sun, 05 Jul 2026 18:48:00 +0700"
+        },
+        {
+          "title": "Jangan Salahkan Nasi, Ternyata Ini Penyebab Utama Perut Buncit",
+          "link": "https://www.cnbcindonesia.com/lifestyle/20260705155624-33-748161/jangan-salahkan-nasi-ternyata-ini-penyebab-utama-perut-buncit",
+          "pubDate": "Sun, 05 Jul 2026 18:45:24 +0700"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/rss/",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/rss/",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 115232,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" xmlns:media=\"http://search.yahoo.com/mrss/\">\n\t<channel>\n\t\t<lastBuildDate>Sun, 05 Jul 2026 20:41:58 +0700</lastBuildDate>\n\t\t<title>CNBC Indonesia - Berita Ekonomi dan Bisnis Terkini Hari Ini</title>\n\t\t<description>CNBC Indonesia menyajikan berita terkini, riset, dan analisis mendalam seputar ekonomi, bisnis, pasar modal, bank, investasi, tech,",
+      "error": "",
+      "root_tag": "rss",
+      "item_count_visible": 100,
+      "sample_items": [
+        {
+          "title": "Prosesi Perpisahan Khamenei Dimulai, Ribuan Pelayat penuhi Teheran",
+          "link": "https://www.cnbcindonesia.com/news/20260705165812-7-748165/prosesi-perpisahan-khamenei-dimulai-ribuan-pelayat-penuhi-teheran",
+          "pubDate": "Sun, 05 Jul 2026 20:30:13 +0700"
+        },
+        {
+          "title": "Profesi Gaji Tinggi Terancam Jadi Pengangguran",
+          "link": "https://www.cnbcindonesia.com/tech/20260705170944-37-748173/profesi-gaji-tinggi-terancam-jadi-pengangguran",
+          "pubDate": "Sun, 05 Jul 2026 20:15:44 +0700"
+        },
+        {
+          "title": "Agenda Penting Pekan Depan: Sinyal The Fed hingga Inflasi China",
+          "link": "https://www.cnbcindonesia.com/research/20260705102739-128-748126/agenda-penting-pekan-depan-sinyal-the-fed-hingga-inflasi-china",
+          "pubDate": "Sun, 05 Jul 2026 20:00:03 +0700"
+        },
+        {
+          "title": "Studi Ilmiah Soal Kecerdasaan Anak Turun dari Ibu atau Ayah",
+          "link": "https://www.cnbcindonesia.com/lifestyle/20260705185614-33-748184/studi-ilmiah-soal-kecerdasaan-anak-turun-dari-ibu-atau-ayah",
+          "pubDate": "Sun, 05 Jul 2026 19:37:14 +0700"
+        },
+        {
+          "title": "Jangan Kelewat! Set Gelas dan Piring Mewah di Transmart Lagi Diskon",
+          "link": "https://www.cnbcindonesia.com/news/20260705165712-4-748164/jangan-kelewat-set-gelas-piring-mewah-di-transmart-lagi-diskon",
+          "pubDate": "Sun, 05 Jul 2026 19:15:12 +0700"
+        },
+        {
+          "title": "Skandal Besar! Presiden RI dan Satu Dunia Kena Tipu",
+          "link": "https://www.cnbcindonesia.com/market/20260705160142-17-748163/skandal-besar-presiden-ri-dan-satu-dunia-kena-tipu",
+          "pubDate": "Sun, 05 Jul 2026 19:00:42 +0700"
+        },
+        {
+          "title": "Dedolarisasi dan Relevansi Bank Bulion bagi Indonesia",
+          "link": "https://www.cnbcindonesia.com/opini/20260705184226-14-748180/dedolarisasi-dan-relevansi-bank-bulion-bagi-indonesia",
+          "pubDate": "Sun, 05 Jul 2026 18:52:26 +0700"
+        },
+        {
+          "title": "Psikolog Ungkap Kesalahan Orang Tua yang Bikin Anak Susah Diatur",
+          "link": "https://www.cnbcindonesia.com/lifestyle/20260705184201-33-748179/psikolog-ungkap-kesalahan-orang-tua-yang-bikin-anak-susah-diatur",
+          "pubDate": "Sun, 05 Jul 2026 18:52:01 +0700"
+        },
+        {
+          "title": "Gaji Dosen Rp2,6 Juta: Benarkah Persoalannya Sesederhana Itu?",
+          "link": "https://www.cnbcindonesia.com/opini/20260705183655-14-748178/gaji-dosen-rp26-juta-benarkah-persoalannya-sesederhana-itu",
+          "pubDate": "Sun, 05 Jul 2026 18:48:00 +0700"
+        },
+        {
+          "title": "Jangan Salahkan Nasi, Ternyata Ini Penyebab Utama Perut Buncit",
+          "link": "https://www.cnbcindonesia.com/lifestyle/20260705155624-33-748161/jangan-salahkan-nasi-ternyata-ini-penyebab-utama-perut-buncit",
+          "pubDate": "Sun, 05 Jul 2026 18:45:24 +0700"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/feed",
+      "status": 404,
+      "final_url": "https://www.cnbcindonesia.com/feed",
+      "content_type": "text/html; charset=UTF-8",
+      "body_length": 68419,
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"id\">\n\n    <head>\n    <link rel=\"preconnect\" href=\"https://analytics.google.com\">\n    <link href=\"https://analytics.google.com\" rel=\"dns-prefetch\">\n\n    <link rel=\"preconnect\" href=\"https://www.google-analytics.com\">\n    <link href=\"https://www.google-analytics.com\" rel=\"dns-prefetch\">\n\n    <link rel=\"preconnect\" href=\"https://www.googletagmanager.com\">\n    <link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">\n\n    <link rel=\"preconnect\" href=\"https://cdn.c",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/tech/rss",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/tech/rss",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 116682,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" xmlns:media=\"http://search.yahoo.com/mrss/\">\n\t<channel>\n\t\t<lastBuildDate>Sun, 05 Jul 2026 20:43:01 +0700</lastBuildDate>\n\t\t<title>Tech - Berita Terkini Tech, Startup, Bitcoin - CNBC Indonesia</title>\n\t\t<description>CNBC Indonesia menyajikan berita terkini dan analisis mendalam seputar startup, tech, teknologi finansial, peer to peer lending, ",
+      "error": "",
+      "root_tag": "rss",
+      "item_count_visible": 100,
+      "sample_items": [
+        {
+          "title": "Profesi Gaji Tinggi Terancam Jadi Pengangguran",
+          "link": "https://www.cnbcindonesia.com/tech/20260705170944-37-748173/profesi-gaji-tinggi-terancam-jadi-pengangguran",
+          "pubDate": "Sun, 05 Jul 2026 20:15:44 +0700"
+        },
+        {
+          "title": "Jangan Asal Pinjam Kabel Charger! Ini Alasannya",
+          "link": "https://www.cnbcindonesia.com/tech/20260705152453-37-748158/jangan-asal-pinjam-kabel-charger-ini-alasannya",
+          "pubDate": "Sun, 05 Jul 2026 17:45:00 +0700"
+        },
+        {
+          "title": "Kota Kuno yang Hilang Ditemukan, Ungkap Kisah Peradaban Manusia",
+          "link": "https://www.cnbcindonesia.com/tech/20260705134408-37-748149/kota-kuno-yang-hilang-ditemukan-ungkap-kisah-peradaban-manusia",
+          "pubDate": "Sun, 05 Jul 2026 15:00:00 +0700"
+        },
+        {
+          "title": "Sakit Hati Dipecat, Eks Pegawai Nekat Hapus Server Senilai Rp12,8 M",
+          "link": "https://www.cnbcindonesia.com/tech/20260705110409-37-748132/sakit-hati-dipecat-eks-pegawai-nekat-hapus-server-senilai-rp128-m",
+          "pubDate": "Sun, 05 Jul 2026 11:45:00 +0700"
+        },
+        {
+          "title": "Ramai-Ramai Negara Terapkan Aturan RI, dari Amerika hingga Eropa",
+          "link": "https://www.cnbcindonesia.com/tech/20260705094804-37-748124/ramai-ramai-negara-terapkan-aturan-ri-dari-amerika-hingga-eropa",
+          "pubDate": "Sun, 05 Jul 2026 10:30:00 +0700"
+        },
+        {
+          "title": "Pengganti Freon Sudah Ditemukan, AC dan Kulkas Bakal Berubah",
+          "link": "https://www.cnbcindonesia.com/tech/20260705073447-37-748099/pengganti-freon-sudah-ditemukan-ac-dan-kulkas-bakal-berubah",
+          "pubDate": "Sun, 05 Jul 2026 08:30:00 +0700"
+        },
+        {
+          "title": "Ahli IPB \"Salahkan\" Lampu LED, Kunang-Kunang Satu per Satu Hilang",
+          "link": "https://www.cnbcindonesia.com/tech/20260704192940-37-748079/ahli-ipb-salahkan-lampu-led-kunang-kunang-satu-per-satu-hilang",
+          "pubDate": "Sat, 04 Jul 2026 20:45:00 +0700"
+        },
+        {
+          "title": "Aktor China Jadi Korban AI, Banting Setir Jualan Sayur di Pasar",
+          "link": "https://www.cnbcindonesia.com/tech/20260704184311-37-748060/aktor-china-jadi-korban-ai-banting-setir-jualan-sayur-di-pasar",
+          "pubDate": "Sat, 04 Jul 2026 20:15:00 +0700"
+        },
+        {
+          "title": "Fenomena Baru di Korea: Aplikasi Belanja \"Palsu\" Jadi Pelarian Gen Z",
+          "link": "https://www.cnbcindonesia.com/tech/20260704165244-37-748049/fenomena-baru-di-korea-aplikasi-belanja-palsu-jadi-pelarian-gen-z",
+          "pubDate": "Sat, 04 Jul 2026 18:15:00 +0700"
+        },
+        {
+          "title": "Bukan Main! Para Raksasa Korea Mau Tebar Duit Rp3.661 T di Lokasi Ini",
+          "link": "https://www.cnbcindonesia.com/tech/20260704155037-37-748044/bukan-main-para-raksasa-korea-mau-tebar-duit-rp3661-t-di-lokasi-ini",
+          "pubDate": "Sat, 04 Jul 2026 17:15:00 +0700"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/tech/rss/",
+      "status": 200,
+      "final_url": "https://www.cnbcindonesia.com/tech/rss/",
+      "content_type": "text/xml;charset=UTF-8",
+      "body_length": 116682,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" xmlns:media=\"http://search.yahoo.com/mrss/\">\n\t<channel>\n\t\t<lastBuildDate>Sun, 05 Jul 2026 20:43:19 +0700</lastBuildDate>\n\t\t<title>Tech - Berita Terkini Tech, Startup, Bitcoin - CNBC Indonesia</title>\n\t\t<description>CNBC Indonesia menyajikan berita terkini dan analisis mendalam seputar startup, tech, teknologi finansial, peer to peer lending, ",
+      "error": "",
+      "root_tag": "rss",
+      "item_count_visible": 100,
+      "sample_items": [
+        {
+          "title": "Profesi Gaji Tinggi Terancam Jadi Pengangguran",
+          "link": "https://www.cnbcindonesia.com/tech/20260705170944-37-748173/profesi-gaji-tinggi-terancam-jadi-pengangguran",
+          "pubDate": "Sun, 05 Jul 2026 20:15:44 +0700"
+        },
+        {
+          "title": "Jangan Asal Pinjam Kabel Charger! Ini Alasannya",
+          "link": "https://www.cnbcindonesia.com/tech/20260705152453-37-748158/jangan-asal-pinjam-kabel-charger-ini-alasannya",
+          "pubDate": "Sun, 05 Jul 2026 17:45:00 +0700"
+        },
+        {
+          "title": "Kota Kuno yang Hilang Ditemukan, Ungkap Kisah Peradaban Manusia",
+          "link": "https://www.cnbcindonesia.com/tech/20260705134408-37-748149/kota-kuno-yang-hilang-ditemukan-ungkap-kisah-peradaban-manusia",
+          "pubDate": "Sun, 05 Jul 2026 15:00:00 +0700"
+        },
+        {
+          "title": "Sakit Hati Dipecat, Eks Pegawai Nekat Hapus Server Senilai Rp12,8 M",
+          "link": "https://www.cnbcindonesia.com/tech/20260705110409-37-748132/sakit-hati-dipecat-eks-pegawai-nekat-hapus-server-senilai-rp128-m",
+          "pubDate": "Sun, 05 Jul 2026 11:45:00 +0700"
+        },
+        {
+          "title": "Ramai-Ramai Negara Terapkan Aturan RI, dari Amerika hingga Eropa",
+          "link": "https://www.cnbcindonesia.com/tech/20260705094804-37-748124/ramai-ramai-negara-terapkan-aturan-ri-dari-amerika-hingga-eropa",
+          "pubDate": "Sun, 05 Jul 2026 10:30:00 +0700"
+        },
+        {
+          "title": "Pengganti Freon Sudah Ditemukan, AC dan Kulkas Bakal Berubah",
+          "link": "https://www.cnbcindonesia.com/tech/20260705073447-37-748099/pengganti-freon-sudah-ditemukan-ac-dan-kulkas-bakal-berubah",
+          "pubDate": "Sun, 05 Jul 2026 08:30:00 +0700"
+        },
+        {
+          "title": "Ahli IPB \"Salahkan\" Lampu LED, Kunang-Kunang Satu per Satu Hilang",
+          "link": "https://www.cnbcindonesia.com/tech/20260704192940-37-748079/ahli-ipb-salahkan-lampu-led-kunang-kunang-satu-per-satu-hilang",
+          "pubDate": "Sat, 04 Jul 2026 20:45:00 +0700"
+        },
+        {
+          "title": "Aktor China Jadi Korban AI, Banting Setir Jualan Sayur di Pasar",
+          "link": "https://www.cnbcindonesia.com/tech/20260704184311-37-748060/aktor-china-jadi-korban-ai-banting-setir-jualan-sayur-di-pasar",
+          "pubDate": "Sat, 04 Jul 2026 20:15:00 +0700"
+        },
+        {
+          "title": "Fenomena Baru di Korea: Aplikasi Belanja \"Palsu\" Jadi Pelarian Gen Z",
+          "link": "https://www.cnbcindonesia.com/tech/20260704165244-37-748049/fenomena-baru-di-korea-aplikasi-belanja-palsu-jadi-pelarian-gen-z",
+          "pubDate": "Sat, 04 Jul 2026 18:15:00 +0700"
+        },
+        {
+          "title": "Bukan Main! Para Raksasa Korea Mau Tebar Duit Rp3.661 T di Lokasi Ini",
+          "link": "https://www.cnbcindonesia.com/tech/20260704155037-37-748044/bukan-main-para-raksasa-korea-mau-tebar-duit-rp3661-t-di-lokasi-ini",
+          "pubDate": "Sat, 04 Jul 2026 17:15:00 +0700"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnbcindonesia.com/tech/feed",
+      "status": 404,
+      "final_url": "https://www.cnbcindonesia.com/tech/feed",
+      "content_type": "text/html; charset=UTF-8",
+      "body_length": 68502,
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"id\">\n\n    <head>\n    <link rel=\"preconnect\" href=\"https://analytics.google.com\">\n    <link href=\"https://analytics.google.com\" rel=\"dns-prefetch\">\n\n    <link rel=\"preconnect\" href=\"https://www.google-analytics.com\">\n    <link href=\"https://www.google-analytics.com\" rel=\"dns-prefetch\">\n\n    <link rel=\"preconnect\" href=\"https://www.googletagmanager.com\">\n    <link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">\n\n    <link rel=\"preconnect\" href=\"https://cdn.c",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
+}

@@ -1,0 +1,1328 @@
+{
+  "url": "https://www.theverge.com/robots.txt",
+  "sitemaps": [
+    "https://www.theverge.com/sitemaps/google_news",
+    "https://www.theverge.com/sitemaps"
+  ],
+  "groups": [
+    {
+      "user_agents": [
+        "Amazonbot"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Applebot"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "GPTBot"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "A6-Indexer"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "AhrefsBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "AI2Bot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "AI2Bot-DeepResearchEval"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Ai2Bot-Dolma"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "aiHitBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Anchor Browser"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "anthropic-ai"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "ApifyBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "ApifyWebsiteContentCrawler"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Applebot-Extended"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Baiduspider"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "betaBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "BLEXBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "botify"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "brands-bot-logo"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Brightbot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Bytespider"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "calculon"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "CCBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "ChatGLM-Spider"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "ChatGPT-User"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Claude-SearchBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Claude-User"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Claude-Web"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "ClaudeBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "CloudVertexBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "cohere-ai"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "cohere-training-data-crawler"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "collection@infegy.com"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Cotoyogi"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Crawl4AI"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "CrunchBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "deepcrawl"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "DeepSeekBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Diffbot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "DirBuster"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "DTS"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "DuckAssistBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "EasouSpider"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "FacebookBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "FirecrawlAgent"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "FriendlyCrawler"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "GlutenCrawler"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Google-CloudVertexBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Google-Extended"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "GrapeshotCrawler"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "iaskspider"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "ICC-Crawler"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "ImagesiftBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "img2dataset"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "JackCrawl"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Jetslide"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "linkapedia_bot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Mediatoolkitbot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "MegaIndex"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "meta-externalagent"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "meta-externalfetcher"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Microsoft BITS"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Microsoft URL Control"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Microsoft-WebDAV-MiniRedir"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "MistralAI-User"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "news-please"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Novellum"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "NTENTbot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Nutch"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "omgili"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Omgilibot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "OpenLinkProfiler"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Perplexity-User"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "PerplexityBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "PetalBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Primalbot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "python-requests"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Re-Animator"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Riddler"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "SafeDNSBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "SBIntuitionsBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Scrapy"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "SearchAtlas"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "SemanticScholarBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "SemrushBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "SentiBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Sogou"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Spider-Pig"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "sqlmap"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "StorygizeBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Test Certificate Info"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "TikTokSpider"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Timpibot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Turnitin"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "uipbot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "vBSEO"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "VegeBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "VelenPublicWebCrawler"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Web Link Validator"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "WebCruiser"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "webzio-extended"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Xenu"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "YouBot"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [
+        "/wp-admin/admin-ajax.php"
+      ],
+      "disallow": [
+        "/wp-admin/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Googlebot-News"
+      ],
+      "allow": [],
+      "disallow": [
+        "/ad/",
+        "/sponsored/",
+        "/sp/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/admin",
+        "/newfanshot",
+        "/users/*/replies",
+        "/users/*/comments",
+        "/login",
+        "/account",
+        "/auth/*",
+        "/chorus_auth",
+        "/sso",
+        "/search",
+        "/the-highlight$",
+        "/share$",
+        "/share/*",
+        "/share?*"
+      ],
+      "other": []
+    }
+  ],
+  "wildcard_groups": [
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [
+        "/wp-admin/admin-ajax.php"
+      ],
+      "disallow": [
+        "/wp-admin/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [
+        "/sp/"
+      ],
+      "disallow": [
+        "/admin",
+        "/newfanshot",
+        "/users/*/replies",
+        "/users/*/comments",
+        "/login",
+        "/account",
+        "/auth/*",
+        "/chorus_auth",
+        "/sso",
+        "/search",
+        "/the-highlight$",
+        "/share$",
+        "/share/*",
+        "/share?*"
+      ],
+      "other": []
+    }
+  ],
+  "line_count": 441
+}

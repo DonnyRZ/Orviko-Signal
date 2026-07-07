@@ -1,0 +1,55 @@
+{
+  "audited_articles": 8,
+  "field_consistency": {
+    "canonical_url": {
+      "present_count": 8,
+      "missing_count": 0,
+      "all_present": true
+    },
+    "title_tag": {
+      "present_count": 8,
+      "missing_count": 0,
+      "all_present": true
+    },
+    "og_title": {
+      "present_count": 8,
+      "missing_count": 0,
+      "all_present": true
+    },
+    "twitter_title": {
+      "present_count": 0,
+      "missing_count": 8,
+      "all_present": false
+    },
+    "meta_description": {
+      "present_count": 8,
+      "missing_count": 0,
+      "all_present": true
+    },
+    "published_at_meta": {
+      "present_count": 8,
+      "missing_count": 0,
+      "all_present": true
+    },
+    "json_ld_present": {
+      "present_count": 8,
+      "missing_count": 0,
+      "all_present": true
+    },
+    "news_article_json_ld": {
+      "present_count": 8,
+      "missing_count": 0,
+      "all_present": true
+    },
+    "og_image": {
+      "present_count": 8,
+      "missing_count": 0,
+      "all_present": true
+    },
+    "article_paragraphs_in_initial_html": {
+      "present_count": 8,
+      "missing_count": 0,
+      "all_present": true
+    }
+  }
+}

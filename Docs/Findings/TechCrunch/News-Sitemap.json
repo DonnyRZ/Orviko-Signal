@@ -1,0 +1,54 @@
+{
+  "url": "https://techcrunch.com/news-sitemap.xml",
+  "sample_item_count": 8,
+  "sample_items": [
+    {
+      "index": 1,
+      "title": "New Google commercial imagines a Declaration of Independence written with help from AI",
+      "link": "https://techcrunch.com/2026/07/04/new-google-commercial-imagines-a-declaration-of-independence-written-with-help-from-ai/",
+      "publication_date": "2026-07-04T20:55:25+00:00"
+    },
+    {
+      "index": 2,
+      "title": "Midjourney wants Hollywood studios to reveal the details of their AI usage",
+      "link": "https://techcrunch.com/2026/07/04/midjourney-wants-hollywood-studios-to-reveal-the-details-of-their-ai-usage/",
+      "publication_date": "2026-07-04T18:00:05+00:00"
+    },
+    {
+      "index": 3,
+      "title": "Alibaba reportedly bans employees from using Claude Code",
+      "link": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+      "publication_date": "2026-07-04T16:32:08+00:00"
+    },
+    {
+      "index": 4,
+      "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
+      "link": "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/",
+      "publication_date": "2026-07-04T15:51:32+00:00"
+    },
+    {
+      "index": 5,
+      "title": "The only AI glossary you&#8217;ll need this year",
+      "link": "https://techcrunch.com/2026/07/03/artificial-intelligence-definition-glossary-hallucinations-guide-to-common-ai-terms/",
+      "publication_date": "2026-07-03T21:20:00+00:00"
+    },
+    {
+      "index": 6,
+      "title": "The browser wars aren&#8217;t about search anymore — here are the best alternatives to Chrome and Safari",
+      "link": "https://techcrunch.com/2026/07/03/as-the-browser-wars-heat-up-here-are-the-hottest-alternatives-to-chrome-and-safari-in-2026/",
+      "publication_date": "2026-07-03T18:43:00+00:00"
+    },
+    {
+      "index": 7,
+      "title": "The Dune keypad device can be your meeting controller and more",
+      "link": "https://techcrunch.com/2026/07/03/the-dune-keypad-device-can-be-your-meeting-controller-and-more/",
+      "publication_date": "2026-07-03T18:28:30+00:00"
+    },
+    {
+      "index": 8,
+      "title": "Chevy built an all-American EV truck — why is nobody buying it?",
+      "link": "https://techcrunch.com/2026/07/03/chevy-built-an-all-american-ev-truck-why-is-nobody-buying-it/",
+      "publication_date": "2026-07-03T16:30:00+00:00"
+    }
+  ]
+}

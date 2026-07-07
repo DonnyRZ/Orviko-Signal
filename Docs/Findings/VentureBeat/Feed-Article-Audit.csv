@@ -1,0 +1,8 @@
+index,url,request_status,blocked_or_checkpointed,canonical_url,title_tag,og_title,twitter_title,meta_description,published_at_meta,json_ld_present,news_article_json_ld,og_image,article_paragraphs_in_initial_html
+1,https://venturebeat.com/technology/how-americas-250th-birthday-became-a-test-of-ai-powered-collective-intelligence,429,True,False,True,False,False,False,False,False,False,False,True
+2,https://venturebeat.com/orchestration/trunk-tools-stack-cut-document-review-from-60-days-to-10-by-ditching-general-purpose-models,429,True,False,True,False,False,False,False,False,False,False,True
+3,https://venturebeat.com/orchestration/enterprises-lost-claude-fable-5-for-a-few-weeks-new-data-shows-two-thirds-had-already-built-their-hedge,429,True,False,True,False,False,False,False,False,False,False,True
+4,https://venturebeat.com/orchestration/new-alibaba-ai-framework-skips-loading-every-tool-cutting-agent-token-use-99,429,True,False,True,False,False,False,False,False,False,False,True
+5,https://venturebeat.com/technology/z-ai-launches-zcode-to-challenge-cursor-claude-code-and-github-copilot-in-ai-coding,429,True,False,True,False,False,False,False,False,False,False,True
+6,https://venturebeat.com/resources/the-control-gap-enterprise-ai-organizations-have-an-ownership-problem-not-a-technology-problem-and-most-are-governing-it-by-hand,429,True,False,True,False,False,False,False,False,False,False,True
+7,https://venturebeat.com/technology/anthropic-is-bringing-back-claude-fable-5-globally-after-us-lifts-export-control-order-where-can-enterprises-access-it,429,True,False,True,False,False,False,False,False,False,False,True

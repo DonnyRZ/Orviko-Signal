@@ -1,0 +1,188 @@
+{
+  "homepage": {
+    "url": "https://news.dailysocial.id/",
+    "status": 200,
+    "final_url": "https://news.dailysocial.id/",
+    "content_type": "text/html; charset=UTF-8",
+    "body_length": 179024,
+    "title": "DailySocial.ID - Berita startup, teknologi, inovasi Indonesia.",
+    "canonical": "https://news.dailysocial.id/",
+    "alternate_links": [],
+    "relevant_links": [
+      "https://news.dailysocial.id/post/ketika-keputusan-investasi-bisa-berujung-pidana-sinyal-bahaya-bagi-ekonomi-digital-indonesia/",
+      "https://news.dailysocial.id/post/pendanaan-startup-indonesia-tahun-2025-turun-ke-usd-355-juta-ma-jadi-jalur-exit-utama/",
+      "https://news.dailysocial.id/post/startup-insurtech-igloo-dapat-pendanaan-us5-juta-dari-tokio-marine/",
+      "https://news.dailysocial.id/post/tag/fintech/"
+    ],
+    "body_preview": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n<!-- Jetpack Site Verification Tags -->\n<meta name=\"google-site-verification\" content=\"K74FAxl0CfUjTDsPiEeT3PStJSiK9eATda2qXo2UGHY\">\n\n\t<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n\t<meta name=\"description\" content=\"Berita startup, teknologi, inovasi Indonesia.\" />\n\t<link rel=\"canonical\" href=\"https://news.dailysocial.id/\" />\n\t<link rel=\"next\" href=\"https://news.dailysocial.id/page/2/\" />\n\t<meta property=\"og:locale\" content=\"en_US\" />\n\t<meta property=\"og:type\" content=\"website\"",
+    "error": ""
+  },
+  "feeds": [
+    {
+      "url": "https://news.dailysocial.id/feed/",
+      "status": 200,
+      "final_url": "https://news.dailysocial.id/",
+      "content_type": "text/html; charset=UTF-8",
+      "body_length": 179192,
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n<!-- Jetpack Site Verification Tags -->\n<meta name=\"google-site-verification\" content=\"K74FAxl0CfUjTDsPiEeT3PStJSiK9eATda2qXo2UGHY\">\n\n\t<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n\t",
+      "error": "",
+      "parse_error": "not well-formed (invalid token): line 22, column 1702"
+    },
+    {
+      "url": "https://news.dailysocial.id/feed",
+      "status": 200,
+      "final_url": "https://news.dailysocial.id/",
+      "content_type": "text/html; charset=UTF-8",
+      "body_length": 179192,
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n<!-- Jetpack Site Verification Tags -->\n<meta name=\"google-site-verification\" content=\"K74FAxl0CfUjTDsPiEeT3PStJSiK9eATda2qXo2UGHY\">\n\n\t<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n\t",
+      "error": "",
+      "parse_error": "not well-formed (invalid token): line 22, column 1702"
+    },
+    {
+      "url": "https://news.dailysocial.id/rss",
+      "status": 200,
+      "final_url": "https://news.dailysocial.id/",
+      "content_type": "text/html; charset=UTF-8",
+      "body_length": 179192,
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n<!-- Jetpack Site Verification Tags -->\n<meta name=\"google-site-verification\" content=\"K74FAxl0CfUjTDsPiEeT3PStJSiK9eATda2qXo2UGHY\">\n\n\t<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n\t",
+      "error": "",
+      "parse_error": "not well-formed (invalid token): line 22, column 1702"
+    },
+    {
+      "url": "https://news.dailysocial.id/rss/",
+      "status": 200,
+      "final_url": "https://news.dailysocial.id/",
+      "content_type": "text/html; charset=UTF-8",
+      "body_length": 179192,
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n<!-- Jetpack Site Verification Tags -->\n<meta name=\"google-site-verification\" content=\"K74FAxl0CfUjTDsPiEeT3PStJSiK9eATda2qXo2UGHY\">\n\n\t<!-- This site is optimized with the Yoast SEO plugin v27.9 - https://yoast.com/product/yoast-seo-wordpress/ -->\n\t",
+      "error": "",
+      "parse_error": "not well-formed (invalid token): line 22, column 1702"
+    },
+    {
+      "url": "https://news.dailysocial.id/post/category/tech-business/feed/",
+      "status": 200,
+      "final_url": "https://news.dailysocial.id/post/category/tech-business/feed/",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "body_length": 37017,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>Tech Business Archives - DailySocial.ID</title>\n\t<atom:link href=\"https://news.dailysocial.id/post/category/tech-bu",
+      "error": "",
+      "root_tag": "rss",
+      "item_count_visible": 20,
+      "sample_items": [
+        {
+          "title": "“Agentic AI” Jadi Topik Hangat di B2B Tech Asia Expo 2026",
+          "link": "https://news.dailysocial.id/post/agentic-ai-jadi-topik-hangat-di-b2b-tech-asia-expo-2026/",
+          "pubDate": "Fri, 03 Jul 2026 06:47:00 +0000"
+        },
+        {
+          "title": "Labamu Soroti ERP dan AI sebagai Fondasi Baru Operasional Bisnis di B2B Tech Asia 2026",
+          "link": "https://news.dailysocial.id/post/labamu-soroti-erp-dan-ai-sebagai-fondasi-baru-operasional-bisnis-di-b2b-tech-asia-2026/",
+          "pubDate": "Wed, 01 Jul 2026 04:34:24 +0000"
+        },
+        {
+          "title": "B2B Tech Asia Expo 2026 Resmi Dibuka di Tengah Meningkatnya Adopsi AI Enterprise di Asia Tenggara",
+          "link": "https://news.dailysocial.id/post/b2b-tech-asia-expo-2026-resmi-dibuka-di-tengah-meningkatnya-adopsi-ai-enterprise-di-asia-tenggara/",
+          "pubDate": "Wed, 01 Jul 2026 03:20:16 +0000"
+        },
+        {
+          "title": "OJK Terbitkan Aturan Financial Influencer dalam POJK 06/2026 untuk Lindungi Konsumen",
+          "link": "https://news.dailysocial.id/post/ojk-terbitkan-aturan-financial-influencer-dalam-pojk-06-2026-untuk-lindungi-konsumen/",
+          "pubDate": "Thu, 25 Jun 2026 01:00:13 +0000"
+        },
+        {
+          "title": "Google Cloud Tunjuk Karim Siregar sebagai Country Director Indonesia",
+          "link": "https://news.dailysocial.id/post/google-cloud-tunjuk-karim-siregar-sebagai-country-director-indonesia/",
+          "pubDate": "Wed, 24 Jun 2026 02:19:51 +0000"
+        },
+        {
+          "title": "GoTo dan Grab Akan Terapkan Potongan Ojol 8% Mulai 1 Juli 2026",
+          "link": "https://news.dailysocial.id/post/goto-dan-grab-akan-terapkan-potongan-ojol-8-mulai-1-juli-2026/",
+          "pubDate": "Wed, 24 Jun 2026 02:09:23 +0000"
+        },
+        {
+          "title": "Permen UMKM 3/2026 Isyaratkan Marketplace Pangkas Biaya Layanan 50% untuk Usaha Mikro dan Kecil",
+          "link": "https://news.dailysocial.id/post/permen-umkm-3-2026-isyaratkan-marketplace-pangkas-biaya-layanan-50-untuk-usaha-mikro-dan-kecil/",
+          "pubDate": "Tue, 23 Jun 2026 07:08:00 +0000"
+        },
+        {
+          "title": "Pemerintah Dikabarkan Siapkan Perpres Implementasi AI di Program Prioritas [Updated]",
+          "link": "https://news.dailysocial.id/post/pemerintah-dikabarkan-siapkan-perpres-implementasi-ai-di-program-prioritas-updated/",
+          "pubDate": "Tue, 23 Jun 2026 06:34:04 +0000"
+        },
+        {
+          "title": "Mengapa B2B Tech Berpeluang Menjadi Pasar Besar Indonesia Berikutnya",
+          "link": "https://news.dailysocial.id/post/mengapa-b2b-tech-berpeluang-menjadi-pasar-besar-indonesia-berikutnya/",
+          "pubDate": "Mon, 22 Jun 2026 02:30:23 +0000"
+        },
+        {
+          "title": "Kemenkop Gelar Hackathon Digital Cooperative Expo 2026",
+          "link": "https://news.dailysocial.id/post/kemenkop-gelar-hackathon-digital-cooperative-expo-2026/",
+          "pubDate": "Fri, 19 Jun 2026 07:07:28 +0000"
+        }
+      ]
+    },
+    {
+      "url": "https://news.dailysocial.id/post/category/entrepreneur/feed/",
+      "status": 200,
+      "final_url": "https://news.dailysocial.id/post/category/entrepreneur/feed/",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "body_length": 32641,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>Entrepreneur Archives - DailySocial.ID</title>\n\t<atom:link href=\"https://news.dailysocial.id/post/category/entrepre",
+      "error": "",
+      "root_tag": "rss",
+      "item_count_visible": 20,
+      "sample_items": [
+        {
+          "title": "NADI Hadirkan Akses Koperasi Secara Digital, Jangkau Seluruh Kalangan dengan Fitur Pengukung Usaha yang Lengkap",
+          "link": "https://news.dailysocial.id/post/nasari-digital/",
+          "pubDate": "Fri, 03 May 2024 06:15:11 +0000"
+        },
+        {
+          "title": "1 Miliar Pertama dari Toko Online",
+          "link": "https://news.dailysocial.id/post/ebook-1-miliar-pertama-dari-toko-online/",
+          "pubDate": "Tue, 23 Apr 2024 05:43:21 +0000"
+        },
+        {
+          "title": "Panduan Membuat Welcome Message di Chatbot dari Mekari Qontak",
+          "link": "https://news.dailysocial.id/post/panduan-membuat-welcome-message-di-chatbot-dari-mekari-qontak/",
+          "pubDate": "Sat, 06 Apr 2024 03:24:10 +0000"
+        },
+        {
+          "title": "Microsite dari S.Id, Bantu Toko Online untuk Buat dan Kelola Konten",
+          "link": "https://news.dailysocial.id/post/microsite-dari-s-id-bantu-toko-online-untuk-buat-dan-kelola-konten/",
+          "pubDate": "Fri, 05 Apr 2024 03:43:54 +0000"
+        },
+        {
+          "title": "Cara Menggunakan Fitur Natural Language Processing (NLP) di Chatbot Mekari Qontak",
+          "link": "https://news.dailysocial.id/post/cara-menggunakan-fitur-natural-language-processing-nlp-di-chatbot-mekari-qontak/",
+          "pubDate": "Thu, 04 Apr 2024 02:43:38 +0000"
+        },
+        {
+          "title": "7 Hal yang Harus Dihindari dalam WhatsApp Marketing",
+          "link": "https://news.dailysocial.id/post/whatsapp-marketing/",
+          "pubDate": "Wed, 03 Apr 2024 10:00:43 +0000"
+        },
+        {
+          "title": "Panduan Membuat Checkout Page di OrderOnline.id",
+          "link": "https://news.dailysocial.id/post/panduan-membuat-checkout-page-di-orderonline-id/",
+          "pubDate": "Tue, 02 Apr 2024 07:02:47 +0000"
+        },
+        {
+          "title": "3 Jenis AI Chatbot dari Mekari Qontak untuk Meningkatkan Efisiensi Omnichannel Bisnis",
+          "link": "https://news.dailysocial.id/post/3-jenis-ai-chatbot-dari-mekari-qontak-untuk-meningkatkan-efisiensi-omnichannel-bisnis/",
+          "pubDate": "Tue, 02 Apr 2024 01:02:19 +0000"
+        },
+        {
+          "title": "Tutorial Daftar Jadi Paydia Merchant",
+          "link": "https://news.dailysocial.id/post/tutorial-daftar-jadi-paydia-merchant/",
+          "pubDate": "Sun, 31 Mar 2024 02:21:45 +0000"
+        },
+        {
+          "title": "Perkuat Manajemen Omnichannel Bisnis dengan AI Chatbot",
+          "link": "https://news.dailysocial.id/post/perkuat-manajemen-omnichannel-bisnis-dengan-ai-chatbot/",
+          "pubDate": "Sat, 30 Mar 2024 03:47:57 +0000"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "range": {
+    "start": 830,
+    "end": 1029
+  },
+  "checked_pages": 200,
+  "ok_pages": 199,
+  "non_ok_pages": 1,
+  "first_ok_page": 830,
+  "last_ok_page": 1029,
+  "top_group_patterns": [
+    {
+      "pattern": "2012:200",
+      "pages": 75
+    },
+    {
+      "pattern": "2011:200",
+      "pages": 67
+    },
+    {
+      "pattern": "2013:200",
+      "pages": 56
+    },
+    {
+      "pattern": "2012:142, 2013:58",
+      "pages": 1
+    }
+  ],
+  "sample_non_ok_pages": [
+    {
+      "page": 962,
+      "status": "ERROR: ParseError",
+      "total_entries": 0,
+      "groups": {},
+      "first_samples": [],
+      "last_samples": [],
+      "error_message": "not well-formed (invalid token): line 2192, column 26"
+    }
+  ]
+}

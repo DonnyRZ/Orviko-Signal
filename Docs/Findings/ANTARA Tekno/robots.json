@@ -1,0 +1,94 @@
+{
+  "url": "https://www.antaranews.com/robots.txt",
+  "sitemaps": [],
+  "groups": [
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [
+        "/ajax/*",
+        "/ucnews/*"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "facebookexternalhit"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [
+        "/api/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "Twitterbot"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [
+        "/api/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "BLP_bbot/0.1"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "BLP_bbot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    },
+    {
+      "user_agents": [
+        "ClaudeBot"
+      ],
+      "allow": [],
+      "disallow": [
+        "/"
+      ],
+      "other": []
+    }
+  ],
+  "wildcard_groups": [
+    {
+      "user_agents": [
+        "*"
+      ],
+      "allow": [
+        "/"
+      ],
+      "disallow": [
+        "/ajax/*",
+        "/ucnews/*"
+      ],
+      "other": []
+    }
+  ],
+  "line_count": 21,
+  "status": 200,
+  "final_url": "https://www.antaranews.com/robots.txt",
+  "content_type": "text/plain",
+  "body_preview": "User-agent: *\r\nDisallow: /ajax/*\r\nDisallow: /ucnews/*\r\nAllow: /\r\n\r\nUser-agent: facebookexternalhit\r\nDisallow: /api/\r\nAllow: /\r\n\r\nUser-agent: Twitterbot\r\nDisallow: /api/\r\nAllow: /\r\n\r\nUser-agent: BLP_bbot/0.1\r\nDisallow: /\r\n\r\nUser-agent: BLP_bbot\r\nDisallow: /\r\n\r\nUser-agent: ClaudeBot\r\nDisallow: /",
+  "error": ""
+}

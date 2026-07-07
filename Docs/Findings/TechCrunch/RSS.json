@@ -1,0 +1,270 @@
+{
+  "homepage": {
+    "url": "https://techcrunch.com/",
+    "status": 200,
+    "final_url": "https://techcrunch.com/",
+    "content_type": "text/html; charset=UTF-8",
+    "body_length": 446745,
+    "title": "TechCrunch | Startup and Technology News",
+    "canonical": "https://techcrunch.com/",
+    "alternate_links": [
+      {
+        "rel": "alternate",
+        "type": "application/rss+xml",
+        "title": "TechCrunch » Feed",
+        "href": "https://techcrunch.com/feed/"
+      }
+    ],
+    "body_preview": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<script>(function(html){html.className = html.className.replace(/\\bno-js\\b/,'js')})(document.documentElement);</script>\n\t<script>\n\t\tconst successData = localStorage.getItem('turnstile_verified');\n\t\tconst failData = sessionStorage.getItem('turnstile_failed');\n\t\tconst isBot = failData ? 'true' : successData ? 'false' : null;\n\n\t\twindow.dataLayer = window.dataLayer || [];\n\t\twindow.dataLayer.push({ is_bot: isBot });\n\t</script>\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n\n\t<!-- This site is optimized with the Yoast SEO Premium plugin v25.1 (Yoast SEO v25.1) - https://yoast.com/wordpress/plugins/seo/ -->\n\t<title>TechCrunch | Startup and Technology News</title>\n\t<meta name=\"description\" content=\"TechCrunch | Reporting on the business of technology, startups, venture capital funding, and Si"
+  },
+  "feeds": [
+    {
+      "url": "https://techcrunch.com/feed/",
+      "status": 200,
+      "final_url": "https://techcrunch.com/feed/",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "body_length": 17842,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>TechCrunch</title>\n\t<atom:link href=\"https://techcrunch.com/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https://techcrunch.com/</link>\n\t<description>Startup and Technology News</description>\n\t<lastBuildDate>Sun, 05 Jul 2026 13:34:24 +0000</lastBuildDate>\n\t<language>en-US</language>\n\t<sy:updatePeriod>\n\thourly\t</sy:updatePeriod>\n\t<sy:updateFrequency>\n\t1\t</sy:updateFrequency>\n\t<generator>https://wordpres",
+      "root_tag": "rss",
+      "item_count_visible": 20,
+      "sample_items": [
+        {
+          "title": "What is Bending Spoons? The little-known AOL and Vimeo owner that’s now public",
+          "link": "https://techcrunch.com/2026/07/05/what-is-bending-spoons-everything-to-know-about-aols-acquirer/",
+          "pubDate": "Sun, 05 Jul 2026 13:33:32 +0000"
+        },
+        {
+          "title": "Almost 90 new unicorns have been minted so far this year — here they are",
+          "link": "https://techcrunch.com/2026/07/05/almost-40-new-unicorns-have-been-minted-so-far-this-year-here-they-are/",
+          "pubDate": "Sun, 05 Jul 2026 12:47:39 +0000"
+        },
+        {
+          "title": "New Google commercial imagines a Declaration of Independence written with help from AI",
+          "link": "https://techcrunch.com/2026/07/04/new-google-commercial-imagines-a-declaration-of-independence-written-with-help-from-ai/",
+          "pubDate": "Sat, 04 Jul 2026 20:55:25 +0000"
+        },
+        {
+          "title": "Midjourney wants Hollywood studios to reveal the details of their AI usage",
+          "link": "https://techcrunch.com/2026/07/04/midjourney-wants-hollywood-studios-to-reveal-the-details-of-their-ai-usage/",
+          "pubDate": "Sat, 04 Jul 2026 18:00:05 +0000"
+        },
+        {
+          "title": "Alibaba reportedly bans employees from using Claude Code",
+          "link": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+          "pubDate": "Sat, 04 Jul 2026 16:32:08 +0000"
+        },
+        {
+          "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
+          "link": "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/",
+          "pubDate": "Sat, 04 Jul 2026 15:51:32 +0000"
+        },
+        {
+          "title": "The only AI glossary you’ll need this year",
+          "link": "https://techcrunch.com/2026/07/03/artificial-intelligence-definition-glossary-hallucinations-guide-to-common-ai-terms/",
+          "pubDate": "Fri, 03 Jul 2026 21:20:00 +0000"
+        },
+        {
+          "title": "The browser wars aren’t about search anymore — here are the best alternatives to Chrome and Safari",
+          "link": "https://techcrunch.com/2026/07/03/as-the-browser-wars-heat-up-here-are-the-hottest-alternatives-to-chrome-and-safari-in-2026/",
+          "pubDate": "Fri, 03 Jul 2026 18:43:00 +0000"
+        },
+        {
+          "title": "The Dune keypad device can be your meeting controller and more",
+          "link": "https://techcrunch.com/2026/07/03/the-dune-keypad-device-can-be-your-meeting-controller-and-more/",
+          "pubDate": "Fri, 03 Jul 2026 18:28:30 +0000"
+        },
+        {
+          "title": "Chevy built an all-American EV truck — why is nobody buying it?",
+          "link": "https://techcrunch.com/2026/07/03/chevy-built-an-all-american-ev-truck-why-is-nobody-buying-it/",
+          "pubDate": "Fri, 03 Jul 2026 16:30:00 +0000"
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/feed",
+      "status": 200,
+      "final_url": "https://techcrunch.com/feed/",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "body_length": 17842,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>TechCrunch</title>\n\t<atom:link href=\"https://techcrunch.com/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https://techcrunch.com/</link>\n\t<description>Startup and Technology News</description>\n\t<lastBuildDate>Sun, 05 Jul 2026 13:34:24 +0000</lastBuildDate>\n\t<language>en-US</language>\n\t<sy:updatePeriod>\n\thourly\t</sy:updatePeriod>\n\t<sy:updateFrequency>\n\t1\t</sy:updateFrequency>\n\t<generator>https://wordpres",
+      "root_tag": "rss",
+      "item_count_visible": 20,
+      "sample_items": [
+        {
+          "title": "What is Bending Spoons? The little-known AOL and Vimeo owner that’s now public",
+          "link": "https://techcrunch.com/2026/07/05/what-is-bending-spoons-everything-to-know-about-aols-acquirer/",
+          "pubDate": "Sun, 05 Jul 2026 13:33:32 +0000"
+        },
+        {
+          "title": "Almost 90 new unicorns have been minted so far this year — here they are",
+          "link": "https://techcrunch.com/2026/07/05/almost-40-new-unicorns-have-been-minted-so-far-this-year-here-they-are/",
+          "pubDate": "Sun, 05 Jul 2026 12:47:39 +0000"
+        },
+        {
+          "title": "New Google commercial imagines a Declaration of Independence written with help from AI",
+          "link": "https://techcrunch.com/2026/07/04/new-google-commercial-imagines-a-declaration-of-independence-written-with-help-from-ai/",
+          "pubDate": "Sat, 04 Jul 2026 20:55:25 +0000"
+        },
+        {
+          "title": "Midjourney wants Hollywood studios to reveal the details of their AI usage",
+          "link": "https://techcrunch.com/2026/07/04/midjourney-wants-hollywood-studios-to-reveal-the-details-of-their-ai-usage/",
+          "pubDate": "Sat, 04 Jul 2026 18:00:05 +0000"
+        },
+        {
+          "title": "Alibaba reportedly bans employees from using Claude Code",
+          "link": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+          "pubDate": "Sat, 04 Jul 2026 16:32:08 +0000"
+        },
+        {
+          "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
+          "link": "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/",
+          "pubDate": "Sat, 04 Jul 2026 15:51:32 +0000"
+        },
+        {
+          "title": "The only AI glossary you’ll need this year",
+          "link": "https://techcrunch.com/2026/07/03/artificial-intelligence-definition-glossary-hallucinations-guide-to-common-ai-terms/",
+          "pubDate": "Fri, 03 Jul 2026 21:20:00 +0000"
+        },
+        {
+          "title": "The browser wars aren’t about search anymore — here are the best alternatives to Chrome and Safari",
+          "link": "https://techcrunch.com/2026/07/03/as-the-browser-wars-heat-up-here-are-the-hottest-alternatives-to-chrome-and-safari-in-2026/",
+          "pubDate": "Fri, 03 Jul 2026 18:43:00 +0000"
+        },
+        {
+          "title": "The Dune keypad device can be your meeting controller and more",
+          "link": "https://techcrunch.com/2026/07/03/the-dune-keypad-device-can-be-your-meeting-controller-and-more/",
+          "pubDate": "Fri, 03 Jul 2026 18:28:30 +0000"
+        },
+        {
+          "title": "Chevy built an all-American EV truck — why is nobody buying it?",
+          "link": "https://techcrunch.com/2026/07/03/chevy-built-an-all-american-ev-truck-why-is-nobody-buying-it/",
+          "pubDate": "Fri, 03 Jul 2026 16:30:00 +0000"
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/rss",
+      "status": 200,
+      "final_url": "https://techcrunch.com/feed/",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "body_length": 17842,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>TechCrunch</title>\n\t<atom:link href=\"https://techcrunch.com/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https://techcrunch.com/</link>\n\t<description>Startup and Technology News</description>\n\t<lastBuildDate>Sun, 05 Jul 2026 13:34:24 +0000</lastBuildDate>\n\t<language>en-US</language>\n\t<sy:updatePeriod>\n\thourly\t</sy:updatePeriod>\n\t<sy:updateFrequency>\n\t1\t</sy:updateFrequency>\n\t<generator>https://wordpres",
+      "root_tag": "rss",
+      "item_count_visible": 20,
+      "sample_items": [
+        {
+          "title": "What is Bending Spoons? The little-known AOL and Vimeo owner that’s now public",
+          "link": "https://techcrunch.com/2026/07/05/what-is-bending-spoons-everything-to-know-about-aols-acquirer/",
+          "pubDate": "Sun, 05 Jul 2026 13:33:32 +0000"
+        },
+        {
+          "title": "Almost 90 new unicorns have been minted so far this year — here they are",
+          "link": "https://techcrunch.com/2026/07/05/almost-40-new-unicorns-have-been-minted-so-far-this-year-here-they-are/",
+          "pubDate": "Sun, 05 Jul 2026 12:47:39 +0000"
+        },
+        {
+          "title": "New Google commercial imagines a Declaration of Independence written with help from AI",
+          "link": "https://techcrunch.com/2026/07/04/new-google-commercial-imagines-a-declaration-of-independence-written-with-help-from-ai/",
+          "pubDate": "Sat, 04 Jul 2026 20:55:25 +0000"
+        },
+        {
+          "title": "Midjourney wants Hollywood studios to reveal the details of their AI usage",
+          "link": "https://techcrunch.com/2026/07/04/midjourney-wants-hollywood-studios-to-reveal-the-details-of-their-ai-usage/",
+          "pubDate": "Sat, 04 Jul 2026 18:00:05 +0000"
+        },
+        {
+          "title": "Alibaba reportedly bans employees from using Claude Code",
+          "link": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+          "pubDate": "Sat, 04 Jul 2026 16:32:08 +0000"
+        },
+        {
+          "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
+          "link": "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/",
+          "pubDate": "Sat, 04 Jul 2026 15:51:32 +0000"
+        },
+        {
+          "title": "The only AI glossary you’ll need this year",
+          "link": "https://techcrunch.com/2026/07/03/artificial-intelligence-definition-glossary-hallucinations-guide-to-common-ai-terms/",
+          "pubDate": "Fri, 03 Jul 2026 21:20:00 +0000"
+        },
+        {
+          "title": "The browser wars aren’t about search anymore — here are the best alternatives to Chrome and Safari",
+          "link": "https://techcrunch.com/2026/07/03/as-the-browser-wars-heat-up-here-are-the-hottest-alternatives-to-chrome-and-safari-in-2026/",
+          "pubDate": "Fri, 03 Jul 2026 18:43:00 +0000"
+        },
+        {
+          "title": "The Dune keypad device can be your meeting controller and more",
+          "link": "https://techcrunch.com/2026/07/03/the-dune-keypad-device-can-be-your-meeting-controller-and-more/",
+          "pubDate": "Fri, 03 Jul 2026 18:28:30 +0000"
+        },
+        {
+          "title": "Chevy built an all-American EV truck — why is nobody buying it?",
+          "link": "https://techcrunch.com/2026/07/03/chevy-built-an-all-american-ev-truck-why-is-nobody-buying-it/",
+          "pubDate": "Fri, 03 Jul 2026 16:30:00 +0000"
+        }
+      ]
+    },
+    {
+      "url": "https://techcrunch.com/rss/",
+      "status": 200,
+      "final_url": "https://techcrunch.com/feed/",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "body_length": 17842,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>TechCrunch</title>\n\t<atom:link href=\"https://techcrunch.com/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https://techcrunch.com/</link>\n\t<description>Startup and Technology News</description>\n\t<lastBuildDate>Sun, 05 Jul 2026 13:34:24 +0000</lastBuildDate>\n\t<language>en-US</language>\n\t<sy:updatePeriod>\n\thourly\t</sy:updatePeriod>\n\t<sy:updateFrequency>\n\t1\t</sy:updateFrequency>\n\t<generator>https://wordpres",
+      "root_tag": "rss",
+      "item_count_visible": 20,
+      "sample_items": [
+        {
+          "title": "What is Bending Spoons? The little-known AOL and Vimeo owner that’s now public",
+          "link": "https://techcrunch.com/2026/07/05/what-is-bending-spoons-everything-to-know-about-aols-acquirer/",
+          "pubDate": "Sun, 05 Jul 2026 13:33:32 +0000"
+        },
+        {
+          "title": "Almost 90 new unicorns have been minted so far this year — here they are",
+          "link": "https://techcrunch.com/2026/07/05/almost-40-new-unicorns-have-been-minted-so-far-this-year-here-they-are/",
+          "pubDate": "Sun, 05 Jul 2026 12:47:39 +0000"
+        },
+        {
+          "title": "New Google commercial imagines a Declaration of Independence written with help from AI",
+          "link": "https://techcrunch.com/2026/07/04/new-google-commercial-imagines-a-declaration-of-independence-written-with-help-from-ai/",
+          "pubDate": "Sat, 04 Jul 2026 20:55:25 +0000"
+        },
+        {
+          "title": "Midjourney wants Hollywood studios to reveal the details of their AI usage",
+          "link": "https://techcrunch.com/2026/07/04/midjourney-wants-hollywood-studios-to-reveal-the-details-of-their-ai-usage/",
+          "pubDate": "Sat, 04 Jul 2026 18:00:05 +0000"
+        },
+        {
+          "title": "Alibaba reportedly bans employees from using Claude Code",
+          "link": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+          "pubDate": "Sat, 04 Jul 2026 16:32:08 +0000"
+        },
+        {
+          "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
+          "link": "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/",
+          "pubDate": "Sat, 04 Jul 2026 15:51:32 +0000"
+        },
+        {
+          "title": "The only AI glossary you’ll need this year",
+          "link": "https://techcrunch.com/2026/07/03/artificial-intelligence-definition-glossary-hallucinations-guide-to-common-ai-terms/",
+          "pubDate": "Fri, 03 Jul 2026 21:20:00 +0000"
+        },
+        {
+          "title": "The browser wars aren’t about search anymore — here are the best alternatives to Chrome and Safari",
+          "link": "https://techcrunch.com/2026/07/03/as-the-browser-wars-heat-up-here-are-the-hottest-alternatives-to-chrome-and-safari-in-2026/",
+          "pubDate": "Fri, 03 Jul 2026 18:43:00 +0000"
+        },
+        {
+          "title": "The Dune keypad device can be your meeting controller and more",
+          "link": "https://techcrunch.com/2026/07/03/the-dune-keypad-device-can-be-your-meeting-controller-and-more/",
+          "pubDate": "Fri, 03 Jul 2026 18:28:30 +0000"
+        },
+        {
+          "title": "Chevy built an all-American EV truck — why is nobody buying it?",
+          "link": "https://techcrunch.com/2026/07/03/chevy-built-an-all-american-ev-truck-why-is-nobody-buying-it/",
+          "pubDate": "Fri, 03 Jul 2026 16:30:00 +0000"
+        }
+      ]
+    }
+  ]
+}

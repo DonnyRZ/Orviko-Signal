@@ -1,0 +1,42 @@
+{
+  "range": {
+    "start": 630,
+    "end": 829
+  },
+  "checked_pages": 200,
+  "ok_pages": 200,
+  "non_ok_pages": 0,
+  "first_ok_page": 630,
+  "last_ok_page": 829,
+  "top_group_patterns": [
+    {
+      "pattern": "2014:200",
+      "pages": 65
+    },
+    {
+      "pattern": "2015:200",
+      "pages": 60
+    },
+    {
+      "pattern": "2016:200",
+      "pages": 58
+    },
+    {
+      "pattern": "2013:200",
+      "pages": 14
+    },
+    {
+      "pattern": "2016:144, 2015:56",
+      "pages": 1
+    },
+    {
+      "pattern": "2014:159, 2015:41",
+      "pages": 1
+    },
+    {
+      "pattern": "2013:151, 2014:49",
+      "pages": 1
+    }
+  ],
+  "sample_non_ok_pages": []
+}

@@ -1,0 +1,12 @@
+{
+  "root": {
+    "url": "https://venturebeat.com/sitemap.xml",
+    "status": 429,
+    "final_url": "https://venturebeat.com/sitemap.xml",
+    "content_type": "text/html; charset=utf-8",
+    "body_length": 33803,
+    "body_preview": "<!DOCTYPE html><html lang=\"en\" data-astro-cid-nbv56vs3> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#000\"><title>Vercel Security Checkpoint</title><style>.spinner[data-astro-cid-jlpqxutv]{display:flex;flex-direction:column;justify-content:center;align-items:center}.spinner-circle[data-astro-cid-jlpqxutv]{transfor",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  "children": []
+}
